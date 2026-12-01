@@ -1,0 +1,46 @@
+{
+  "checked_on": "2026-12-01",
+  "generator_revision": "d88efb3eb2e80b254d9523f3766eb67207ab6c7a",
+  "fp_dependency_revision": "3bfc89bc5dfa8a9d958266d7a772c5d84c264018",
+  "tools": {
+    "openjdk": "20.0.2-internal",
+    "sbt": "1.10.11",
+    "scala": "2.13.14",
+    "chisel": "6.4.0",
+    "firtool": "1.62.0",
+    "verilator": "5.022",
+    "slang": "pyslang 11.0.0"
+  },
+  "emission_fixture": {
+    "logical_K": 16,
+    "output_columns": 8,
+    "group_size": 2,
+    "parallel_tables": 2,
+    "parallel_keys": 4,
+    "fp_pipeline_registers": 1
+  },
+  "generated": {
+    "probe-int/MatMulTop.sv": {
+      "sha256": "296281fe1b839db1a40680f1d20463a7fdd0cca7d4144904bb0f27bc61c5dbff",
+      "slang_errors": 0,
+      "slang_warnings": 0
+    },
+    "probe-fp32/MatMulTopFP.sv": {
+      "sha256": "08f55cfee52f3aba31ec15b086ec34904df9401519b8676144f8d595598f54db",
+      "slang_errors": 0,
+      "slang_warnings": 49
+    }
+  },
+  "upstream_int8_smoke": {
+    "command": "testOnly ternarylut.matmul.TopTester",
+    "logical_K": 40,
+    "output_columns": 8,
+    "tile_K": 4,
+    "tile_columns": 8,
+    "group_size": 2,
+    "tests_succeeded": 1,
+    "tests_failed": 0
+  },
+  "fp32_verilator_lint_final": "Unconfirmed after WSL launch timeouts",
+  "scope": "Elaboration, SystemVerilog validation and small upstream INT8 regression. Full-shape latency, FP32 outputs and U250 closure remain experimental gates."
+}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="422" viewBox="0 0 1040 422" role="img">
+<title>Exact LUMIXED projection cycles</title><desc>Four ID8 geometries, three precisions, and two scale modes. Weighted synthetic projection cycles only.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#192b39}.title{font-size:23px;font-weight:bold}.small{font-size:13px}.axis{font-size:14px}.sub{font-size:16px;font-weight:bold}.grid{stroke:#dce4ea}.edge{stroke:#6d7d87}.point{stroke:white;stroke-width:1.5}</style>
+<rect width="1040" height="422" fill="white"/>
+<text x="28" y="37" class="title" >Exact-mode LUMIXED projection cycles</text>
+<text x="28" y="59" class="small" >Verilator active cycles · 196 weighted synthetic projection calls · DMA ID8</text>
+<text x="74" y="87" class="sub" >Scaling OFF</text>
+<line x1="74" y1="304" x2="495" y2="304" class="edge" />
+<text x="64" y="308" class="small" text-anchor="end">0</text>
+<line x1="74" y1="263.4" x2="495" y2="263.4" class="grid" />
+<text x="64" y="267.4" class="small" text-anchor="end">100</text>
+<line x1="74" y1="222.8" x2="495" y2="222.8" class="grid" />
+<text x="64" y="226.8" class="small" text-anchor="end">200</text>
+<line x1="74" y1="182.2" x2="495" y2="182.2" class="grid" />
+<text x="64" y="186.2" class="small" text-anchor="end">300</text>
+<line x1="74" y1="141.6" x2="495" y2="141.6" class="grid" />
+<text x="64" y="145.6" class="small" text-anchor="end">400</text>
+<line x1="74" y1="101" x2="495" y2="101" class="grid" />
+<text x="64" y="105" class="small" text-anchor="end">500</text>
+<line x1="74" y1="304" x2="74" y2="101" class="edge" />
+<text x="150" y="326" class="axis" text-anchor="middle">W8</text>
+<rect x="112" y="113.24241356799999" width="16" height="190.757586432" rx="1" fill="#6b4c9a"><title>4/4/4: 469.846 million</title></rect>
+<rect x="132" y="182.80377396799997" width="16" height="121.19622603200003" rx="1" fill="#006d77"><title>8/4/4: 298.513 million</title></rect>
+<rect x="152" y="159.385500712" width="16" height="144.614499288" rx="1" fill="#cd4b18"><title>8/8/2: 356.193 million</title></rect>
+<rect x="172" y="175.55876568000002" width="16" height="128.44123431999998" rx="1" fill="#315c9b"><title>16/4/2: 316.358 million</title></rect>
+<text x="283" y="326" class="axis" text-anchor="middle">W4</text>
+<rect x="245" y="258.137327312" width="16" height="45.862672687999975" rx="1" fill="#6b4c9a"><title>4/4/4: 112.962 million</title></rect>
+<rect x="265" y="276.35774172" width="16" height="27.64225828000002" rx="1" fill="#006d77"><title>8/4/4: 68.084 million</title></rect>
+<rect x="285" y="256.411210192" width="16" height="47.588789808" rx="1" fill="#cd4b18"><title>8/8/2: 117.214 million</title></rect>
+<rect x="305" y="259.842334056" width="16" height="44.15766594399997" rx="1" fill="#315c9b"><title>16/4/2: 108.763 million</title></rect>
+<text x="416" y="326" class="axis" text-anchor="middle">W2</text>
+<rect x="378" y="258.312940176" width="16" height="45.687059824000016" rx="1" fill="#6b4c9a"><title>4/4/4: 112.530 million</title></rect>
+<rect x="398" y="280.703603072" width="16" height="23.29639692799998" rx="1" fill="#006d77"><title>8/4/4: 57.380 million</title></rect>
+<rect x="418" y="258.291898008" width="16" height="45.708101992000024" rx="1" fill="#cd4b18"><title>8/8/2: 112.582 million</title></rect>
+<rect x="438" y="280.092766328" width="16" height="23.907233672000018" rx="1" fill="#315c9b"><title>16/4/2: 58.885 million</title></rect>
+<text x="574" y="87" class="sub" >Scaling ON</text>
+<line x1="574" y1="304" x2="995" y2="304" class="edge" />
+<text x="564" y="308" class="small" text-anchor="end">0</text>
+<line x1="574" y1="263.4" x2="995" y2="263.4" class="grid" />
+<text x="564" y="267.4" class="small" text-anchor="end">100</text>
+<line x1="574" y1="222.8" x2="995" y2="222.8" class="grid" />
+<text x="564" y="226.8" class="small" text-anchor="end">200</text>
+<line x1="574" y1="182.2" x2="995" y2="182.2" class="grid" />
+<text x="564" y="186.2" class="small" text-anchor="end">300</text>
+<line x1="574" y1="141.6" x2="995" y2="141.6" class="grid" />
+<text x="564" y="145.6" class="small" text-anchor="end">400</text>
+<line x1="574" y1="101" x2="995" y2="101" class="grid" />
+<text x="564" y="105" class="small" text-anchor="end">500</text>
+<line x1="574" y1="304" x2="574" y2="101" class="edge" />
+<text x="650" y="326" class="axis" text-anchor="middle">W8</text>
+<rect x="612" y="116.488113984" width="16" height="187.511886016" rx="1" fill="#6b4c9a"><title>4/4/4: 461.852 million</title></rect>
+<rect x="632" y="180.05036479199998" width="16" height="123.94963520800002" rx="1" fill="#006d77"><title>8/4/4: 305.295 million</title></rect>
+<rect x="652" y="159.174510632" width="16" height="144.825489368" rx="1" fill="#cd4b18"><title>8/8/2: 356.713 million</title></rect>
+<rect x="672" y="167.95873475200003" width="16" height="136.04126524799997" rx="1" fill="#315c9b"><title>16/4/2: 335.077 million</title></rect>
+<text x="783" y="326" class="axis" text-anchor="middle">W4</text>
+<rect x="745" y="255.565692456" width="16" height="48.434307544000006" rx="1" fill="#6b4c9a"><title>4/4/4: 119.296 million</title></rect>
+<rect x="765" y="273.637004176" width="16" height="30.362995823999995" rx="1" fill="#006d77"><title>8/4/4: 74.786 million</title></rect>
+<rect x="785" y="254.01876912" width="16" height="49.98123088" rx="1" fill="#cd4b18"><title>8/8/2: 123.106 million</title></rect>
+<rect x="805" y="257.23443528" width="16" height="46.765564719999986" rx="1" fill="#315c9b"><title>16/4/2: 115.186 million</title></rect>
+<text x="916" y="326" class="axis" text-anchor="middle">W2</text>
+<rect x="878" y="257.023081424" width="16" height="46.976918576" rx="1" fill="#6b4c9a"><title>4/4/4: 115.707 million</title></rect>
+<rect x="898" y="279.408503672" width="16" height="24.591496328000005" rx="1" fill="#006d77"><title>8/4/4: 60.570 million</title></rect>
+<rect x="918" y="257.013532304" width="16" height="46.98646769599998" rx="1" fill="#cd4b18"><title>8/8/2: 115.730 million</title></rect>
+<rect x="938" y="278.78162668" width="16" height="25.218373320000012" rx="1" fill="#315c9b"><title>16/4/2: 62.114 million</title></rect>
+<text x="21" y="218" class="axis" transform="rotate(-90 21 218)" text-anchor="middle">Cycles (millions)</text>
+<circle cx="266" cy="365" r="5" fill="#6b4c9a" class="point"/>
+<text x="278" y="370" class="small" >4/4/4</text>
+<circle cx="389" cy="365" r="5" fill="#006d77" class="point"/>
+<text x="401" y="370" class="small" >8/4/4</text>
+<circle cx="512" cy="365" r="5" fill="#cd4b18" class="point"/>
+<text x="524" y="370" class="small" >8/8/2</text>
+<circle cx="635" cy="365" r="5" fill="#315c9b" class="point"/>
+<text x="647" y="370" class="small" >16/4/2</text>
+<text x="28" y="402" class="small" >Geometry labels show B/RF/YS. Scaled cases use G32 (W8/W4) and G64 (W2).</text>
+</svg>
