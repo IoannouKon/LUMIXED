@@ -1,0 +1,5 @@
+# Figure captions
+
+1. **Rounded Rocket projection cycles.** Hardware controller-active cycles for the 196-call five-projection estimate, R4 and ID8, under one documented Rocket/functional-memory environment. Bars distinguish W8/W4/W2. Group scaling is disabled or deferred at full YS. These are synthetic projection estimates, not complete model latency.
+2. **Controlled final-window drain.** Selection-state duration in the last K window of the fixed-six-cycle TileLink W8/K96/N8 control. The rounded subtotal retirement stage adds one final drain cycle.
+3. **Rocket window-cycle decomposition.** Same-source, same-firmware B8/RF4/YS4 W8/R4/K1024/N2048 unscaled control. The top panel shows the change in cycles waiting for the selected weight buffer with outstanding DMA. The bottom panel separates the measured combined-state delta from the one-cycle-per-window drain. Thirty-two drain cycles and 1,846 additional wait cycles yield 1,878 combined-state cycles; load/store changes give 1,881 total cycles. Raw TestDriver ticks are normalized to accelerator clocks only after checking every paired sample.

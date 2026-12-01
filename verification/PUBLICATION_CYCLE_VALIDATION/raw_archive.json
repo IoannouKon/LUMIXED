@@ -1,0 +1,9 @@
+{
+  "filename": "publication-cycle-raw-evidence.tar.gz",
+  "bytes": 1399019931,
+  "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+  "files": 1893,
+  "stored_separately": true,
+  "simulator_build_artifacts_excluded": true,
+  "riscv_firmware_for_cycle_reproduction_included": true
+}

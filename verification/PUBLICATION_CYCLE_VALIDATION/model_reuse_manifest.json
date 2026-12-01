@@ -1,0 +1,210 @@
+[
+  {
+    "B": 4,
+    "RF": 4,
+    "YS": 4,
+    "mode": "unscaled",
+    "executable": "/home/kioannou/Projects/LUMIXED-publication-cycle-validation/verification/PUBLICATION_CYCLE_VALIDATION/cache/models/B4_RF4_YS4_unscaled/simulator",
+    "executable_sha256": "83503274b426471aea6fcee086b9412379f041ae1438bc3302ffc1b00d5e27ef",
+    "reused_rtl_library_sha256": "05ad9e93975290026e787b7146cf06e5bf1b9515deb711fb4288831b5a5658d2",
+    "original_build": {
+      "key": {
+        "generator": "074c39c434b0088763a234a9451e6c254c3989e1674368faad545b768284a5f7",
+        "driver": "0364c429d58268bde8d20c78578d4edf749495fa645dd5689f43a3c6447e1480",
+        "retire": "fe4aff1bd19b9f4af0783b496a277ac86d6813593fff215094023732f89b3a58",
+        "config": [
+          4,
+          4,
+          4,
+          8
+        ],
+        "mode": "unscaled"
+      },
+      "simulator_sha256": "a5a6549e683038f1f22b2e81478db060c9efa2775748ce05443abbdb4a9e1ede",
+      "scope": "Unmodified accelerator RTL incl DMA; deterministic ordered TileLink responder, latency 6"
+    },
+    "measurement_driver_sha256": "14bf991f4cb81c7c4ef4b6c3847e63a6a5270d80bf5f21e355dd37308855c672"
+  },
+  {
+    "B": 4,
+    "RF": 4,
+    "YS": 4,
+    "mode": "scaled",
+    "executable": "/home/kioannou/Projects/LUMIXED-publication-cycle-validation/verification/PUBLICATION_CYCLE_VALIDATION/cache/models/B4_RF4_YS4_scaled/simulator",
+    "executable_sha256": "3bd2b38e113d00f1ee0de6838a98ad3c79152b1951b3e18c9bf62a3fbc569ed5",
+    "reused_rtl_library_sha256": "0a7cdac961acaa89c79bb33462498ee137c3e82f602d3406d8a6d1bbe5c7bcbd",
+    "original_build": {
+      "key": {
+        "generator": "074c39c434b0088763a234a9451e6c254c3989e1674368faad545b768284a5f7",
+        "driver": "0364c429d58268bde8d20c78578d4edf749495fa645dd5689f43a3c6447e1480",
+        "retire": "fe4aff1bd19b9f4af0783b496a277ac86d6813593fff215094023732f89b3a58",
+        "config": [
+          4,
+          4,
+          4,
+          8
+        ],
+        "mode": "scaled"
+      },
+      "simulator_sha256": "04e682fe1957ae7f7838de72590ccdb3b143edf29610c3ff6123605872f2f64f",
+      "scope": "Unmodified accelerator RTL incl DMA; deterministic ordered TileLink responder, latency 6"
+    },
+    "measurement_driver_sha256": "14bf991f4cb81c7c4ef4b6c3847e63a6a5270d80bf5f21e355dd37308855c672"
+  },
+  {
+    "B": 8,
+    "RF": 4,
+    "YS": 4,
+    "mode": "unscaled",
+    "executable": "/home/kioannou/Projects/LUMIXED-publication-cycle-validation/verification/PUBLICATION_CYCLE_VALIDATION/cache/models/B8_RF4_YS4_unscaled/simulator",
+    "executable_sha256": "bea05a366f65f582a8271f6c93b191e36ed056d238fe1c3a8caaf216a5e88fd5",
+    "reused_rtl_library_sha256": "f2e394464531a2b935b13acd5ad2424e02302b27f63be005dd967741de1fcbb8",
+    "original_build": {
+      "key": {
+        "generator": "074c39c434b0088763a234a9451e6c254c3989e1674368faad545b768284a5f7",
+        "driver": "0364c429d58268bde8d20c78578d4edf749495fa645dd5689f43a3c6447e1480",
+        "retire": "fe4aff1bd19b9f4af0783b496a277ac86d6813593fff215094023732f89b3a58",
+        "config": [
+          8,
+          4,
+          4,
+          8
+        ],
+        "mode": "unscaled"
+      },
+      "simulator_sha256": "2b13b3fceeeb3d32e2af1529ed502a036eaff31d19af1cec3b2a018b3170d766",
+      "scope": "Unmodified accelerator RTL incl DMA; deterministic ordered TileLink responder, latency 6"
+    },
+    "measurement_driver_sha256": "14bf991f4cb81c7c4ef4b6c3847e63a6a5270d80bf5f21e355dd37308855c672"
+  },
+  {
+    "B": 8,
+    "RF": 4,
+    "YS": 4,
+    "mode": "scaled",
+    "executable": "/home/kioannou/Projects/LUMIXED-publication-cycle-validation/verification/PUBLICATION_CYCLE_VALIDATION/cache/models/B8_RF4_YS4_scaled/simulator",
+    "executable_sha256": "307d086283fa787fbe6d8d3f66dd744ad3fe6129569b8d606bad4958226f4da3",
+    "reused_rtl_library_sha256": "46a5b237401e41bbcfdb986ff52057a52e8267e702646bea09f74ceabbe3e411",
+    "original_build": {
+      "key": {
+        "generator": "074c39c434b0088763a234a9451e6c254c3989e1674368faad545b768284a5f7",
+        "driver": "0364c429d58268bde8d20c78578d4edf749495fa645dd5689f43a3c6447e1480",
+        "retire": "fe4aff1bd19b9f4af0783b496a277ac86d6813593fff215094023732f89b3a58",
+        "config": [
+          8,
+          4,
+          4,
+          8
+        ],
+        "mode": "scaled"
+      },
+      "simulator_sha256": "dad75b447e7e530543d122167aadb597edff97f7b6884adba51d26cb94664ee2",
+      "scope": "Unmodified accelerator RTL incl DMA; deterministic ordered TileLink responder, latency 6"
+    },
+    "measurement_driver_sha256": "14bf991f4cb81c7c4ef4b6c3847e63a6a5270d80bf5f21e355dd37308855c672"
+  },
+  {
+    "B": 8,
+    "RF": 8,
+    "YS": 2,
+    "mode": "unscaled",
+    "executable": "/home/kioannou/Projects/LUMIXED-publication-cycle-validation/verification/PUBLICATION_CYCLE_VALIDATION/cache/models/B8_RF8_YS2_unscaled/simulator",
+    "executable_sha256": "4592a994af2dc50af6bf1e3870e89f75b548d5de61894c0728fc557668e63d25",
+    "reused_rtl_library_sha256": "85f413bfa50ef4190f28da7eea1af7275785bb939038ef68779842feb9f5339c",
+    "original_build": {
+      "key": {
+        "generator": "074c39c434b0088763a234a9451e6c254c3989e1674368faad545b768284a5f7",
+        "driver": "0364c429d58268bde8d20c78578d4edf749495fa645dd5689f43a3c6447e1480",
+        "retire": "fe4aff1bd19b9f4af0783b496a277ac86d6813593fff215094023732f89b3a58",
+        "config": [
+          8,
+          8,
+          2,
+          8
+        ],
+        "mode": "unscaled"
+      },
+      "simulator_sha256": "40267622e34eb1e3c792b5a21f3bc75ee751c0d65e2c1f729ccacf137dea17f1",
+      "scope": "Unmodified accelerator RTL incl DMA; deterministic ordered TileLink responder, latency 6"
+    },
+    "measurement_driver_sha256": "14bf991f4cb81c7c4ef4b6c3847e63a6a5270d80bf5f21e355dd37308855c672"
+  },
+  {
+    "B": 8,
+    "RF": 8,
+    "YS": 2,
+    "mode": "scaled",
+    "executable": "/home/kioannou/Projects/LUMIXED-publication-cycle-validation/verification/PUBLICATION_CYCLE_VALIDATION/cache/models/B8_RF8_YS2_scaled/simulator",
+    "executable_sha256": "5269c8c3d80c8a5dbc77ad6d35fa046a512f07931c2cae2e0a8f5f9a8b8d5166",
+    "reused_rtl_library_sha256": "9904bc2419254d6db2bf32e7e1f474211675a7d226ceda628cdf43b659554ad8",
+    "original_build": {
+      "key": {
+        "generator": "074c39c434b0088763a234a9451e6c254c3989e1674368faad545b768284a5f7",
+        "driver": "0364c429d58268bde8d20c78578d4edf749495fa645dd5689f43a3c6447e1480",
+        "retire": "fe4aff1bd19b9f4af0783b496a277ac86d6813593fff215094023732f89b3a58",
+        "config": [
+          8,
+          8,
+          2,
+          8
+        ],
+        "mode": "scaled"
+      },
+      "simulator_sha256": "a2a1609f3e364d13d4ccc2efc0b92e96c0bd5460caed59b49808aea4b3a2f7cb",
+      "scope": "Unmodified accelerator RTL incl DMA; deterministic ordered TileLink responder, latency 6"
+    },
+    "measurement_driver_sha256": "14bf991f4cb81c7c4ef4b6c3847e63a6a5270d80bf5f21e355dd37308855c672"
+  },
+  {
+    "B": 16,
+    "RF": 4,
+    "YS": 2,
+    "mode": "unscaled",
+    "executable": "/home/kioannou/Projects/LUMIXED-publication-cycle-validation/verification/PUBLICATION_CYCLE_VALIDATION/cache/models/B16_RF4_YS2_unscaled/simulator",
+    "executable_sha256": "1aa3254991c23a86328da0fcbf9e1405a6a6338226f227616bf374602817fc4b",
+    "reused_rtl_library_sha256": "a26b92c468466e63104827336b7a27362d8d26e325b3906fc5fcc2fa5bc97d2f",
+    "original_build": {
+      "key": {
+        "generator": "074c39c434b0088763a234a9451e6c254c3989e1674368faad545b768284a5f7",
+        "driver": "0364c429d58268bde8d20c78578d4edf749495fa645dd5689f43a3c6447e1480",
+        "retire": "fe4aff1bd19b9f4af0783b496a277ac86d6813593fff215094023732f89b3a58",
+        "config": [
+          16,
+          4,
+          2,
+          8
+        ],
+        "mode": "unscaled"
+      },
+      "simulator_sha256": "e4463a63c878f25dc3f8dd9048ffb330120ddee520e1a30a32dea8944d4bc092",
+      "scope": "Unmodified accelerator RTL incl DMA; deterministic ordered TileLink responder, latency 6"
+    },
+    "measurement_driver_sha256": "14bf991f4cb81c7c4ef4b6c3847e63a6a5270d80bf5f21e355dd37308855c672"
+  },
+  {
+    "B": 16,
+    "RF": 4,
+    "YS": 2,
+    "mode": "scaled",
+    "executable": "/home/kioannou/Projects/LUMIXED-publication-cycle-validation/verification/PUBLICATION_CYCLE_VALIDATION/cache/models/B16_RF4_YS2_scaled/simulator",
+    "executable_sha256": "68fb1f0c8e5effd83cc0c1fb38dd552a3b8836eef228f3f537d68d3844f2af33",
+    "reused_rtl_library_sha256": "e14ac9e652ed12add1e2add914a09468592bb0e032dc4e98099b0c85860745ad",
+    "original_build": {
+      "key": {
+        "generator": "074c39c434b0088763a234a9451e6c254c3989e1674368faad545b768284a5f7",
+        "driver": "0364c429d58268bde8d20c78578d4edf749495fa645dd5689f43a3c6447e1480",
+        "retire": "fe4aff1bd19b9f4af0783b496a277ac86d6813593fff215094023732f89b3a58",
+        "config": [
+          16,
+          4,
+          2,
+          8
+        ],
+        "mode": "scaled"
+      },
+      "simulator_sha256": "51247c029912e58aafec1e7007efc2cdda44c65a24a15eca97b0a0766ef32873",
+      "scope": "Unmodified accelerator RTL incl DMA; deterministic ordered TileLink responder, latency 6"
+    },
+    "measurement_driver_sha256": "14bf991f4cb81c7c4ef4b6c3847e63a6a5270d80bf5f21e355dd37308855c672"
+  }
+]

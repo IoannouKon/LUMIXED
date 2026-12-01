@@ -1,0 +1,50 @@
+[
+  {
+    "B": 4,
+    "RF": 4,
+    "YS": 4,
+    "reference_modules": 460,
+    "current_modules": 460,
+    "matched_modules": 460,
+    "different": [],
+    "reference_only": [],
+    "current_only": [],
+    "accelerator_top_identical": true
+  },
+  {
+    "B": 8,
+    "RF": 4,
+    "YS": 4,
+    "reference_modules": 500,
+    "current_modules": 500,
+    "matched_modules": 500,
+    "different": [],
+    "reference_only": [],
+    "current_only": [],
+    "accelerator_top_identical": true
+  },
+  {
+    "B": 8,
+    "RF": 8,
+    "YS": 2,
+    "reference_modules": 464,
+    "current_modules": 464,
+    "matched_modules": 464,
+    "different": [],
+    "reference_only": [],
+    "current_only": [],
+    "accelerator_top_identical": true
+  },
+  {
+    "B": 16,
+    "RF": 4,
+    "YS": 2,
+    "reference_modules": 512,
+    "current_modules": 512,
+    "matched_modules": 512,
+    "different": [],
+    "reference_only": [],
+    "current_only": [],
+    "accelerator_top_identical": true
+  }
+]

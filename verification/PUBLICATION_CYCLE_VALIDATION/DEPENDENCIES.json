@@ -1,0 +1,36 @@
+{
+  "base_chipyard_jar_sha256": "7338b34b55d2e99cc5c53e60e2c3d02203ea5227a6556ce49c576851460888e8",
+  "tapeout_jar_sha256": "97267ac5652e9a12c85dfc92136147df366958196046f1d7cad3f5cb87bab9d5",
+  "frozen_generator_jar_sha256": "074c39c434b0088763a234a9451e6c254c3989e1674368faad545b768284a5f7",
+  "scala_jars": {
+    "scala-compiler-2.13.16.jar": "f59982714591e321ba9c087af2c8666e2f5fb92b11a0cef72c2c5e9b342152d3",
+    "scala-library-2.13.16.jar": "1ebb2b6f9e4eb4022497c19b1e1e825019c08514f962aaac197145f88ed730f1",
+    "scala-reflect-2.13.16.jar": "fb49ccd9cac7464486ab993cda20a3c1569d8ef26f052e897577ad2a4970fb1d"
+  },
+  "tools": {
+    "verilator": {
+      "version": "Verilator 5.022 2024-02-24 rev conda-forge build 1",
+      "executable_sha256": "8f524b25347f8cf62eccf30adbc58d056f9d8a4497dea4e6640381a6e13e8c07"
+    },
+    "firtool": {
+      "version": "LLVM (http://llvm.org/):",
+      "executable_sha256": "cd4a5be2461207f2d1261f8cfba7ddb8c74648ddc3f2bf64a4a1a23abe11726a"
+    },
+    "host_cxx": {
+      "version": "x86_64-conda-linux-gnu-c++ (conda-forge gcc 15.3.0-7) 15.3.0",
+      "executable_sha256": "e802ef021bccd09d2ae1dae3f9400e53ab2c2c7bc2b4e47dc29a81c7ec3bcd31"
+    },
+    "riscv_gcc": {
+      "version": "riscv64-unknown-elf-gcc (gc891d8dc23e) 13.2.0",
+      "executable_sha256": "4edd51fc7e8aecc1967d95cff423685dfe6565739fa208f876413fa8277ab8a4"
+    }
+  },
+  "chipyard_checkout_gitlinks": [
+    "160000 commit fe5e131d4fc8adec14a3ce4a4935bb5c0a269871\tgenerators/diplomacy",
+    "160000 commit 0ecaef097ce2accbd16a61613699450ed5533f29\tgenerators/hardfloat",
+    "160000 commit ece7b9ad544b07df39cd13b6fd7236562a26355d\tgenerators/rocket-chip",
+    "160000 commit 555ff3fbc12f81a8feff7a4801930fb384ddd2ae\tgenerators/testchipip",
+    "160000 commit 44322e2f935d7dac83b7adf8dd270b41a54c6acb\ttools/DRAMSim2"
+  ],
+  "qualification": "Recorded checkout gitlinks are informational; binary identity for controlled pairs is established by consumed generator/dependency hashes. Historical exact dependency class/source mapping is not established."
+}

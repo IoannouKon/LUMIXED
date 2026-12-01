@@ -1,0 +1,26 @@
+[
+  {
+    "arithmetic": "exact",
+    "elf_sha256": "5eacaa6f9892c612159d48f079de4846156bc6ebe9afe6aff8d88c3fe66338a5",
+    "simulator_sha256": "de9b7632a0b08c98c4644f7526556b6ade57e10e0cf711396e8e600df5f73d9b",
+    "total": 1033,
+    "load_x": 328,
+    "generate_brams": 520,
+    "load_w": 153,
+    "select_accumulate": 108,
+    "store_o": 49,
+    "load_w_and_select": 136
+  },
+  {
+    "arithmetic": "rounded",
+    "elf_sha256": "5eacaa6f9892c612159d48f079de4846156bc6ebe9afe6aff8d88c3fe66338a5",
+    "simulator_sha256": "809ef8fe50272173082eda1ae201adb40b1c98b71273d904ec0d6aced809fe44",
+    "total": 1035,
+    "load_x": 328,
+    "generate_brams": 520,
+    "load_w": 153,
+    "select_accumulate": 118,
+    "store_o": 49,
+    "load_w_and_select": 138
+  }
+]

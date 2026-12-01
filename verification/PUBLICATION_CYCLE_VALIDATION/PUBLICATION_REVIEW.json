@@ -1,0 +1,15 @@
+{
+  "rocket_cases": 120,
+  "operand_identity_groups": 15,
+  "original_raw_archives_verified": 45,
+  "original_raw_archive_bytes": 1540549115,
+  "cycle_raw_archive_verified": true,
+  "cycle_raw_archive_bytes": 1399019931,
+  "cycle_raw_members_verified": 1893,
+  "production_source_files_unchanged": 13,
+  "tracked_files_changed_outside_experiment": false,
+  "confidential_pattern_findings": [],
+  "publication_payload_bytes_excluding_self_manifests": 2580293,
+  "github_file_size_limit_check": "all new files below 50 MiB; no raw archives or executables in Git",
+  "plots_visually_reviewed": true
+}

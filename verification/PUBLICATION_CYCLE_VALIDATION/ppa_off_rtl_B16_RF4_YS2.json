@@ -1,0 +1,2900 @@
+[
+  {
+    "module": "TLInterconnectCoupler_fbus_from_port_named_serial_tl_0_in.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a5a52dc3a218552b3d21e953daee0e4791498caf6d0ac36515e23baf64222f7a",
+    "current_sha256": "a5a52dc3a218552b3d21e953daee0e4791498caf6d0ac36515e23baf64222f7a"
+  },
+  {
+    "module": "I_MEM_4.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "bc1bef9b44b18f9d0cd3c8720d22ef8b03665208bacf25d19e886937b120f720",
+    "current_sha256": "77c9996a38537e224ae15beea3b0e93eb11e2708d83cbe3751b5118ceb30ce53"
+  },
+  {
+    "module": "temp_muls_mem_28.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9a91e620113584d7821d83e1571ecadddd2f0c96839ce228c39749d6bd1c613c",
+    "current_sha256": "a9b1fe07de7ab390c9ad53694a6085d8804dbc40384d5b65626de56ef568e8f7"
+  },
+  {
+    "module": "ram_2x265.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "384faddeb3d4551904056f5a778c3c59f72e82bfccfb8caba8ec5108cf4f21ba",
+    "current_sha256": "384faddeb3d4551904056f5a778c3c59f72e82bfccfb8caba8ec5108cf4f21ba"
+  },
+  {
+    "module": "ram_2x120.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "cfbf76e6a836d9a2150f074705d5e3c4d3fc569ce49464c01c4e194154ba8d79",
+    "current_sha256": "cfbf76e6a836d9a2150f074705d5e3c4d3fc569ce49464c01c4e194154ba8d79"
+  },
+  {
+    "module": "CSRFile.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3fb43804ae8902e49c61afbad1b307055ff22e7d900cfb794c099f0be9d73c5e",
+    "current_sha256": "3fb43804ae8902e49c61afbad1b307055ff22e7d900cfb794c099f0be9d73c5e"
+  },
+  {
+    "module": "TSIToTileLink.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "84b27f008abf76d83f70330758814083a98130cef29b723ee73a9f724d5f0bf2",
+    "current_sha256": "84b27f008abf76d83f70330758814083a98130cef29b723ee73a9f724d5f0bf2"
+  },
+  {
+    "module": "ram_2x10.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f848036aa8da494592c0184b6db6978b5af6cd4d0a74b53f562d0950e3e86106",
+    "current_sha256": "f848036aa8da494592c0184b6db6978b5af6cd4d0a74b53f562d0950e3e86106"
+  },
+  {
+    "module": "Queue1_RegMapperInput_i23_m8.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "592658f00a7c0697f595edbf021eef66b3e3cf3ba46b6473c748c9e66642489d",
+    "current_sha256": "592658f00a7c0697f595edbf021eef66b3e3cf3ba46b6473c748c9e66642489d"
+  },
+  {
+    "module": "W_MEM_1_2.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a521bbe2a25b422159fffae4b2fdfa263cd26f7134d3e9acb1919be47ae74ffa",
+    "current_sha256": "6319bff6303c6ec97999286ddb049690283b32b5687f4106de3e06d75c4be4dc"
+  },
+  {
+    "module": "ClockCrossingReg_w43.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "8aa9b0f610ddd872e24e992f406fe37819b92e3585b4edd6c2115adc4539b213",
+    "current_sha256": "8aa9b0f610ddd872e24e992f406fe37819b92e3585b4edd6c2115adc4539b213"
+  },
+  {
+    "module": "ram_2x82.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "089d56d81a9092f0a1dd0d60e428d5534e89e77f01af98b53a0f0fa5f4b6b7b5",
+    "current_sha256": "089d56d81a9092f0a1dd0d60e428d5534e89e77f01af98b53a0f0fa5f4b6b7b5"
+  },
+  {
+    "module": "temp_muls_mem_1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f92eaa4cf1693ce8aa448c748a396d6f585953c13a3952587db587bede4e75f8",
+    "current_sha256": "30a3f66caebd92fc6b9605f8e45fbbb7097df575398e9aaafbf62a4333c91a66"
+  },
+  {
+    "module": "CoherenceManagerWrapper.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "68211a7bfe99523a500af4d252f7afb638447cd2802489e18bcb67c38081e16d",
+    "current_sha256": "68211a7bfe99523a500af4d252f7afb638447cd2802489e18bcb67c38081e16d"
+  },
+  {
+    "module": "RRArbiter.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7bf34fa64695bddfa9868b056ab4d1ff65097dd8e26c0a1a8d8f009066e93432",
+    "current_sha256": "7bf34fa64695bddfa9868b056ab4d1ff65097dd8e26c0a1a8d8f009066e93432"
+  },
+  {
+    "module": "TLBusBypass.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b756f4ac255171005f5666f267e98f1e5679595954ed0a711e6fbffe4c768c8d",
+    "current_sha256": "b756f4ac255171005f5666f267e98f1e5679595954ed0a711e6fbffe4c768c8d"
+  },
+  {
+    "module": "Queue1_SourceXRequest.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "12e51820bd6da744fdb2fb2bfab38476aac1ec70c61542491c7c4f197694efff",
+    "current_sha256": "12e51820bd6da744fdb2fb2bfab38476aac1ec70c61542491c7c4f197694efff"
+  },
+  {
+    "module": "PMPChecker_s3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "cf5306b75027a362f4f902e39e7bc6bd2d5edf5594253bfbb8a8941499b4e57b",
+    "current_sha256": "cf5306b75027a362f4f902e39e7bc6bd2d5edf5594253bfbb8a8941499b4e57b"
+  },
+  {
+    "module": "I_MEM_13.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f8e8b95c56fcfa980ca2a2a5673a66eef70d542b2d53eae1a267d52c7540f4c6",
+    "current_sha256": "39a1d4876700697a272c57a7628013ea2b9433fe48f07c3bed12c9ad7ebb9fa5"
+  },
+  {
+    "module": "SourceX.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4069d758b82e8dea7253720841858a3fd2632a9a705a64273fb241bfa7b3d354",
+    "current_sha256": "4069d758b82e8dea7253720841858a3fd2632a9a705a64273fb241bfa7b3d354"
+  },
+  {
+    "module": "TLDebugModuleInnerAsync.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a11253637aa74fd492a78209f6a67a295bb65572563e4b0bb6f798e19b72ee1b",
+    "current_sha256": "a11253637aa74fd492a78209f6a67a295bb65572563e4b0bb6f798e19b72ee1b"
+  },
+  {
+    "module": "Queue2_RoCCResponse.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "04433a53661f7acd3e512d7750aa831b198f0084b98b59e7b7830487d858d45e",
+    "current_sha256": "04433a53661f7acd3e512d7750aa831b198f0084b98b59e7b7830487d858d45e"
+  },
+  {
+    "module": "AsyncQueueSource_Phit_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "77bf30416c732a951bdc23f660a9f9545cfe97bed0c3b53799ba8ee9e2421940",
+    "current_sha256": "77bf30416c732a951bdc23f660a9f9545cfe97bed0c3b53799ba8ee9e2421940"
+  },
+  {
+    "module": "I_MEM_27.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "96f28c8842dcc0a2569baafe734cd98c4d462ffed7959f2eb04fd3a63b65cba1",
+    "current_sha256": "2e80715d7bf25d761bcdd9fb8f802f3e5576448181074d77859425e46ccb64dc"
+  },
+  {
+    "module": "ListBuffer_PutBufferCEntry_q2_e16.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7daa105e3bce7cac39443da3da394d589226db7532529e59cf6780192f352f3c",
+    "current_sha256": "7daa105e3bce7cac39443da3da394d589226db7532529e59cf6780192f352f3c"
+  },
+  {
+    "module": "Queue2_TLBundleA_a32d64s5k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6b1a177b3546b670d375a772d77382a713c26a8f5db88aa27dd58da98ec6501f",
+    "current_sha256": "6b1a177b3546b670d375a772d77382a713c26a8f5db88aa27dd58da98ec6501f"
+  },
+  {
+    "module": "UARTRx.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7008dc123fdb4ff7b211b6fef11d9ff00353c6effeb97baa53dc607d92c44b0c",
+    "current_sha256": "7008dc123fdb4ff7b211b6fef11d9ff00353c6effeb97baa53dc607d92c44b0c"
+  },
+  {
+    "module": "SinkD.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9fcd76e622037ca0099242baaa23ec1ca798d81d85d1bace8eb8e5be51ff85bf",
+    "current_sha256": "9fcd76e622037ca0099242baaa23ec1ca798d81d85d1bace8eb8e5be51ff85bf"
+  },
+  {
+    "module": "SinkE.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6dacfbef6fbf56118d0378c2efff0d9759401aa63095da6e6df1bab14c68353e",
+    "current_sha256": "6dacfbef6fbf56118d0378c2efff0d9759401aa63095da6e6df1bab14c68353e"
+  },
+  {
+    "module": "I_MEM_19.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "686a008faf4c1c444700c49d46eecef517a1dc2065d4793bac6183ab0cc42699",
+    "current_sha256": "3e2939c2b97d855e8fe20403ad506386be1aa60027a2c471399662fb5aa4a7b4"
+  },
+  {
+    "module": "Repeater_TLBundleA_a12d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "cd720fbb496ead3a34a7bc97065c72c64c8c669639ece1947c1809b405388fe0",
+    "current_sha256": "cd720fbb496ead3a34a7bc97065c72c64c8c669639ece1947c1809b405388fe0"
+  },
+  {
+    "module": "TLFragmenter_BootAddrReg.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "64c50d9de829fa8d125ceee3cf14fb6791565cbe0abd26217e2b37a99ae5a178",
+    "current_sha256": "64c50d9de829fa8d125ceee3cf14fb6791565cbe0abd26217e2b37a99ae5a178"
+  },
+  {
+    "module": "MSHR.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0a978fccafd1e3e83471ac9b9eb04e8d45fd8ef1f15c4d5e621e94685ef670a0",
+    "current_sha256": "0a978fccafd1e3e83471ac9b9eb04e8d45fd8ef1f15c4d5e621e94685ef670a0"
+  },
+  {
+    "module": "W_MEM_0_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d3154d1d0a90f61d5ad29791e7159f4a0e62a9570ee22454ae1e0037b438edb5",
+    "current_sha256": "b4d71d986ddbb7abdd392fc8a71f7a351f3af1e23da9036151c23c88266e5cce"
+  },
+  {
+    "module": "memories_1_1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "998a9dca8c563246ea3e274c82d3b14b6465d937b7f5d50869763bd330ec5cbf",
+    "current_sha256": "6d48c0c3d45ed208c37e4af52184f57641f3f0dc57354812b62260bac7fff6d2"
+  },
+  {
+    "module": "Queue2_TLBundleA_a32d64s3k3z3c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "fca5d88908898aa78f5b4cd8f7aca1530446904c0c1c7ec36f11def080ee6e97",
+    "current_sha256": "fca5d88908898aa78f5b4cd8f7aca1530446904c0c1c7ec36f11def080ee6e97"
+  },
+  {
+    "module": "SimpleHellaCacheIFReplayQueue.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "959548c2984822e4bf40c36682b070321dc01b9e0e8feab8f91d2defe74e155c",
+    "current_sha256": "959548c2984822e4bf40c36682b070321dc01b9e0e8feab8f91d2defe74e155c"
+  },
+  {
+    "module": "rockettile_dcache_data_arrays_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6dde80a92f976694ad8405f319bd477f00c1f86abdb97812dc2219885d431527",
+    "current_sha256": "6dde80a92f976694ad8405f319bd477f00c1f86abdb97812dc2219885d431527"
+  },
+  {
+    "module": "PhitDemux_p32_f32_n5.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "eb0fb3df8fd8c389188c68530eaeb1e4806fb9981899b1fb29d79f78967df700",
+    "current_sha256": "eb0fb3df8fd8c389188c68530eaeb1e4806fb9981899b1fb29d79f78967df700"
+  },
+  {
+    "module": "Repeater_TLBundleA_a17d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3afd4adb906bee497aaa07dae416c722f38e043d9c96f14ddddbc511d8e2f421",
+    "current_sha256": "3afd4adb906bee497aaa07dae416c722f38e043d9c96f14ddddbc511d8e2f421"
+  },
+  {
+    "module": "PeripheryBus_cbus.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "dbe71c7b1995038039b93a61feedb7e837ff658d2be5233c919603f2bce05f86",
+    "current_sha256": "dbe71c7b1995038039b93a61feedb7e837ff658d2be5233c919603f2bce05f86"
+  },
+  {
+    "module": "ListBuffer_QueuedRequest_q21_e33.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "99e4f5b689034090be4ec8a0d0768b1134a793880189a6768c1ceedf03f4cfa6",
+    "current_sha256": "99e4f5b689034090be4ec8a0d0768b1134a793880189a6768c1ceedf03f4cfa6"
+  },
+  {
+    "module": "AsyncQueueSource_Phit.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "010e3c5a025ecaa350937883aad6c40be30e049b58fac1c7d2218fd680aaff02",
+    "current_sha256": "010e3c5a025ecaa350937883aad6c40be30e049b58fac1c7d2218fd680aaff02"
+  },
+  {
+    "module": "memories_0_1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f5b7d16ae410dad66172484f5a3f1e2164ac99bbca819b4d09d114c9101da521",
+    "current_sha256": "e62b88740c7427ff55a47b925f8b3156123b108e1cf30491744bf9e2b734c7e3"
+  },
+  {
+    "module": "AXI4UserYanker.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "40dee798428d4744d4eb3047336d811e73686a844c8ead00af639a377e660efb",
+    "current_sha256": "40dee798428d4744d4eb3047336d811e73686a844c8ead00af639a377e660efb"
+  },
+  {
+    "module": "W_MEM_1_8.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b6e976b5be73d60f4444f2ce8c7bf948767a70f571795e3c28e5dd2b292edf95",
+    "current_sha256": "3ac621dd158c86aed0b5777b8efefac3e21c390c6047c36e8a1e5d64fab080f1"
+  },
+  {
+    "module": "JtagBypassChain.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f71239ed2c9900e82cf16e73045541b4a22fcbf235a4748f55cee9eba7dfc368",
+    "current_sha256": "f71239ed2c9900e82cf16e73045541b4a22fcbf235a4748f55cee9eba7dfc368"
+  },
+  {
+    "module": "Queue3_BankedStoreInnerDecoded.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "eab1f006ae65f8989417969f578764512227129b131cdbc408942cb8a6287bdc",
+    "current_sha256": "eab1f006ae65f8989417969f578764512227129b131cdbc408942cb8a6287bdc"
+  },
+  {
+    "module": "CaptureUpdateChain_DTMInfo_To_DTMInfo.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b85b06a8ef839784a491b715b9d036df50ce53acba13d94670ec7cbfb763ffd6",
+    "current_sha256": "b85b06a8ef839784a491b715b9d036df50ce53acba13d94670ec7cbfb763ffd6"
+  },
+  {
+    "module": "I_MEM_16.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9edf0733fdaca204a65220c925e1ea2e7868f95c20de912ce1b5f009861c520b",
+    "current_sha256": "cf13d2823bacc607c943a0cf42e0320635d4cbcb452bc63b35901c31fb048cdd"
+  },
+  {
+    "module": "I_MEM_22.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a16239554a728da67b454243c6ac61c15e0cd3cfc44b6cfa8887c983196bffa0",
+    "current_sha256": "df1525b54317ba238f3148b7aa6ada54d5f0079879b03a25c331da8d7c5baed7"
+  },
+  {
+    "module": "W_MEM_0_15.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "62768c2ded4261ce6a2b113a1634063a3d125797d83f1d4c9c017bc3a6412f54",
+    "current_sha256": "492b5a84daf8f78700a3c81966d8d7eaf2d245323d711eeb8171af7af672794c"
+  },
+  {
+    "module": "tail_40x6.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4a745765763164f63b38db22f5ee0c188cd8d42db91e53caabd8ce37bf3f6072",
+    "current_sha256": "4a745765763164f63b38db22f5ee0c188cd8d42db91e53caabd8ce37bf3f6072"
+  },
+  {
+    "module": "GenericSerializer_TLBeatw87_f32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "425b696f02df06771408f78208b88c827ce99ef91882326bf27f24b56abfd90a",
+    "current_sha256": "425b696f02df06771408f78208b88c827ce99ef91882326bf27f24b56abfd90a"
+  },
+  {
+    "module": "I_MEM_6.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "003a0c8e4dcbffebe21709a4a74c6901e19d52ac78c18bf305b0fe13ceab4fb8",
+    "current_sha256": "939454632aa37e8f771096276fab44b7f07d1bbcfc7b4d670f7ef0eceec0547d"
+  },
+  {
+    "module": "TLFragmenter_CLINT.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1dee51841df4224783aeb41094aa73d954c1df1e17a759252aaba66185ff824d",
+    "current_sha256": "1dee51841df4224783aeb41094aa73d954c1df1e17a759252aaba66185ff824d"
+  },
+  {
+    "module": "ram_8x8.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "506cf00cc849706ff1a39429d875c725b5426cbb09bbe7c3c88456031ea12900",
+    "current_sha256": "506cf00cc849706ff1a39429d875c725b5426cbb09bbe7c3c88456031ea12900"
+  },
+  {
+    "module": "TLROM.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e18744cce37e7e3e9cb2707db7a4eb3bf19419368d3cd57e370881d89fe3e419",
+    "current_sha256": "e18744cce37e7e3e9cb2707db7a4eb3bf19419368d3cd57e370881d89fe3e419"
+  },
+  {
+    "module": "NonSyncResetSynchronizerPrimitiveShiftReg_d3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e6b4d14e7ff7fd8ebc9581de9b74edb96a0fb310f86f0b79e0f9ef7b5cb763d2",
+    "current_sha256": "e6b4d14e7ff7fd8ebc9581de9b74edb96a0fb310f86f0b79e0f9ef7b5cb763d2"
+  },
+  {
+    "module": "HellaCacheArbiter.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "236b8d9adc9f21e38b781772324ff527e84ca83bd01e66adbc4217f14b811321",
+    "current_sha256": "236b8d9adc9f21e38b781772324ff527e84ca83bd01e66adbc4217f14b811321"
+  },
+  {
+    "module": "mem.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "be8d2c08b79cf096e0fccd08c869aa878c283f5c8269212d5c7a972b446ca211",
+    "current_sha256": "be8d2c08b79cf096e0fccd08c869aa878c283f5c8269212d5c7a972b446ca211"
+  },
+  {
+    "module": "GenericSerializer_TLBeatw88_f32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c829773a651cb8438554f36d4d7a4680a83b2e460848d5b2993201dc48b754cb",
+    "current_sha256": "c829773a651cb8438554f36d4d7a4680a83b2e460848d5b2993201dc48b754cb"
+  },
+  {
+    "module": "TLAFromBeat_serial_tl_0_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9e64aa8c3ca83bae616d2f51ee33908b64ce9bebfd808ec30d289b037e85e4b3",
+    "current_sha256": "9e64aa8c3ca83bae616d2f51ee33908b64ce9bebfd808ec30d289b037e85e4b3"
+  },
+  {
+    "module": "DCacheDataArray.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "eadccec3fe7f45d7a67ed0235155e0b1ace543274a9ce9936b69563f71d6c692",
+    "current_sha256": "eadccec3fe7f45d7a67ed0235155e0b1ace543274a9ce9936b69563f71d6c692"
+  },
+  {
+    "module": "ram_2x118.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "75f3a320185fabaad5cf9c242d399ea63caca56196d47b0bed741c563673eda0",
+    "current_sha256": "75f3a320185fabaad5cf9c242d399ea63caca56196d47b0bed741c563673eda0"
+  },
+  {
+    "module": "BankedStore.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c47ae644385f5408cc7e3ed6f594bdeb59c49f0b8001b0b1c4fda8d1f768b91f",
+    "current_sha256": "c47ae644385f5408cc7e3ed6f594bdeb59c49f0b8001b0b1c4fda8d1f768b91f"
+  },
+  {
+    "module": "temp_muls_mem_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3103001e986a4a9771d0b5f1e94ba3069fe15c9f94398ed3de4bd4c1c0fb3dac",
+    "current_sha256": "829c8132ec701c4a63e169214756569f59f411b8eb8c5382690eb8cce8ca3f24"
+  },
+  {
+    "module": "InclusiveCacheControl.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4538dea98d22b556e363649eed4b6eb3729afa8eb917ac457a4008ae9857d753",
+    "current_sha256": "4538dea98d22b556e363649eed4b6eb3729afa8eb917ac457a4008ae9857d753"
+  },
+  {
+    "module": "Repeater_TLBundleA_a29d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "379a5c790d2e40cf307a5bd6f47c6540bae0ad3c96e884c40f22b822c10c943e",
+    "current_sha256": "379a5c790d2e40cf307a5bd6f47c6540bae0ad3c96e884c40f22b822c10c943e"
+  },
+  {
+    "module": "TileClockGater.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c0f72277094dc58c8b3e8ded705a0014b9673c05c045828c3e7fbbb610a724b0",
+    "current_sha256": "c0f72277094dc58c8b3e8ded705a0014b9673c05c045828c3e7fbbb610a724b0"
+  },
+  {
+    "module": "Queue1_SinkXRequest.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d0ae95005c2de5fad9fac4fc912e9b9bd01ffcc3cf7b78a4dfbc0b3b6a34f1d5",
+    "current_sha256": "d0ae95005c2de5fad9fac4fc912e9b9bd01ffcc3cf7b78a4dfbc0b3b6a34f1d5"
+  },
+  {
+    "module": "LevelGateway.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5b33b0ec1d57ac434fe601433797d6c931220874a026cc47714a5904d9f3bbfc",
+    "current_sha256": "5b33b0ec1d57ac434fe601433797d6c931220874a026cc47714a5904d9f3bbfc"
+  },
+  {
+    "module": "GenericDeserializer_TLBeatw87_f32_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "45ff2b8e15cc857737bb4f804f0e8361edde6cefc6cc763afe28282bd05fa432",
+    "current_sha256": "45ff2b8e15cc857737bb4f804f0e8361edde6cefc6cc763afe28282bd05fa432"
+  },
+  {
+    "module": "TLAsyncCrossingSource_a9d32s1k1z2u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ebbca50910a6d60a5262ec1503c2ed74c24b6201cfa94baa6f41e72ab33ed0f7",
+    "current_sha256": "ebbca50910a6d60a5262ec1503c2ed74c24b6201cfa94baa6f41e72ab33ed0f7"
+  },
+  {
+    "module": "Queue2_TLBundleB_a32d64s2k3z4c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1f4b50d2c951f4bf289d3817c16869915f1c601faf9ec63eafe7db57472f1e7f",
+    "current_sha256": "1f4b50d2c951f4bf289d3817c16869915f1c601faf9ec63eafe7db57472f1e7f"
+  },
+  {
+    "module": "Queue1_BundleMap.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0301fbb09b6a8a20012e35528e976362ed53c295d583b539dadf46feb11acf6a",
+    "current_sha256": "0301fbb09b6a8a20012e35528e976362ed53c295d583b539dadf46feb11acf6a"
+  },
+  {
+    "module": "Queue1_TLBundleD_a26d64s11k1z2u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ae6445f82cfd306fdaa5b01a4defe0791b48e806e2fc192ffc5ffa97f982228d",
+    "current_sha256": "ae6445f82cfd306fdaa5b01a4defe0791b48e806e2fc192ffc5ffa97f982228d"
+  },
+  {
+    "module": "TilePRCIDomain.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "cd64a7250ee9ac698a278c25b7188b46ed1cdd4dd4f5584cec95b641277f73e5",
+    "current_sha256": "cd64a7250ee9ac698a278c25b7188b46ed1cdd4dd4f5584cec95b641277f73e5"
+  },
+  {
+    "module": "Arbiter3_LLWB.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f38f3029a8522e1c7c25ad15d20f30ba38abea993c2c0d3094ea8e6252292265",
+    "current_sha256": "f38f3029a8522e1c7c25ad15d20f30ba38abea993c2c0d3094ea8e6252292265"
+  },
+  {
+    "module": "FP32AccumulatorAdd.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1c948924f57af68a72812b018e66c1d7a3dbd18d0eaf92b4938e9c81a9920d84",
+    "current_sha256": "c9d687a7878cb3fd2aea99e1a682007b41be248b33973105aeae4933558de8f0"
+  },
+  {
+    "module": "ResetCatchAndSync_d3_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1b32d6cb5724c39f5d682cbeccf4e3a5c3dedbfcfa9231234dd7e107ad9d2811",
+    "current_sha256": "1b32d6cb5724c39f5d682cbeccf4e3a5c3dedbfcfa9231234dd7e107ad9d2811"
+  },
+  {
+    "module": "ITLB.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f0e4e652b4e7e0d83854657a30e7f0ecd77af7b78143810a02d2a49951a768eb",
+    "current_sha256": "f0e4e652b4e7e0d83854657a30e7f0ecd77af7b78143810a02d2a49951a768eb"
+  },
+  {
+    "module": "RVCExpander.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "63a103e771cddd879384cef89862693b708480e90686df5f4ac8f4d8469c36b3",
+    "current_sha256": "63a103e771cddd879384cef89862693b708480e90686df5f4ac8f4d8469c36b3"
+  },
+  {
+    "module": "TLAtomicAutomata_cbus.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "623cd913233a48ea757d3b303af4095b3e9dee4286e08f2b2132ab0f11fa0f58",
+    "current_sha256": "623cd913233a48ea757d3b303af4095b3e9dee4286e08f2b2132ab0f11fa0f58"
+  },
+  {
+    "module": "DecoupledSerialPhy.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0fdf9b4701bf1fd4c0232f234805babc8c36a9037c3073cfa55281fcb310fcc8",
+    "current_sha256": "0fdf9b4701bf1fd4c0232f234805babc8c36a9037c3073cfa55281fcb310fcc8"
+  },
+  {
+    "module": "PMAChecker.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "497a273d083781e83be072c57ab65ddfaa31cca84c7e95d18235f228a8e9ca4d",
+    "current_sha256": "497a273d083781e83be072c57ab65ddfaa31cca84c7e95d18235f228a8e9ca4d"
+  },
+  {
+    "module": "Queue1_TLBundleA_a14d64s7k1z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e6feeb4c70120acbffa446b0b2d9d89515beb5b5a72191a5ae14493928d76f47",
+    "current_sha256": "e6feeb4c70120acbffa446b0b2d9d89515beb5b5a72191a5ae14493928d76f47"
+  },
+  {
+    "module": "temp_muls_mem_18.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7dd3bcd7bd7f372b8204319837b08c4ce9ff03fd914639bbb1b0d7d66e6feaa5",
+    "current_sha256": "3e95da3bf5240e4566267b7d554bf69bdf6243ca5cea5362bf9d55f5aa186b01"
+  },
+  {
+    "module": "TLBuffer_a21d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4ec46b7aeb7ac573ec3e430f7ca37a8d7db09670b16c2c65f1c81e740c88147a",
+    "current_sha256": "4ec46b7aeb7ac573ec3e430f7ca37a8d7db09670b16c2c65f1c81e740c88147a"
+  },
+  {
+    "module": "temp_muls_mem_23.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "2ec87848fcc9b161c4786e030f1f1ea481ec841820354ad57ff2dc47c4954a14",
+    "current_sha256": "65f5c1b64822a2f3bfef900a98416820cdfce4b1fc602a3613fc3d6601d0922e"
+  },
+  {
+    "module": "FixedClockBroadcast_7.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e712f14e3a015a48b0f99824f9fb78acbf8655104625d3daff69e8d3b9e986fb",
+    "current_sha256": "e712f14e3a015a48b0f99824f9fb78acbf8655104625d3daff69e8d3b9e986fb"
+  },
+  {
+    "module": "I_MEM_7.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "275e248dde681512ee7a4ed1e71bb216efd0f3465846dc18ec90d154f516f431",
+    "current_sha256": "d28b97de978743d462af81949108614d97ef0392f07bf48249f3f9e2acb50d2c"
+  },
+  {
+    "module": "Queue2_TLBundleD_a32d64s3k3z3c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "535c0a3d12498c9593281e71e56eed8f05d559f59d15e0ff188d2a9ff93ec84c",
+    "current_sha256": "535c0a3d12498c9593281e71e56eed8f05d559f59d15e0ff188d2a9ff93ec84c"
+  },
+  {
+    "module": "ram_2x69.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d77e3910cf5ad03536332a7d864ea8cfab6ff2a855421a51c1044d822e140b62",
+    "current_sha256": "d77e3910cf5ad03536332a7d864ea8cfab6ff2a855421a51c1044d822e140b62"
+  },
+  {
+    "module": "ClockCrossingReg_w32_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "574d3f06d710c78b16b67dcdbd77b95c775fa7c4b3b943a7af71c0e9af2486fc",
+    "current_sha256": "574d3f06d710c78b16b67dcdbd77b95c775fa7c4b3b943a7af71c0e9af2486fc"
+  },
+  {
+    "module": "AsyncValidSync_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f5c06cf3dda3a970bb49d8ff5745a4e9bccccf74b1bc0cd36ca9a9445197f782",
+    "current_sha256": "f5c06cf3dda3a970bb49d8ff5745a4e9bccccf74b1bc0cd36ca9a9445197f782"
+  },
+  {
+    "module": "ram_8x3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "dd1f56cd0b87368c1d95a7bb13189661419e3cd1e0e6f315698ea04bff0e3e69",
+    "current_sha256": "dd1f56cd0b87368c1d95a7bb13189661419e3cd1e0e6f315698ea04bff0e3e69"
+  },
+  {
+    "module": "I_MEM_10.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "26cdda28a6dae71986b8e3d7eabc04d63c153aa412432356ccd93af790912c57",
+    "current_sha256": "42f0729b9424493f8eedf8678ffea932b68c07d6c0839fcf974a59699485895a"
+  },
+  {
+    "module": "ram_sink_2x3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "88d1182d3733f40a926810ef144689b2d41608226e93b91b76165d3b01230518",
+    "current_sha256": "88d1182d3733f40a926810ef144689b2d41608226e93b91b76165d3b01230518"
+  },
+  {
+    "module": "SourceA.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e91b5298c989866b2c0b53b87e8c24390178a1149c77095f7309841969f702eb",
+    "current_sha256": "e91b5298c989866b2c0b53b87e8c24390178a1149c77095f7309841969f702eb"
+  },
+  {
+    "module": "ram_flit_8x32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f6c8bd39baf680abf31d5786ff1ca772e98ce57c791286caf93834a2814e99f6",
+    "current_sha256": "f6c8bd39baf680abf31d5786ff1ca772e98ce57c791286caf93834a2814e99f6"
+  },
+  {
+    "module": "Rocket.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ebd3f4775376ec5137fa17b3c9764df51472280ed159f952699bc39f0f7aeb62",
+    "current_sha256": "ebd3f4775376ec5137fa17b3c9764df51472280ed159f952699bc39f0f7aeb62"
+  },
+  {
+    "module": "TLInterconnectCoupler_pbus_to_bootaddressreg.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "151003e239439e8051a38e014f1adb1ea83e39a2b98af36bf46316b48c06505f",
+    "current_sha256": "151003e239439e8051a38e014f1adb1ea83e39a2b98af36bf46316b48c06505f"
+  },
+  {
+    "module": "temp_muls_mem_31.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "8d3220f7976a0209f267268a7c1f59ec1ac597ad56293d4e49a27157346097f9",
+    "current_sha256": "99b36b7f50c2dc6e605f8d36ae4932781d2c16ce96c2b597a7765d4516c70cba"
+  },
+  {
+    "module": "Queue2_TLBundleD_a29d64s7k1z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5d291e5eed21f3757dd831c840214d84db0f9ce37875e0550322454799b294d9",
+    "current_sha256": "5d291e5eed21f3757dd831c840214d84db0f9ce37875e0550322454799b294d9"
+  },
+  {
+    "module": "PeripheryBus_pbus.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "686de95c7153ec0939afe994f098e582e47e70ed4eb1b35ca40bead6c03a1c4c",
+    "current_sha256": "686de95c7153ec0939afe994f098e582e47e70ed4eb1b35ca40bead6c03a1c4c"
+  },
+  {
+    "module": "I_MEM_21.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "413538077449a8bd0e91b8ec929fbcd757c77402465f82a990969f93094aaf28",
+    "current_sha256": "99b1b4e50e8274ba06dcf2aad4d89b793b86e8c4bce4f120744164ef5b18099d"
+  },
+  {
+    "module": "GenericDeserializer_TLBeatw10_f32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c06e57c04cc3cf1c65035567c73506971ddd3e1ae280e5c686ce3c8bb52bccd4",
+    "current_sha256": "c06e57c04cc3cf1c65035567c73506971ddd3e1ae280e5c686ce3c8bb52bccd4"
+  },
+  {
+    "module": "RoundAnyRawFNToRecFN_ie8_is26_oe8_os24.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9a25b1264305b8c7ce712845fe5298182bf2ce0516d98e68527b045ae59121d7",
+    "current_sha256": "9a25b1264305b8c7ce712845fe5298182bf2ce0516d98e68527b045ae59121d7"
+  },
+  {
+    "module": "TLEFromBeat_SerialRAM_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1374dd4273233e7e45184d9c9325d2315503f94014309dcf3c942f52217b9e3f",
+    "current_sha256": "1374dd4273233e7e45184d9c9325d2315503f94014309dcf3c942f52217b9e3f"
+  },
+  {
+    "module": "TLXbar_pbus_out_i1_o2_a29d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "24006ec222826051c77d1059b6b9a08eb0c267a97dd74d3031808fc40f7a87bd",
+    "current_sha256": "24006ec222826051c77d1059b6b9a08eb0c267a97dd74d3031808fc40f7a87bd"
+  },
+  {
+    "module": "TLBuffer_a29d64s7k1z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c1781d205482015c82f04ae5a286c7c869572f77c4e1a690747ee43546f136fb",
+    "current_sha256": "c1781d205482015c82f04ae5a286c7c869572f77c4e1a690747ee43546f136fb"
+  },
+  {
+    "module": "temp_muls_mem_21.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "163251bb4303f6938d49988971a7d2a90ac23cceed24274d67b43c81aad3d140",
+    "current_sha256": "d22fc5d1cc0ae30a268d7e32bc04d59e84e3cbc78b2c60bbb8218f29c0d7e99f"
+  },
+  {
+    "module": "temp_muls_mem_13.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e347d891356396996cef8d6fd2b0c11e28725a65d515feb5eb2e9e77c5a62a17",
+    "current_sha256": "bec35abc86e8dc45ded078826534b3ae6a03a2f2c5b12aee1eb0f03a5c2bf0b8"
+  },
+  {
+    "module": "IntSyncCrossingSource_n1x1_Registered.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a90a0e00407961b45367fa70541472b11777bcb94089ea8f88dc6d58c55a963e",
+    "current_sha256": "a90a0e00407961b45367fa70541472b11777bcb94089ea8f88dc6d58c55a963e"
+  },
+  {
+    "module": "I_MEM_28.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1f968732990a85712ad56eaecb672046703c333a079065c8e034df2311a752d1",
+    "current_sha256": "988625d17065dc9b09c39c48ec8c88e922a2208f823e09383ca29790af9028a9"
+  },
+  {
+    "module": "Repeater_TLBundleA_a13d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "696b939aae8a61fccc9e2db73caf8d1a82b9a1f660e4e68d2568698b1cc71a92",
+    "current_sha256": "696b939aae8a61fccc9e2db73caf8d1a82b9a1f660e4e68d2568698b1cc71a92"
+  },
+  {
+    "module": "W_MEM_1_4.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c0bc3acdf41a388956200368cfe6f2c2bdab59ac246a43500b329e6a499dc5ef",
+    "current_sha256": "00b303f5378d8d73dae7faf4ce7b6a81fe534ec7172797a48e44bfc27841fbc8"
+  },
+  {
+    "module": "Queue2_TLBundleA_a21d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0fe0f91f6bc302cd8dffd2f69a90a0c85259e0bc190d89e16fbf98b0437ab924",
+    "current_sha256": "0fe0f91f6bc302cd8dffd2f69a90a0c85259e0bc190d89e16fbf98b0437ab924"
+  },
+  {
+    "module": "ListBuffer_PutBufferAEntry_q40_e40.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "136ed8e76074bd0b71381cfc09d3c125dac744cb6cf8c5889ab82f56ec0ddf3e",
+    "current_sha256": "136ed8e76074bd0b71381cfc09d3c125dac744cb6cf8c5889ab82f56ec0ddf3e"
+  },
+  {
+    "module": "PlusArgTimeout.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7e0f1636814d304aa4a59f49890063adac8ef14849f52341617af94e40ec8dc4",
+    "current_sha256": "7e0f1636814d304aa4a59f49890063adac8ef14849f52341617af94e40ec8dc4"
+  },
+  {
+    "module": "TLInterconnectCoupler_pbus_to_device_named_uart_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e852e04867fe36427ecb1624c26380af5083d44b204d998714d36fefeac72555",
+    "current_sha256": "e852e04867fe36427ecb1624c26380af5083d44b204d998714d36fefeac72555"
+  },
+  {
+    "module": "TLDFromBeat_SerialRAM_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "570a4801ff76c74f64184e562f768629e3064b392c434c2630a274f70700e2c5",
+    "current_sha256": "570a4801ff76c74f64184e562f768629e3064b392c434c2630a274f70700e2c5"
+  },
+  {
+    "module": "I_MEM_1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "115020f1bdd23bb74fd770736c7c31f083ea74b7643c2b79b347cc3a1a28fdbb",
+    "current_sha256": "c437e4d76c2bf5623a4d53a08b22faecc365eb244bbe8f9c6b8320c21d50ce08"
+  },
+  {
+    "module": "Queue1_RoCCResponse.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3cf53c577fb2a2292d4f4b1c31992b13fad28c21a36373e6f8c933ec23a27ad3",
+    "current_sha256": "3cf53c577fb2a2292d4f4b1c31992b13fad28c21a36373e6f8c933ec23a27ad3"
+  },
+  {
+    "module": "TLError.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "19456ea85f55177a811ad859babde09af783427e0230a869b40f058922fe071f",
+    "current_sha256": "19456ea85f55177a811ad859babde09af783427e0230a869b40f058922fe071f"
+  },
+  {
+    "module": "TLDebugModuleOuterAsync.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9c1db5efbe12650a1e21e3f5fb91101ada9ed67b7d34125ca54ac73d9dc16786",
+    "current_sha256": "9c1db5efbe12650a1e21e3f5fb91101ada9ed67b7d34125ca54ac73d9dc16786"
+  },
+  {
+    "module": "TLEToBeat_SerialRAM_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9ef501966ec9ea5ff050bb98a7e16832652cdd3440f1bbc24f58725fb6cfd912",
+    "current_sha256": "9ef501966ec9ea5ff050bb98a7e16832652cdd3440f1bbc24f58725fb6cfd912"
+  },
+  {
+    "module": "temp_muls_mem_24.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "47a045af9ac9f0f1af7769c28b23b62b7d977b860ff132d4d5e1a2387be0df50",
+    "current_sha256": "92d151b2ada1621f41eb81e474ca4cc4fce463afde16e7c27e02b778934f262b"
+  },
+  {
+    "module": "GenericDeserializer_TLBeatw88_f32_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "cee96e5f0ca6353236533689f58be268ee6834fb441d177d19aeab00de60900a",
+    "current_sha256": "cee96e5f0ca6353236533689f58be268ee6834fb441d177d19aeab00de60900a"
+  },
+  {
+    "module": "ClockGroupCombiner.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5679d851200caa59de80076bd0c71143ac0a0752d72529a0d8e596298991eb0e",
+    "current_sha256": "5679d851200caa59de80076bd0c71143ac0a0752d72529a0d8e596298991eb0e"
+  },
+  {
+    "module": "ram_2x64.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c1cdf3a5d9c03defecf01be2da1d31db5735957501ad75b065c184ff6f3e29fa",
+    "current_sha256": "c1cdf3a5d9c03defecf01be2da1d31db5735957501ad75b065c184ff6f3e29fa"
+  },
+  {
+    "module": "PhitArbiter_p32_f32_n5.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f3f72e188252848fd996fc785b3614406ca96f81c6f263d6b072a141e6b3465a",
+    "current_sha256": "f3f72e188252848fd996fc785b3614406ca96f81c6f263d6b072a141e6b3465a"
+  },
+  {
+    "module": "RocketALU.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "549eedbdd5962cb352ff1ed6dc21dad40f79eaa5739e7d8b354567b03e7c79e9",
+    "current_sha256": "549eedbdd5962cb352ff1ed6dc21dad40f79eaa5739e7d8b354567b03e7c79e9"
+  },
+  {
+    "module": "W_MEM_0_1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9f34c55903607fe7abd664cf10210c9a9806547a414cf83ab4c21afcd08cff92",
+    "current_sha256": "4882f64704b547d502dae1063a31cda2c7b68c7086521c0f11361fb3acbfbf84"
+  },
+  {
+    "module": "OptimizationBarrier_PTE.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f8f7b8d211015a1daa329100146f8b2f25890dd78b25cce23e6bdc2ab56f0001",
+    "current_sha256": "f8f7b8d211015a1daa329100146f8b2f25890dd78b25cce23e6bdc2ab56f0001"
+  },
+  {
+    "module": "MaxPeriodFibonacciLFSR.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0333827da74646d97b57431c2fca3781705b0c3d19decb2eaaa3cd4dd60077a4",
+    "current_sha256": "0333827da74646d97b57431c2fca3781705b0c3d19decb2eaaa3cd4dd60077a4"
+  },
+  {
+    "module": "data_16x65.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "223b7db9f5f95c7b33d03468f5b0f85ddb25f0026ab4facd11c933316ad536f3",
+    "current_sha256": "223b7db9f5f95c7b33d03468f5b0f85ddb25f0026ab4facd11c933316ad536f3"
+  },
+  {
+    "module": "ActivationAddressCounter.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4b02b1731bb817de53eff18cfba40fbf1b2d270c371101a4b9d061e5e1236a5c",
+    "current_sha256": "e6ef92c39e6b5db20b36ef3670e4c7fd423e891a5c9ad65596c5ddf81aa4ed90"
+  },
+  {
+    "module": "SourceC.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1a3e034731bdaab7357c26f554df6594f6d788317832faba65b4b5a4967d1c12",
+    "current_sha256": "1a3e034731bdaab7357c26f554df6594f6d788317832faba65b4b5a4967d1c12"
+  },
+  {
+    "module": "AXI4IdIndexer.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ed71d4f247048a16e4554015946fff232f4b90d939b8702af45f285661bb9857",
+    "current_sha256": "ed71d4f247048a16e4554015946fff232f4b90d939b8702af45f285661bb9857"
+  },
+  {
+    "module": "ChunkInfoModule_D.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f74c757d49c604465ee152b776f9fe4f2105e5335978a9103196e1f2fad055b4",
+    "current_sha256": "19484a451feb9e9953054bfa919943cbbbbeaf124be417923e75cee49c00f797"
+  },
+  {
+    "module": "CLINT.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "848cb8a5a9f84319ed1da006b931e2759262e08c9bb18da72b00a1213c9b7fcb",
+    "current_sha256": "848cb8a5a9f84319ed1da006b931e2759262e08c9bb18da72b00a1213c9b7fcb"
+  },
+  {
+    "module": "TLBuffer_a32d64s6k3z3c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1dbe46a93e2452f42247e045e2e531585b0321b20da04d9f1909ee799dd4df8d",
+    "current_sha256": "1dbe46a93e2452f42247e045e2e531585b0321b20da04d9f1909ee799dd4df8d"
+  },
+  {
+    "module": "Queue2_TLBundleE_a32d64s2k3z4c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "71fbbc977a219cd63b2512e847154414008b513825f7fcc706450b764242b85a",
+    "current_sha256": "71fbbc977a219cd63b2512e847154414008b513825f7fcc706450b764242b85a"
+  },
+  {
+    "module": "ram_2x79.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0a8d19ae9103936811fd4d806110fb2341be99261bead0ae60c2b62f3a083d0c",
+    "current_sha256": "0a8d19ae9103936811fd4d806110fb2341be99261bead0ae60c2b62f3a083d0c"
+  },
+  {
+    "module": "temp_muls_mem_14.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a622c4454e08a1a96a0755b055643840795efeffa3f517a8a3c9b3c4705b9290",
+    "current_sha256": "2e76e6c8205337d63462bf184ebd2b743af781c0203a2f634c62dd420e6da7cd"
+  },
+  {
+    "module": "W_MEM_1_9.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "13d241225ec303298c1b7b267c43b759291d71094acba8b51be2a01bd2e6ed20",
+    "current_sha256": "40317372e6531de9c5e00ed18303cf25dbf6ebb3c85ec92eb7ab23c2e74d5bb9"
+  },
+  {
+    "module": "TLEFromBeat_serial_tl_0_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "03d9b892bc4dc993aca64013fd4895ef228f691f4404b87e047bc98cc7730cd8",
+    "current_sha256": "03d9b892bc4dc993aca64013fd4895ef228f691f4404b87e047bc98cc7730cd8"
+  },
+  {
+    "module": "Queue2_TLBundleA_a32d64s1k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6099025420d70a01c5d1efda8a344d576e3dfc24c504da414da3d4666ea6b160",
+    "current_sha256": "6099025420d70a01c5d1efda8a344d576e3dfc24c504da414da3d4666ea6b160"
+  },
+  {
+    "module": "FixedClockBroadcast_3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "bdadd908a5592992f87d98b41db3d9802c25fefc88ca70dbacc17ad6d12e691d",
+    "current_sha256": "bdadd908a5592992f87d98b41db3d9802c25fefc88ca70dbacc17ad6d12e691d"
+  },
+  {
+    "module": "ram_2x83.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a8f9c0c680c8da9c8e1d030dffa47457cbfabe28d997ee9f4c91dc33ae1a3c9b",
+    "current_sha256": "a8f9c0c680c8da9c8e1d030dffa47457cbfabe28d997ee9f4c91dc33ae1a3c9b"
+  },
+  {
+    "module": "I_MEM_20.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6347fe1fbeb69a9dfd36f9ab449375780384a91f051b8f089bbc679ab5cff9b3",
+    "current_sha256": "f514c24a9b49bc0ffeac74f683b9abac718d2652f59b6390055e49d3830b8cf1"
+  },
+  {
+    "module": "TLAtomicAutomata_pbus.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "efe0d4a636e85bc409db29c3d6e8dbdd71b0b53a3fb70c2549ed4b5f752ae56c",
+    "current_sha256": "efe0d4a636e85bc409db29c3d6e8dbdd71b0b53a3fb70c2549ed4b5f752ae56c"
+  },
+  {
+    "module": "OptimizationBarrier_UInt.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0512a8fb5aca8841b1d25e7813dc54164c0afba89f5ea4f93a55e52e6301ebc9",
+    "current_sha256": "0512a8fb5aca8841b1d25e7813dc54164c0afba89f5ea4f93a55e52e6301ebc9"
+  },
+  {
+    "module": "FixedClockBroadcast_2.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5618e24ccab40172f3c3d6b810078664d790ea53e5c20c4cd051ab02ffc2a885",
+    "current_sha256": "5618e24ccab40172f3c3d6b810078664d790ea53e5c20c4cd051ab02ffc2a885"
+  },
+  {
+    "module": "Arbiter2_HellaCacheReq.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "68f365b81ea6f2fcac1a3cd979a77e50be688eb85e521472ff48ffd6767d281f",
+    "current_sha256": "68f365b81ea6f2fcac1a3cd979a77e50be688eb85e521472ff48ffd6767d281f"
+  },
+  {
+    "module": "TLFragmenter_TileResetSetter.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "bf946887654859008ba2beb7c03eb437828c826d40611f1fb7bce65738361dca",
+    "current_sha256": "bf946887654859008ba2beb7c03eb437828c826d40611f1fb7bce65738361dca"
+  },
+  {
+    "module": "CaptureChain_JTAGIdcodeBundle.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6d466fede3930d9ccf02a58095806862db1baf5e7e4c62b5020b4e4d5dd568c0",
+    "current_sha256": "6d466fede3930d9ccf02a58095806862db1baf5e7e4c62b5020b4e4d5dd568c0"
+  },
+  {
+    "module": "TLDebugModuleOuter.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "38e8531605fe1833740881ff00da79ac38d0210b3bd9e2f98a01d042e829e243",
+    "current_sha256": "38e8531605fe1833740881ff00da79ac38d0210b3bd9e2f98a01d042e829e243"
+  },
+  {
+    "module": "temp_muls_mem_29.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "15ce5e36a873def2037e1b67b3786bb6842f4a5a31f953f7cd57646f99816fd4",
+    "current_sha256": "bd4b8a3aa7fdf03e97e872fa4c59429b4be9032ddebc815f64fd58c4bc441c07"
+  },
+  {
+    "module": "TLDFromBeat_serial_tl_0_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d1489c8993d8fcf1ab677bca3013cd297904e3aff182e3bab70e8f699ebe0f90",
+    "current_sha256": "d1489c8993d8fcf1ab677bca3013cd297904e3aff182e3bab70e8f699ebe0f90"
+  },
+  {
+    "module": "W_MEM_0_2.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "50865be52ec40350cfce5c3d478cbb427f1e481dc2121f2241b23cb3164c997a",
+    "current_sha256": "1b836b5be752940485880b565d991f7ea00927c14d7757fb418f4122591141f7"
+  },
+  {
+    "module": "ChunkInfoModule_A.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "99b77f84713167413f2fd5755019d54976babb701b7d77f6307cbc829c7aa459",
+    "current_sha256": "01ef5f154fb6a210fd0d626ff465c4adc4e110afedf9e4c6cb175686ec3431f1"
+  },
+  {
+    "module": "TLCFromBeat_SerialRAM_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "cdea8ad7ac6c140369a144bfa5d9203887c0b4477a826816f41a2cb2e115d390",
+    "current_sha256": "cdea8ad7ac6c140369a144bfa5d9203887c0b4477a826816f41a2cb2e115d390"
+  },
+  {
+    "module": "W_MEM_0_9.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "edab9a04dce5aab339b606ccd5109618bceab14a70e71f2a5fc906d77f559893",
+    "current_sha256": "4fa37bb7ca6a542658d3afd5eb0254d30dc48dee742e0c5e91714c3bcd54e076"
+  },
+  {
+    "module": "TLBuffer_a26d64s11k1z2u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "43cfd1088058a43b2b03e0c835d623087e050b23b8ce4a984f2d3c0a358c286b",
+    "current_sha256": "43cfd1088058a43b2b03e0c835d623087e050b23b8ce4a984f2d3c0a358c286b"
+  },
+  {
+    "module": "AddRecFN.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0ecf19bea6912ec2fa2df82dea137a07d5eff7335e11d6b2df0089ed81cfc169",
+    "current_sha256": "0ecf19bea6912ec2fa2df82dea137a07d5eff7335e11d6b2df0089ed81cfc169"
+  },
+  {
+    "module": "temp_muls_mem_7.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1ec6c3e4fdb0cf92ca6eaf7f921358f9eef43d04ed2e0b5cfb5a2498cb1d1e8c",
+    "current_sha256": "742e5a621c638db3e581f80cf001f1cf2080f7d8394e1d0c2816f28274532423"
+  },
+  {
+    "module": "Queue1_TLBundleD_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "2b32bd47393f0e32fee38c360816d70aa3fa969822d66f07e817661adef11a2c",
+    "current_sha256": "2b32bd47393f0e32fee38c360816d70aa3fa969822d66f07e817661adef11a2c"
+  },
+  {
+    "module": "W_MEM_0_13.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0d49b9b9139d582c02701068bb9232b27efd039224cc637f3266ff7df8f057d2",
+    "current_sha256": "de9cd4fdd08506b6f5de2b2aabaa218aa23dc36c796a8d119fa689489e2e6976"
+  },
+  {
+    "module": "CLINTClockSinkDomain.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "92e9cdb4b53439c32941e4251e1d2e99f3a1f798f0eab8828891be812bd17135",
+    "current_sha256": "92e9cdb4b53439c32941e4251e1d2e99f3a1f798f0eab8828891be812bd17135"
+  },
+  {
+    "module": "ram_2x106.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b3c647f2ba0036071487917058e9a0068c990f378051e5eb41eef3f1fa1caef2",
+    "current_sha256": "b3c647f2ba0036071487917058e9a0068c990f378051e5eb41eef3f1fa1caef2"
+  },
+  {
+    "module": "DmaModule.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3b713e028f6363dae447a8d3c6826ad916222431515c14c719332057f5e37883",
+    "current_sha256": "18eb312c910ce01b5ff7ad994da86e13e7133e37af7faa889138097f0dd40f48"
+  },
+  {
+    "module": "TLAFromBeat_SerialRAM_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "efb806389f346af66d4ce29282248537fd532c1a30b9a04d4f788fb16d9e1bd9",
+    "current_sha256": "efb806389f346af66d4ce29282248537fd532c1a30b9a04d4f788fb16d9e1bd9"
+  },
+  {
+    "module": "data_40x73.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4ba082823059b74d90cd3e4a8bd0e78d740d0ba3a4cee0d9a70727c6f67f73ba",
+    "current_sha256": "4ba082823059b74d90cd3e4a8bd0e78d740d0ba3a4cee0d9a70727c6f67f73ba"
+  },
+  {
+    "module": "W_MEM_0_8.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5553e9edecea966e35a23b69ae14056735a864558954c31ff06c4adc2fa9925c",
+    "current_sha256": "5edcbd1cc1eb77bb37c2c2a73549daaf74d43bb54d29dde0476c3a22fa545a74"
+  },
+  {
+    "module": "ram_flit_8x32_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f5c771dee67b3e54c893344453451fb0e638cc027cf28540217955787fbba582",
+    "current_sha256": "f5c771dee67b3e54c893344453451fb0e638cc027cf28540217955787fbba582"
+  },
+  {
+    "module": "W_MEM_1_15.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "25d691c2006ec8cffa560e0b0f553736777a1941aa8c21e857f409eaadc3a2a9",
+    "current_sha256": "d64fd6eb09fb916c196a6002a1ffd862ddf07e27d327ad3add5c8d60498d314e"
+  },
+  {
+    "module": "temp_muls_mem_12.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "db54109f019039bc1a01ae4ad0d3228787230bf46b481338d6c6afd2cee3b295",
+    "current_sha256": "0147678cf2d84735702bea5e2085135eef759d14e4e8b1510735f54b7fe727a3"
+  },
+  {
+    "module": "ram_4x64.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f0289c04b5baee60e209eda4b57510e6cb3c4d2d5c25b42321c0cce9c4ec574a",
+    "current_sha256": "f0289c04b5baee60e209eda4b57510e6cb3c4d2d5c25b42321c0cce9c4ec574a"
+  },
+  {
+    "module": "I_MEM_24.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "2717a1f5ff964a1bf514021194e866ef4565965d80a52ebcb34290e670a1e555",
+    "current_sha256": "ca160a63c6f4016f9a509bc65640edee0a04059462e76285527d1433f7a2f485"
+  },
+  {
+    "module": "SimpleHellaCacheIF.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "424adb74fcd525b754f6f5953a39bf5f4f162f18de756d6dc99ea62a9d8166bc",
+    "current_sha256": "424adb74fcd525b754f6f5953a39bf5f4f162f18de756d6dc99ea62a9d8166bc"
+  },
+  {
+    "module": "CaptureUpdateChain_DMIAccessCapture_To_DMIAccessUpdate.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "aca9fc5d2a6d38f84d6f3a46f069db3ad57d6966de18490bc2ebcd36169344d0",
+    "current_sha256": "aca9fc5d2a6d38f84d6f3a46f069db3ad57d6966de18490bc2ebcd36169344d0"
+  },
+  {
+    "module": "TLFragmenter_UART.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4eca237fdfa528681238d438a0759d064e370e8b42c1161b10d9d4eaf76110a3",
+    "current_sha256": "4eca237fdfa528681238d438a0759d064e370e8b42c1161b10d9d4eaf76110a3"
+  },
+  {
+    "module": "Arbiter2_Valid_PTWReq.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3a354cf30caff0defcd77fcb6455f3ff96d53f1fe0e347368834b54f106fa346",
+    "current_sha256": "3a354cf30caff0defcd77fcb6455f3ff96d53f1fe0e347368834b54f106fa346"
+  },
+  {
+    "module": "TLBuffer_a32d64s5k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e8f8b0c85d9177a47d746525e33fe8d69577ef5bd822a757b83d8685b17fe4b7",
+    "current_sha256": "e8f8b0c85d9177a47d746525e33fe8d69577ef5bd822a757b83d8685b17fe4b7"
+  },
+  {
+    "module": "Repeater_TLBundleA_a28d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1ed84c6ba5611ca7e81e62b47dd70cce81e8d418c544059976144a491919a882",
+    "current_sha256": "1ed84c6ba5611ca7e81e62b47dd70cce81e8d418c544059976144a491919a882"
+  },
+  {
+    "module": "Queue8_Flit_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4eb6b32eed779c529ca7a2be81dde504f359e6cc6cce38014050aa5879ce6b54",
+    "current_sha256": "4eb6b32eed779c529ca7a2be81dde504f359e6cc6cce38014050aa5879ce6b54"
+  },
+  {
+    "module": "I_MEM_2.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a2e83bea94ac059c1b41402703b0e90796e9ed875979a93ae2e7a5ba7080744d",
+    "current_sha256": "f4796ee02fea50d29d424b7f2c75430ba4cb3e154dcfee4eead68f21a6aa4bc7"
+  },
+  {
+    "module": "SerialTL0ClockSinkDomain.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6b83d04e619e111ddd31e79d75a2f42ccf868c3fc40cc2b3ce798d037fbfaa33",
+    "current_sha256": "6b83d04e619e111ddd31e79d75a2f42ccf868c3fc40cc2b3ce798d037fbfaa33"
+  },
+  {
+    "module": "I_MEM_18.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "318285ffb2b078cbb80c4894d0951b92f532d159fae091c936b1a067ea9e1fa4",
+    "current_sha256": "b7c35234d8e798dae9f60b85ecf9e7b0105187fc4de1699fa91f9ada17237f4f"
+  },
+  {
+    "module": "TLXbar_fbus_i2_o1_a32d64s5k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b13b54ffc515f6d97b3db025967b10678d2de8d483639538c526ecc9259d3eb5",
+    "current_sha256": "b13b54ffc515f6d97b3db025967b10678d2de8d483639538c526ecc9259d3eb5"
+  },
+  {
+    "module": "W_MEM_0_7.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "31dadf8685b52b6e087be2d96ba555f1d70038511bab9e991f7ff836a9e50377",
+    "current_sha256": "8ebc97b20e083f859f1e19be94c5501de127cedbe7639dbad0ab923e35dfe4cf"
+  },
+  {
+    "module": "memories_1_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6a3a9e3b8d2f0ddba96deccca299a989d2fa6d79e623ca92c65759c0f7121584",
+    "current_sha256": "f4b3746e94bf9f5c4919e445807fe9b6ea3239f5fc3ab0e2c69c137c2dab4372"
+  },
+  {
+    "module": "TLPLIC.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "abc5ece79af33b997db7d491e3e00c97181b1556685f85197549a3e7c7452afb",
+    "current_sha256": "abc5ece79af33b997db7d491e3e00c97181b1556685f85197549a3e7c7452afb"
+  },
+  {
+    "module": "PhitToFlit_p32_f32_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3c31601cd9c1e19798e1bfc1459c8ad619d093af401e042e1119ca10bebdf168",
+    "current_sha256": "3c31601cd9c1e19798e1bfc1459c8ad619d093af401e042e1119ca10bebdf168"
+  },
+  {
+    "module": "temp_muls_mem_11.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d303a0d47eac028bf76292f46dacf9a8786b037afaab96097fb3c2ef7fb8a936",
+    "current_sha256": "2ac990f66a5b83d39d9b6fedfd9e98bc5a6fe5c91099d0aa684ef5288447b855"
+  },
+  {
+    "module": "W_MEM_0_6.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d6a89f99558bf6ccd39bbe6050effb3a57f51d628a0232a41ab3ad8d9800029c",
+    "current_sha256": "89a063c2a1b1029d3863a19e5d7e0d32a7d0829f4412cb06f4a3ab9d479a4166"
+  },
+  {
+    "module": "ram_12x106.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "2ca2971bf443c271b4c15b73f3a2a4c0096611dc801a714f7d2c44f59e76129a",
+    "current_sha256": "2ca2971bf443c271b4c15b73f3a2a4c0096611dc801a714f7d2c44f59e76129a"
+  },
+  {
+    "module": "I_MEM_12.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "8dfd96c4c6ba2194f45a51375d886c9fa43ba30937797fd21c3c48878aaec618",
+    "current_sha256": "21e4647f9158b13f3dd81780dda1eb6ce51acf49bf1ea634eb65fe014bce9ad3"
+  },
+  {
+    "module": "Repeater_TLBundleA_a26d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5a80604917dce8c604f9d4aa4e7b119105e81a501a4c9c7b6885cd253418ee10",
+    "current_sha256": "5a80604917dce8c604f9d4aa4e7b119105e81a501a4c9c7b6885cd253418ee10"
+  },
+  {
+    "module": "GenericDeserializer_TLBeatw88_f32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ff35d254c44a103737dfffd9bf1c25aeaad3cc4767abe11d8b0c49372fe33853",
+    "current_sha256": "ff35d254c44a103737dfffd9bf1c25aeaad3cc4767abe11d8b0c49372fe33853"
+  },
+  {
+    "module": "W_MEM_1_5.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "42cbf3ba07540f3a668dfa0e88706421d7d4d51943c9ccf98c990dc59fd7f7f7",
+    "current_sha256": "b789dc1e4f3b9b69c9d25a7d052eb42add1d27163f695b92ea53cfa5ce6bc9e7"
+  },
+  {
+    "module": "GenericDeserializer_TLBeatw67_f32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "8e01d9019f715b147d49e5f67e6315164c2ca0d1448c7a731466748178bee312",
+    "current_sha256": "8e01d9019f715b147d49e5f67e6315164c2ca0d1448c7a731466748178bee312"
+  },
+  {
+    "module": "AsyncResetSynchronizerPrimitiveShiftReg_d3_i0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "05c3f0eca3dcc0696bf95af33c71bdf4d224543bf698f2bfb3a67d16ab4aa0fb",
+    "current_sha256": "05c3f0eca3dcc0696bf95af33c71bdf4d224543bf698f2bfb3a67d16ab4aa0fb"
+  },
+  {
+    "module": "ICache.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9d1c1b6893393dbe6eca9cdd2a4dc9562dbd2368c20ad6970fb27208526c33f2",
+    "current_sha256": "9d1c1b6893393dbe6eca9cdd2a4dc9562dbd2368c20ad6970fb27208526c33f2"
+  },
+  {
+    "module": "TLCFromBeat_serial_tl_0_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d888f2750021e20e58b5482f7ea528e8bc67619999cce777489ffce7c5048871",
+    "current_sha256": "d888f2750021e20e58b5482f7ea528e8bc67619999cce777489ffce7c5048871"
+  },
+  {
+    "module": "TLBuffer_a32d64s1k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "34af24a9f3c1575e7715a5cc2e571d9d8662a23ed852b7c03c9e39f031f080de",
+    "current_sha256": "34af24a9f3c1575e7715a5cc2e571d9d8662a23ed852b7c03c9e39f031f080de"
+  },
+  {
+    "module": "Queue2_TLBundleD_a28d64s4k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "709c04316a01daf6b301a634c6ebed4dd72675328ed1b8dc35bf960b9505609f",
+    "current_sha256": "709c04316a01daf6b301a634c6ebed4dd72675328ed1b8dc35bf960b9505609f"
+  },
+  {
+    "module": "cc_banks_1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "416621780cf7b1b6209e76ebf82d68b2d5335b60c5760abae7a988cc715c3c9f",
+    "current_sha256": "416621780cf7b1b6209e76ebf82d68b2d5335b60c5760abae7a988cc715c3c9f"
+  },
+  {
+    "module": "I_MEM_26.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "66735ed323acfa065963c6cea61d5be59e4dcc81c8b26f13b9458a561053d7c2",
+    "current_sha256": "ae4488f12af145666a478b2352a16a36928d23b98e718fb3385500214ab72217"
+  },
+  {
+    "module": "Repeater_TLBundleA_a21d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "fd6d7985e441f3a917ff03785c6a412c53c0484a9820fc703552c04c00d352fe",
+    "current_sha256": "fd6d7985e441f3a917ff03785c6a412c53c0484a9820fc703552c04c00d352fe"
+  },
+  {
+    "module": "AsyncResetSynchronizerShiftReg_w4_d3_i0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "862f5b3c19ecc8cd1eb3ccdf104b835224d702657ee4647633128e7bbffa0073",
+    "current_sha256": "862f5b3c19ecc8cd1eb3ccdf104b835224d702657ee4647633128e7bbffa0073"
+  },
+  {
+    "module": "RoundRawFNToRecFN_e8_s24.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "813f5ad13d1103f31bf1710972f1f1eef7dbba84dc4e93133296a42e117f25a6",
+    "current_sha256": "813f5ad13d1103f31bf1710972f1f1eef7dbba84dc4e93133296a42e117f25a6"
+  },
+  {
+    "module": "temp_muls_mem_16.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c88ed6547c2041fb878568dec38f8b9a113778842eafc728b1b51e03792cbaec",
+    "current_sha256": "ad14c371c2882180d28b1c9c3c9bf6defcb1e5cc2d16f51971bc3eeab8f226a4"
+  },
+  {
+    "module": "FlitToPhit_f32_p32_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ae106ae4401019d2c45820c678e6c006f14924c08bfdb8a357e1d236c6ed9847",
+    "current_sha256": "ae106ae4401019d2c45820c678e6c006f14924c08bfdb8a357e1d236c6ed9847"
+  },
+  {
+    "module": "OutputAccumulator.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "063b716e509c33cc84bf93ea3d6258a9a65e580259624083c88b6f34cef8a43c",
+    "current_sha256": "66c94d630a53e36a056abbadc5b124ba0f5aed54309ca64dbaeae6f69e9e4f4e"
+  },
+  {
+    "module": "Queue2_TLBundleA_a29d64s7k1z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "36491cd47cdd1f7dd278d7279dbc0b9953bb26edabad9fd2559dbb5a11f8bf7d",
+    "current_sha256": "36491cd47cdd1f7dd278d7279dbc0b9953bb26edabad9fd2559dbb5a11f8bf7d"
+  },
+  {
+    "module": "ram_2x114.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "42b4ec9feb08f91d907ccfa7dd96b6a2945637d59386d47ad2638db8717ccc87",
+    "current_sha256": "42b4ec9feb08f91d907ccfa7dd96b6a2945637d59386d47ad2638db8717ccc87"
+  },
+  {
+    "module": "ResetSynchronizerShiftReg_w1_d3_i0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "83e7fe04f5ef50404d2c901cc80381e724b162f8e1be92edcdf1a9c3e9412458",
+    "current_sha256": "83e7fe04f5ef50404d2c901cc80381e724b162f8e1be92edcdf1a9c3e9412458"
+  },
+  {
+    "module": "TLSerdesser_SerialRAM.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0145da7f528be0cf3800c42a565f4011bb5ce19f0bd011c31dbbc4d25f92bda9",
+    "current_sha256": "0145da7f528be0cf3800c42a565f4011bb5ce19f0bd011c31dbbc4d25f92bda9"
+  },
+  {
+    "module": "InclusiveCache.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d971799024d96aa91ce8ca2c51c7e36922c33ce033a00b248b746322e415ccc7",
+    "current_sha256": "d971799024d96aa91ce8ca2c51c7e36922c33ce033a00b248b746322e415ccc7"
+  },
+  {
+    "module": "GenericDeserializer_TLBeatw87_f32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "60e1d98755d26ce39a04855f75af6418b099d191df66a38113d495eacc3bd47b",
+    "current_sha256": "60e1d98755d26ce39a04855f75af6418b099d191df66a38113d495eacc3bd47b"
+  },
+  {
+    "module": "AsyncResetSynchronizerShiftReg_w1_d3_i0_1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0fe356f3b64ab9c5d7608732a9bb8f680aca7e55cb57d5a848da4cb65aeef896",
+    "current_sha256": "0fe356f3b64ab9c5d7608732a9bb8f680aca7e55cb57d5a848da4cb65aeef896"
+  },
+  {
+    "module": "temp_muls_mem_19.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "facd1a2195d9d8bf11250896b9fe2fff493daa582e57a9a7c18899e1dd898887",
+    "current_sha256": "399096bd81226a90ead52e9c90b36b39c5ad4e8b1485d26fc5b71c3a8c6b5a6f"
+  },
+  {
+    "module": "Queue2_TLBundleA_a29d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6e5adb833ebb1aaa6af78562d0f60d3c05d17cdf39ccc24452d9ebf3909f09d7",
+    "current_sha256": "6e5adb833ebb1aaa6af78562d0f60d3c05d17cdf39ccc24452d9ebf3909f09d7"
+  },
+  {
+    "module": "TLXbar_mbus_i1_o2_a32d64s4k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b37ad82ec7fe8053dfc57b10e95991f4f87e2fbe9b5b01e1d7e7dd7ed04bf180",
+    "current_sha256": "b37ad82ec7fe8053dfc57b10e95991f4f87e2fbe9b5b01e1d7e7dd7ed04bf180"
+  },
+  {
+    "module": "I_MEM_25.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "40816c2fd77545382f6297e8e6ba49c5c286c91ef4c0752ce4a53d6744ca91af",
+    "current_sha256": "fc6e802ca1245976d356b1680aaba9d0a0c7ade1034d9b240068178f89f08355"
+  },
+  {
+    "module": "FixedToFP32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0d84375052abfa2abf9f1dcdd2a86dbf42b006baac46666119fdafefd362b0ce",
+    "current_sha256": "c30ceb16dfaae184b97bc2b60fec0635cba174e1d7718c3175c7b517ae49ba4d"
+  },
+  {
+    "module": "AsyncQueue_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1f7745c917dab510e17fff1e6ee40ebfd9801ae74f1eca6131b1e1e346e966bb",
+    "current_sha256": "1f7745c917dab510e17fff1e6ee40ebfd9801ae74f1eca6131b1e1e346e966bb"
+  },
+  {
+    "module": "ScratchpadBank.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3836060b021b12b95afc61b32bdb0c4b39e2bf422ee30ffebb0c058a2d33e0ac",
+    "current_sha256": "3836060b021b12b95afc61b32bdb0c4b39e2bf422ee30ffebb0c058a2d33e0ac"
+  },
+  {
+    "module": "ram_2x67.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7a0f8acf396c562a25b4b4c9d24fb22959047723787f9f1d814ad31a2e9da8d0",
+    "current_sha256": "7a0f8acf396c562a25b4b4c9d24fb22959047723787f9f1d814ad31a2e9da8d0"
+  },
+  {
+    "module": "ram_2x117.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c52e7363b3499dc365301a8e78734c85623aeb6a7f20f722f74f754a15c3d68f",
+    "current_sha256": "c52e7363b3499dc365301a8e78734c85623aeb6a7f20f722f74f754a15c3d68f"
+  },
+  {
+    "module": "FixedClockBroadcast_4.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ac6805dbc3a30844c60dd92d3fe7b069db43168117aac4dd04bf4f774bdc5b62",
+    "current_sha256": "ac6805dbc3a30844c60dd92d3fe7b069db43168117aac4dd04bf4f774bdc5b62"
+  },
+  {
+    "module": "TLXbar_cbus_out_i1_o8_a29d64s7k1z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "43a0939b47047b3a00d9e349efcb3bac0555de38ac8422f848cf8cdbc01d83e6",
+    "current_sha256": "43a0939b47047b3a00d9e349efcb3bac0555de38ac8422f848cf8cdbc01d83e6"
+  },
+  {
+    "module": "ClockGroupAggregator_allClocks.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "05c23a52fc04fbad601dd5d112820495f3927de6e612796446bf5adcc27f79e9",
+    "current_sha256": "05c23a52fc04fbad601dd5d112820495f3927de6e612796446bf5adcc27f79e9"
+  },
+  {
+    "module": "Queue2_RoCCCommand.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "bb098a6eaeb22473431d9be2648d30098d85beea218b77d97ec6a42c99b1a7cc",
+    "current_sha256": "bb098a6eaeb22473431d9be2648d30098d85beea218b77d97ec6a42c99b1a7cc"
+  },
+  {
+    "module": "TLBuffer_a32d64s3k3z4u_1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9e1702879828ae172e376cf49674be45453f2d5f92e4fe8b570f0a6995ee39b7",
+    "current_sha256": "9e1702879828ae172e376cf49674be45453f2d5f92e4fe8b570f0a6995ee39b7"
+  },
+  {
+    "module": "ram_2x109.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d82b45f4135a488438224ffe8bf6021364aa1a7e5b5e405f60d2b1ab9d16d7b3",
+    "current_sha256": "d82b45f4135a488438224ffe8bf6021364aa1a7e5b5e405f60d2b1ab9d16d7b3"
+  },
+  {
+    "module": "I_MEM_15.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4a5ee3e17a8abc3b6b1834a2ccdf88ef5d0edb199ce7286cafe8c25b8e7add41",
+    "current_sha256": "a78c8035640093605e165e5eafc70b7448b48727651737577e54aff9f16caf1b"
+  },
+  {
+    "module": "IntSyncCrossingSource_n1x1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0fc6eef4a40d56e34e3a6197865a7b93264f1aca2a57c333b0ae69fd559b8ad1",
+    "current_sha256": "0fc6eef4a40d56e34e3a6197865a7b93264f1aca2a57c333b0ae69fd559b8ad1"
+  },
+  {
+    "module": "AsyncResetSynchronizerShiftReg_w1_d3_i0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "af379022202ba38bce2b4e6dd616d255b6aa3c9d9d41cc70a19b8f74b5b340cd",
+    "current_sha256": "af379022202ba38bce2b4e6dd616d255b6aa3c9d9d41cc70a19b8f74b5b340cd"
+  },
+  {
+    "module": "Queue2_TLBundleA_a28d64s4k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "40d2eca4a19d757961eca91a7c3f3d78b5e18d5f9b67fee5d78a6b5fcfc3b411",
+    "current_sha256": "40d2eca4a19d757961eca91a7c3f3d78b5e18d5f9b67fee5d78a6b5fcfc3b411"
+  },
+  {
+    "module": "FlitToPhit_f32_p32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "49ae7895e6bc1af89558f4918ea4a1d27d28c52932be411bba21d6dc3dbb0464",
+    "current_sha256": "49ae7895e6bc1af89558f4918ea4a1d27d28c52932be411bba21d6dc3dbb0464"
+  },
+  {
+    "module": "Queue1_RegMapperInput_i9_m8.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0102aca5d78aa1f25206788926f10d732df268eb7da8bf33f1ba454c87253cf7",
+    "current_sha256": "0102aca5d78aa1f25206788926f10d732df268eb7da8bf33f1ba454c87253cf7"
+  },
+  {
+    "module": "SourceB.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "19c652f4af12976c013dd88b571e25ad66b193d75971a13ea2623c2a7d41ecde",
+    "current_sha256": "19c652f4af12976c013dd88b571e25ad66b193d75971a13ea2623c2a7d41ecde"
+  },
+  {
+    "module": "IntXbar_i4_o1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "50aaaf2a274fa9b0a6c34f87e60790dedb957b7b528cbd4406a321d694dc1c51",
+    "current_sha256": "50aaaf2a274fa9b0a6c34f87e60790dedb957b7b528cbd4406a321d694dc1c51"
+  },
+  {
+    "module": "TLXbar_cbus_in_i2_o1_a29d64s7k1z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "79b0270e2cc4ba2af1707e9bfe5f09332d5d6f0a44047763bde18edcb276b248",
+    "current_sha256": "79b0270e2cc4ba2af1707e9bfe5f09332d5d6f0a44047763bde18edcb276b248"
+  },
+  {
+    "module": "W_MEM_0_14.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "562f439df788cbb7605f6151742f6752670d5179015804c56f8946a36d663ecd",
+    "current_sha256": "3b6e86d4f17c92a8db181dd1ca3189da9a5e3e2dff720674459f2391a9ffd895"
+  },
+  {
+    "module": "AsyncResetRegVec_w1_i0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "257607e192051bb1fa064d29d07a6ff869ffcdfbaa60c3f356d02fe70df11681",
+    "current_sha256": "257607e192051bb1fa064d29d07a6ff869ffcdfbaa60c3f356d02fe70df11681"
+  },
+  {
+    "module": "IntSyncSyncCrossingSink_n1x2.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b28964fb1d08da0fe085da1ad34a09adc452fb40bb63928b91cab90f3e05907c",
+    "current_sha256": "b28964fb1d08da0fe085da1ad34a09adc452fb40bb63928b91cab90f3e05907c"
+  },
+  {
+    "module": "IntSyncAsyncCrossingSink_n1x1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ca7da8efb5ddf457b5e30fbdbe8613426e5d2076f3d2be06e62ee246e037a15a",
+    "current_sha256": "ca7da8efb5ddf457b5e30fbdbe8613426e5d2076f3d2be06e62ee246e037a15a"
+  },
+  {
+    "module": "AsyncValidSync.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e7e8b120d301a23ea2e6f7cbc40f3f1affb2f40801252084b80f4f3ed329451f",
+    "current_sha256": "e7e8b120d301a23ea2e6f7cbc40f3f1affb2f40801252084b80f4f3ed329451f"
+  },
+  {
+    "module": "TLXbar_dmixbar_i1_o2_a9d32s1k1z2u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "48591c92347ae3f1a9176437a87773c48903166d9a7d87c2c761399cf6a3f1a9",
+    "current_sha256": "48591c92347ae3f1a9176437a87773c48903166d9a7d87c2c761399cf6a3f1a9"
+  },
+  {
+    "module": "TLSerdesser_serial_tl_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "edd157e2b334ccdbbb133b22dc3c1286ff3deac4959c3c6aead6af8dd60fc209",
+    "current_sha256": "edd157e2b334ccdbbb133b22dc3c1286ff3deac4959c3c6aead6af8dd60fc209"
+  },
+  {
+    "module": "DCache.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c69e6038908e61542fdf72f00021a92a98eb73d41b70d54ab5c6cd77c928d614",
+    "current_sha256": "c69e6038908e61542fdf72f00021a92a98eb73d41b70d54ab5c6cd77c928d614"
+  },
+  {
+    "module": "SourceE.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "af425a55ad62b1cdc0c49f1196fab3407ee89bef4539e6b2e1fe4ec9a3412368",
+    "current_sha256": "af425a55ad62b1cdc0c49f1196fab3407ee89bef4539e6b2e1fe4ec9a3412368"
+  },
+  {
+    "module": "TLCacheCork.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "86557f11968f6dffafaca94d385d16b98b230bf32e5f4af6e1c556ec2f6acd54",
+    "current_sha256": "86557f11968f6dffafaca94d385d16b98b230bf32e5f4af6e1c556ec2f6acd54"
+  },
+  {
+    "module": "UARTTx.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "79f1899208f93a93d749b670de8891e4f4793bda310d68d67092f54f1c90201a",
+    "current_sha256": "79f1899208f93a93d749b670de8891e4f4793bda310d68d67092f54f1c90201a"
+  },
+  {
+    "module": "MulDiv.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a92f55bf00ee8dbae59c8e1232db67e0201f0c10a5447820f794cfa28b9a2fc2",
+    "current_sha256": "a92f55bf00ee8dbae59c8e1232db67e0201f0c10a5447820f794cfa28b9a2fc2"
+  },
+  {
+    "module": "Queue2_TLBundleA_a14d64s7k1z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "197cba158f13be9e8e1d72f3f1adc155524b2b424b42f5de0920fd386d460720",
+    "current_sha256": "197cba158f13be9e8e1d72f3f1adc155524b2b424b42f5de0920fd386d460720"
+  },
+  {
+    "module": "IntSyncSyncCrossingSink_n1x1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "db2c314d4da353d1aade39c5e3baee6bf5c9994c34947d82de4b820816fbaf65",
+    "current_sha256": "db2c314d4da353d1aade39c5e3baee6bf5c9994c34947d82de4b820816fbaf65"
+  },
+  {
+    "module": "Queue2_TLBundleC_a32d64s6k3z3c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "af92b1e10beab8adc350c0e02c8ee42b7848b202b5790275ced7b0a2af1a1485",
+    "current_sha256": "af92b1e10beab8adc350c0e02c8ee42b7848b202b5790275ced7b0a2af1a1485"
+  },
+  {
+    "module": "head_21x6.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a69f1072297a25d38c926d65a486ba75393a7b216a5cdfdfef9ea8ac4237e16d",
+    "current_sha256": "a69f1072297a25d38c926d65a486ba75393a7b216a5cdfdfef9ea8ac4237e16d"
+  },
+  {
+    "module": "temp_muls_mem_20.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "496c71a0e4f22acbfe96bcdc55d50ed3219b4dc1a6b8541f002fab644f46b772",
+    "current_sha256": "b675a75f036d4e829eb522a1372111a412a7bc8da35dabbc3f3e697a2bfdec94"
+  },
+  {
+    "module": "TileResetSetter.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "081e7bd6c5fd2242a1acf5c4147b4fffb6f74f13c84085ea07ea2a66c583e761",
+    "current_sha256": "081e7bd6c5fd2242a1acf5c4147b4fffb6f74f13c84085ea07ea2a66c583e761"
+  },
+  {
+    "module": "Queue4_UInt64.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ced5ccc7a319a2826871ede84007c280ed0e960c0376b6ccf2b975b8f951490e",
+    "current_sha256": "ced5ccc7a319a2826871ede84007c280ed0e960c0376b6ccf2b975b8f951490e"
+  },
+  {
+    "module": "TLWidthWidget1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "fcc8e4b05cf52b667e4cb0de7ef9dceda84f3c10527a155a0b1e9f02f4f6c93f",
+    "current_sha256": "fcc8e4b05cf52b667e4cb0de7ef9dceda84f3c10527a155a0b1e9f02f4f6c93f"
+  },
+  {
+    "module": "TLToAXI4.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "71bb9709ada2d294e159570f8c08d6ca3bf74b6013a8acd03e9fb4504748f621",
+    "current_sha256": "71bb9709ada2d294e159570f8c08d6ca3bf74b6013a8acd03e9fb4504748f621"
+  },
+  {
+    "module": "rf_31x64.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "fe95f0937d235a31b536a9bf7de669ae39150f879886124f355fe620f6fbd37b",
+    "current_sha256": "fe95f0937d235a31b536a9bf7de669ae39150f879886124f355fe620f6fbd37b"
+  },
+  {
+    "module": "data_33x45.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "8f8aaa31c15be45df73de57f9d5b5e21d03568f92efc130a94cacf36d6c42b89",
+    "current_sha256": "8f8aaa31c15be45df73de57f9d5b5e21d03568f92efc130a94cacf36d6c42b89"
+  },
+  {
+    "module": "ChipTop.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "585318e41fbbec359edce69b9deeeb3408eeecfb2a7c792dae6184ebccc2d41d",
+    "current_sha256": "585318e41fbbec359edce69b9deeeb3408eeecfb2a7c792dae6184ebccc2d41d"
+  },
+  {
+    "module": "W_MEM_0_3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "26448af6be6380728449dcdab34388c2b6de41b3f143c24885ad822a2a778b55",
+    "current_sha256": "e707411e16875e5b8cffb43964e1b702184b4891092fcd9143e4cf05823c9098"
+  },
+  {
+    "module": "Queue3_UInt2.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "2496e47d58658c743c0f52c47d00adf5d83f3ab071a9dbbbcb9c864f464d9fcd",
+    "current_sha256": "2496e47d58658c743c0f52c47d00adf5d83f3ab071a9dbbbcb9c864f464d9fcd"
+  },
+  {
+    "module": "DecoupledSerialPhy_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c86e6e54da7b422f373f84a1f224c9345e766870588a590f028cd479e3adfb7e",
+    "current_sha256": "c86e6e54da7b422f373f84a1f224c9345e766870588a590f028cd479e3adfb7e"
+  },
+  {
+    "module": "TLInterconnectCoupler_cbus_to_clint.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3703d93cbf576b38a9d7f809574829722d8d3f8c943e9638760e67132e3998fc",
+    "current_sha256": "3703d93cbf576b38a9d7f809574829722d8d3f8c943e9638760e67132e3998fc"
+  },
+  {
+    "module": "cc_banks_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b399fbd7a47cdabd01bc9d235a600dcee3c838fcf170ed97fd0a2e6744cc8080",
+    "current_sha256": "b399fbd7a47cdabd01bc9d235a600dcee3c838fcf170ed97fd0a2e6744cc8080"
+  },
+  {
+    "module": "BankBinder.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "73e158da125936ae0d994d21ac7df603fc61d3b330d70f7e1a4556af1ec8ded0",
+    "current_sha256": "73e158da125936ae0d994d21ac7df603fc61d3b330d70f7e1a4556af1ec8ded0"
+  },
+  {
+    "module": "TLDebugModuleInner.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e076e4d3810b58d33793cbda5ab91f58ddcdcf1b5da3c05210689cdf0e88cb8c",
+    "current_sha256": "e076e4d3810b58d33793cbda5ab91f58ddcdcf1b5da3c05210689cdf0e88cb8c"
+  },
+  {
+    "module": "PhitToFlit_p32_f32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "471345e7e0899e324ca750bb79f36f1d9d322326db214f09a5f2e736e78c79d1",
+    "current_sha256": "471345e7e0899e324ca750bb79f36f1d9d322326db214f09a5f2e736e78c79d1"
+  },
+  {
+    "module": "CaptureUpdateChain_UInt5_To_UInt5.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d923ef803faaef288a4b8efe8d01528c4836867cce474350c1bbd1bd24da49e9",
+    "current_sha256": "d923ef803faaef288a4b8efe8d01528c4836867cce474350c1bbd1bd24da49e9"
+  },
+  {
+    "module": "bootromClockSinkDomain.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e309d4ff38ff9e1418a80e4e9ff88fc8d6100e8fb28a6b4ae70e6021025142a8",
+    "current_sha256": "e309d4ff38ff9e1418a80e4e9ff88fc8d6100e8fb28a6b4ae70e6021025142a8"
+  },
+  {
+    "module": "AsyncResetSynchronizerShiftReg_w1_d3_i0_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "34b6ac8eaa5e742aa17dbac95b2388520208cccb72829da9fdac70f74d860475",
+    "current_sha256": "34b6ac8eaa5e742aa17dbac95b2388520208cccb72829da9fdac70f74d860475"
+  },
+  {
+    "module": "Queue2_TLBundleD_a32d64s3k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b409a9289867a4532b05d0281539beac91bfc1cf07e1841bc35902b5323450c5",
+    "current_sha256": "b409a9289867a4532b05d0281539beac91bfc1cf07e1841bc35902b5323450c5"
+  },
+  {
+    "module": "temp_muls_mem_10.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "819f344b3afeb244d9a10486b066822306e9007b8860e22d57e072d79b4663ce",
+    "current_sha256": "bd69a87d081eb05006a7286414f207b5ecb9964d6e500083588b10862d0317a3"
+  },
+  {
+    "module": "Queue2_TLBundleD_a32d64s5k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "88a4e7bcd13f09b24edf234f6b1b629483e276400da4adabe253474d9e6ca267",
+    "current_sha256": "88a4e7bcd13f09b24edf234f6b1b629483e276400da4adabe253474d9e6ca267"
+  },
+  {
+    "module": "TLDToBeat_serial_tl_0_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9c75ba7adf8de434a3b36998f8918fe820f76e5eed1451b1239188b225d3e434",
+    "current_sha256": "9c75ba7adf8de434a3b36998f8918fe820f76e5eed1451b1239188b225d3e434"
+  },
+  {
+    "module": "Repeater_TLBundleD_a32d64s1k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9d087dc03ec7a3f3ade0b78a8d05fc292baf726a35f21269e21209cde5e9a3cb",
+    "current_sha256": "9d087dc03ec7a3f3ade0b78a8d05fc292baf726a35f21269e21209cde5e9a3cb"
+  },
+  {
+    "module": "I_MEM_11.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e26a51fb1e8b97559c980ebff1226b8d6f4f2e470abb6ca3379ca5011210a9e0",
+    "current_sha256": "597dc6b16407982b9181663610a66d0487845c8e9fd6111a05fc0b24ce558d94"
+  },
+  {
+    "module": "tail_2x4.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9ad2788d48dc9d6dd2538079f9aaf6115cabb1a89bf95f4be51294c57a1c64b7",
+    "current_sha256": "9ad2788d48dc9d6dd2538079f9aaf6115cabb1a89bf95f4be51294c57a1c64b7"
+  },
+  {
+    "module": "temp_muls_mem_2.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "26e6f56a8021d8e2f54d07790bd0aa0fb18ab983157c044d05eb44f03f8008bc",
+    "current_sha256": "2faadefa5146262bbe2c2e6deacad17ba2c4926a3ab540fdc81ca8d091708fbf"
+  },
+  {
+    "module": "W_MEM_1_10.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3258fcf50e4792b52ffc70b4004a4103fb9628d83871ff43452ffb628644ea24",
+    "current_sha256": "8fbcc14d19d4e68a4c41c864ac47174c071144eab417b916817668a88b58f264"
+  },
+  {
+    "module": "ChipyardPRCICtrlClockSinkDomain.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "cca5810028ef15a2668292c2f938f8005481bc086512bd7e68630534962ab08a",
+    "current_sha256": "cca5810028ef15a2668292c2f938f8005481bc086512bd7e68630534962ab08a"
+  },
+  {
+    "module": "Queue8_Flit.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5246ee75b90bec229706dae2df363f7b5491716a941e04b26b592eacbba0c890",
+    "current_sha256": "5246ee75b90bec229706dae2df363f7b5491716a941e04b26b592eacbba0c890"
+  },
+  {
+    "module": "TLFragmenter_bootrom.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "37a0b8421a889910b3da4f35512c73cdb7b3bb48483ef5e0704444241a83f9d5",
+    "current_sha256": "37a0b8421a889910b3da4f35512c73cdb7b3bb48483ef5e0704444241a83f9d5"
+  },
+  {
+    "module": "temp_muls_mem_3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "fef11e5aadf544d0e5dcd211f5f9ef63cce850d13b05e6824a1e75d323290c62",
+    "current_sha256": "1129fd7f8e582d73f4a49e742c5482aeb26a0f426840fa20181e79028f8762d5"
+  },
+  {
+    "module": "extern_modules.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "2aa893bf0ff080271ecf883e45d7399d5f820e346d257e6775598ff33d100696",
+    "current_sha256": "2aa893bf0ff080271ecf883e45d7399d5f820e346d257e6775598ff33d100696"
+  },
+  {
+    "module": "next_16x4.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "af4a8797902143adefbe63a9c84da903bff0350698709ac5c9337a937e17cf47",
+    "current_sha256": "af4a8797902143adefbe63a9c84da903bff0350698709ac5c9337a937e17cf47"
+  },
+  {
+    "module": "Queue8_UInt8_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7491f4550e35d75d7351db15f4249b1558bf6742b1a4be73f838ba4dac02cba5",
+    "current_sha256": "7491f4550e35d75d7351db15f4249b1558bf6742b1a4be73f838ba4dac02cba5"
+  },
+  {
+    "module": "FrontBus.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "36ca4e29e15deaad784a0a5125073c28cf9290ebeed7175400b9d21e167c260f",
+    "current_sha256": "36ca4e29e15deaad784a0a5125073c28cf9290ebeed7175400b9d21e167c260f"
+  },
+  {
+    "module": "temp_muls_mem_15.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "609b3eb9346d4c1bfcaa0fb05845fbd4cda866605e65d05d20eb905002f29c3f",
+    "current_sha256": "c992f28480b196b38f0a5670cfd06728e9f2e8f1eed995dc1df0cd16a7cf038a"
+  },
+  {
+    "module": "BreakpointUnit.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "81fa291174094b5676edf288dfd82fc2ffc3656c1672586fde3f29fb8449b6fb",
+    "current_sha256": "81fa291174094b5676edf288dfd82fc2ffc3656c1672586fde3f29fb8449b6fb"
+  },
+  {
+    "module": "W_MEM_0_5.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "701bddc4585f467b5c12695ed2a0ac39cda544ceadc4f31d02f453d637f9bdbf",
+    "current_sha256": "8e79534e7c52978902a4aea7a0c03a80abea2f88801de1ba4e35fc738a81b04f"
+  },
+  {
+    "module": "UARTRx_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b1f884daa0bc1b88a184cd101728c1a2b22eed4865d313b659032ad619f79640",
+    "current_sha256": "b1f884daa0bc1b88a184cd101728c1a2b22eed4865d313b659032ad619f79640"
+  },
+  {
+    "module": "temp_muls_mem_26.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1c2b14d219810afb160af49a2aa9299f72fd8acf79449ccf07cf7ca592de5b2f",
+    "current_sha256": "eb15411d1d2a528e80554b24bf99ddcde67d2d87306b936c8ef91c9ff48d0ad8"
+  },
+  {
+    "module": "UARTTx_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e3b8b23b68d57b8673d48eaa97cfa4dddba3c83d5a4caec37375896734b99461",
+    "current_sha256": "e3b8b23b68d57b8673d48eaa97cfa4dddba3c83d5a4caec37375896734b99461"
+  },
+  {
+    "module": "TLFragmenter_LLCCtrl.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5a6ed67b17bd864002d7d4360eb6bda7ce350f9141f80c60c28e02a3a74ce670",
+    "current_sha256": "5a6ed67b17bd864002d7d4360eb6bda7ce350f9141f80c60c28e02a3a74ce670"
+  },
+  {
+    "module": "AsyncQueueSource_DebugInternalBundle.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6f1f546056b638ff0794d2cfca108ab8565f0a34c03c7f34b6a5ee2894700e22",
+    "current_sha256": "6f1f546056b638ff0794d2cfca108ab8565f0a34c03c7f34b6a5ee2894700e22"
+  },
+  {
+    "module": "SinkC.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d083e0b165c74da13fdbe333a27c87b5c3d5cea7ca167dc809cbdc6b5eaa29da",
+    "current_sha256": "d083e0b165c74da13fdbe333a27c87b5c3d5cea7ca167dc809cbdc6b5eaa29da"
+  },
+  {
+    "module": "TestHarness.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9a896e21199d6fbb4bd666a8b4747cb8bde4578caa74273eeab7ac1975120277",
+    "current_sha256": "9a896e21199d6fbb4bd666a8b4747cb8bde4578caa74273eeab7ac1975120277"
+  },
+  {
+    "module": "ram_2x80.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ef2f76635b158172781db3a1decabfd5e2934093a62c68dbcef3064d858dfd96",
+    "current_sha256": "ef2f76635b158172781db3a1decabfd5e2934093a62c68dbcef3064d858dfd96"
+  },
+  {
+    "module": "SourceD.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "bbc3e28f24a6e5732c4980ca91acbeea42815e479f927a3e7f99b2af0628ebfb",
+    "current_sha256": "bbc3e28f24a6e5732c4980ca91acbeea42815e479f927a3e7f99b2af0628ebfb"
+  },
+  {
+    "module": "SynchronizerShiftReg_w1_d3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "30c9b4ad2ec9d6445f40ea33637c8639c90b5fbf4020ac25cb035390a840e4bb",
+    "current_sha256": "30c9b4ad2ec9d6445f40ea33637c8639c90b5fbf4020ac25cb035390a840e4bb"
+  },
+  {
+    "module": "ChunkSignExtender.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5fec55d92060a83c68893948682e2662964ed0b6ef200dcdaaf6e44e1c076113",
+    "current_sha256": "2b7e97959b77b234425cceabc8d042187c42bd3e681c2d619dc239f54d2bbed0"
+  },
+  {
+    "module": "W_MEM_1_13.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e05139fb8cb8c7a0e57547f122c17c8309106d0408bf85228feadcc2328dcbad",
+    "current_sha256": "2bd0b107b7754443ffe43708c0e2a158aa49c5bc006cef3d1ca4d55851808c1f"
+  },
+  {
+    "module": "RoccCommandRouter.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "80cdb61adf28fc83943fd2e019243220d2f502e4e0b8a7638ece51686032d73b",
+    "current_sha256": "80cdb61adf28fc83943fd2e019243220d2f502e4e0b8a7638ece51686032d73b"
+  },
+  {
+    "module": "W_MEM_1_6.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4f41a5ae194795712756e39df7a6db4748475aa8ca1cc5abeebb50ca71297bfe",
+    "current_sha256": "459ea33290cdde54b5956d4d739689e177fbddaef0afef5c483f9cbbf9b308cd"
+  },
+  {
+    "module": "W_MEM_1_7.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "be379c794db8a25a5bcad377805a8a2ad49f01ddc0d93cbe8b53f798f19f11b7",
+    "current_sha256": "59a7981f693f68cdb7fb9bd7e6765142c069ca35e594cf82e6943f23956d098e"
+  },
+  {
+    "module": "DMIToTL.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6c13c882d740170e35f81dec5c2f6fa386d1803585371682417594e149d30a26",
+    "current_sha256": "6c13c882d740170e35f81dec5c2f6fa386d1803585371682417594e149d30a26"
+  },
+  {
+    "module": "GenericDeserializer_TLBeatw10_f32_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "294eed4286662a76d1606dc78274bd0b5c66562f17835aa89d5ff993bdae4602",
+    "current_sha256": "294eed4286662a76d1606dc78274bd0b5c66562f17835aa89d5ff993bdae4602"
+  },
+  {
+    "module": "Queue1_BankedStoreInnerAddress.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "dbbc9e100f972cff877cb0698db397ad77738624e98e5f54aa59c604d46c27c6",
+    "current_sha256": "dbbc9e100f972cff877cb0698db397ad77738624e98e5f54aa59c604d46c27c6"
+  },
+  {
+    "module": "ClockGroupResetSynchronizer.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5ffd7863ba93e56e840ffd3ec68cec0f4107487ed73d3da8bf281ebb0d95ecad",
+    "current_sha256": "5ffd7863ba93e56e840ffd3ec68cec0f4107487ed73d3da8bf281ebb0d95ecad"
+  },
+  {
+    "module": "TLXbar_MasterXbar_RocketTile_i2_o1_a32d64s2k3z4c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "905f0a7ce6a04f72d08c6474a0fcdd0a83b0308fa21c8814d74bba5ecf4c0c11",
+    "current_sha256": "905f0a7ce6a04f72d08c6474a0fcdd0a83b0308fa21c8814d74bba5ecf4c0c11"
+  },
+  {
+    "module": "Queue8_UInt3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "aa3086f49abf8bbff83b91a5581ef1fb28e25f68b08b4e3348e78c398db89127",
+    "current_sha256": "aa3086f49abf8bbff83b91a5581ef1fb28e25f68b08b4e3348e78c398db89127"
+  },
+  {
+    "module": "ProbePicker.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "62b25f4624253814e224ce6c8d80d3c8ba4c351a6d5ccefe3dacf84197d03074",
+    "current_sha256": "62b25f4624253814e224ce6c8d80d3c8ba4c351a6d5ccefe3dacf84197d03074"
+  },
+  {
+    "module": "W_MEM_1_1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6d2f38e162c55f8557740a32c03caa476776525834382ed6d6ce0349033fa4e1",
+    "current_sha256": "64688c8a69929d302f66e0c804e4bf488ae397875db847d1199d876469927e2e"
+  },
+  {
+    "module": "SinkX.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "58aa193a16ab7896e2e919deffbaf6cb339a870b6be6841538d95e216a0e6232",
+    "current_sha256": "58aa193a16ab7896e2e919deffbaf6cb339a870b6be6841538d95e216a0e6232"
+  },
+  {
+    "module": "TLBToBeat_serial_tl_0_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e024aeb2590b63fe7335d4a3569525ad921fb7ba365a96b1cec250170b0da619",
+    "current_sha256": "e024aeb2590b63fe7335d4a3569525ad921fb7ba365a96b1cec250170b0da619"
+  },
+  {
+    "module": "I_MEM_30.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "060ca923a17e7373ad891c898cef220642638ab30b3eb63fa5b64ef75bdf9e09",
+    "current_sha256": "13b8d9d2a5801d7e948a48797d7da24f55d5ffeb8d5138a7badff9242185d5dd"
+  },
+  {
+    "module": "AsyncQueueSink_Phit_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "561f495622cd070a44e995df0348ab5ecfe0e6442e2c1cb10913b71308c5360c",
+    "current_sha256": "561f495622cd070a44e995df0348ab5ecfe0e6442e2c1cb10913b71308c5360c"
+  },
+  {
+    "module": "TLInterconnectCoupler_cbus_to_plic.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a06c1cc4a257920ee830565fe0f5e4a4c040dc1879299d1e16dc52f989882005",
+    "current_sha256": "a06c1cc4a257920ee830565fe0f5e4a4c040dc1879299d1e16dc52f989882005"
+  },
+  {
+    "module": "TLBuffer_a32d64s4k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c76a53c213515d5cf0ad12af8a535aa47766abbe8758cf98a2eb699dcca393cc",
+    "current_sha256": "c76a53c213515d5cf0ad12af8a535aa47766abbe8758cf98a2eb699dcca393cc"
+  },
+  {
+    "module": "PTW.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7f1c132192e9e4153855ec4c6a0ccb075689188f453b5394a9bcd08cafa6465c",
+    "current_sha256": "7f1c132192e9e4153855ec4c6a0ccb075689188f453b5394a9bcd08cafa6465c"
+  },
+  {
+    "module": "PMPChecker_s2.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5213d464194fff6f101857453778fdc2b3b7c2f483e60e038d9b10670ed946ec",
+    "current_sha256": "5213d464194fff6f101857453778fdc2b3b7c2f483e60e038d9b10670ed946ec"
+  },
+  {
+    "module": "Queue2_TLBundleD_a32d64s4k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "453485e0bfaa4c9ef677b41a8c83352ad12b409e5cd102696bb133447972e741",
+    "current_sha256": "453485e0bfaa4c9ef677b41a8c83352ad12b409e5cd102696bb133447972e741"
+  },
+  {
+    "module": "Queue2_TLBundleA_a32d64s2k3z4c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ab1dbab49402f5bc17a9792a6f543a38c1ce6de762147e8107efd84a76b33955",
+    "current_sha256": "ab1dbab49402f5bc17a9792a6f543a38c1ce6de762147e8107efd84a76b33955"
+  },
+  {
+    "module": "AsyncResetSynchronizerPrimitiveShiftReg_d3_i0_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7c3611549239c5cbf5d7a4f76da3739491e97f02556110a2fcea1857a2da9bbd",
+    "current_sha256": "7c3611549239c5cbf5d7a4f76da3739491e97f02556110a2fcea1857a2da9bbd"
+  },
+  {
+    "module": "temp_muls_mem_22.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "03003d9417b74d3c01ed472398363f90bb769d7973405fae8042236a64fb62d5",
+    "current_sha256": "535caab59a060896edad6fb0b0f6b06e8aca4044b7f791b756b3f93d4be72966"
+  },
+  {
+    "module": "TLBusBypassBar.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7e0180a71821ad8269d0aec79ab0ea4ae8dd762681ece4e89efe1c286a3630fc",
+    "current_sha256": "7e0180a71821ad8269d0aec79ab0ea4ae8dd762681ece4e89efe1c286a3630fc"
+  },
+  {
+    "module": "AsyncQueueSource_TLBundleD_a9d32s1k1z2u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "65fea198a9ff62103f93b610aed0d69cd423590435bff3988c104711835d50d7",
+    "current_sha256": "65fea198a9ff62103f93b610aed0d69cd423590435bff3988c104711835d50d7"
+  },
+  {
+    "module": "ram_8x8_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b3873944b9b417b167f872f8459dea5739f64a52a981ba5e5b0777dd84c191f4",
+    "current_sha256": "b3873944b9b417b167f872f8459dea5739f64a52a981ba5e5b0777dd84c191f4"
+  },
+  {
+    "module": "W_MEM_1_11.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "110ae690241c79ea61394ec59dbb2d37f5e8c6ab7fbc231732c4322c20f4fc0d",
+    "current_sha256": "9968f80fa4cefe0d8c190353018655799ecb4bd3ab1343c30e984146d377a3f1"
+  },
+  {
+    "module": "I_MEM_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3129e1c616cfa40a5d34a991f77a28cb97e3dfbd6755f3f98df62c817846c070",
+    "current_sha256": "cc327ebf0c12e96af7bb6cf8f7abeeca458345c828047f609ca7ace0be57a9da"
+  },
+  {
+    "module": "next_33x6.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c4d7e9a4acb246f1edef9f6d5880e040ec80b5a9c22c2b2f68bf2c210fd335fb",
+    "current_sha256": "c4d7e9a4acb246f1edef9f6d5880e040ec80b5a9c22c2b2f68bf2c210fd335fb"
+  },
+  {
+    "module": "AMOALU.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b90836735094fd059c127fa389c3112835f6579d1fc24d47ec6ac6792205b18f",
+    "current_sha256": "b90836735094fd059c127fa389c3112835f6579d1fc24d47ec6ac6792205b18f"
+  },
+  {
+    "module": "TLXbar_prcibus_i1_o2_a21d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "28f5f470592e9c069f443e5fbfbb5617d7154998f3ca02a40a80e667b8ca0dad",
+    "current_sha256": "28f5f470592e9c069f443e5fbfbb5617d7154998f3ca02a40a80e667b8ca0dad"
+  },
+  {
+    "module": "temp_muls_mem_9.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "65239d41fa3654b9204a40f3cf75044aeca93aafa26d259f79b23db22f9c668d",
+    "current_sha256": "b5fa57860e7bfc56801c976852160b242ab1adeae049b50cb85c17677f8401b6"
+  },
+  {
+    "module": "TLInterconnectCoupler_cbus_to_prci_ctrl.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6410173e54f14886accfec2ad73b209b176a2e4c92a77e956a34923cf044b92a",
+    "current_sha256": "6410173e54f14886accfec2ad73b209b176a2e4c92a77e956a34923cf044b92a"
+  },
+  {
+    "module": "UARTAdapter.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a9deb6d791344645a86cefc8fd8db16aef2ef102e378c46af239d8e30ac41c9d",
+    "current_sha256": "a9deb6d791344645a86cefc8fd8db16aef2ef102e378c46af239d8e30ac41c9d"
+  },
+  {
+    "module": "I_MEM_9.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "338fd888a98ac0116b1142b8edb46591c387c0b64dce2d9a9012bded3254779a",
+    "current_sha256": "cb5c2e2c27333ec637196cecb6b015a8ad923c09180892dc81a8900fb76efafc"
+  },
+  {
+    "module": "Queue2_TLBundleA_a32d64s4k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "da2012b8f89c6ce5aa20f5b1ba551e5173d969ef49963f01480dbf51b4d06fbf",
+    "current_sha256": "da2012b8f89c6ce5aa20f5b1ba551e5173d969ef49963f01480dbf51b4d06fbf"
+  },
+  {
+    "module": "Queue2_TLBundleE_a32d64s3k3z3c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b12135823d06e14bf8ab37557340a0dbfcbb3bcfc11335739196eb65fbe2c982",
+    "current_sha256": "b12135823d06e14bf8ab37557340a0dbfcbb3bcfc11335739196eb65fbe2c982"
+  },
+  {
+    "module": "next_40x6.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "711eed4078258aa6e1fbc1453cda854ba5025c2bd76cca4589cb2006657b7d7b",
+    "current_sha256": "711eed4078258aa6e1fbc1453cda854ba5025c2bd76cca4589cb2006657b7d7b"
+  },
+  {
+    "module": "Queue1_TLBundleA_a26d64s11k1z2u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d5c3f036fcd7cb48f01d298808c9aea1856226161036ba309b3fc2758464dfcd",
+    "current_sha256": "d5c3f036fcd7cb48f01d298808c9aea1856226161036ba309b3fc2758464dfcd"
+  },
+  {
+    "module": "rockettile_icache_tag_array_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c68d296e3c840f742d2a7dc71db3cedb77896cd721ba82b912628d81e59b7e08",
+    "current_sha256": "c68d296e3c840f742d2a7dc71db3cedb77896cd721ba82b912628d81e59b7e08"
+  },
+  {
+    "module": "ClockGroupAsyncResetCoercer.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b95867971b1818c35fd9e525463d6ca39328c8e79de6aa651539a13d7e344e86",
+    "current_sha256": "b95867971b1818c35fd9e525463d6ca39328c8e79de6aa651539a13d7e344e86"
+  },
+  {
+    "module": "I_MEM_5.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4f816d31d5f312bda4814a9b5e67bab7126ab075f97f36da6972a414f27d60bf",
+    "current_sha256": "7cec7a9d248868297cd09bed2e7796fb5ab65585b438d126ac37be3a497f714b"
+  },
+  {
+    "module": "JtagStateMachine.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e630c5f0ca3ebc140583e8ce916d6b10e8577739074f1fc072a1080f73f32cf5",
+    "current_sha256": "e630c5f0ca3ebc140583e8ce916d6b10e8577739074f1fc072a1080f73f32cf5"
+  },
+  {
+    "module": "Directory.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a65ee447c423b6267f2cbc7287fce070960eb6a68601214b025275ace754847e",
+    "current_sha256": "a65ee447c423b6267f2cbc7287fce070960eb6a68601214b025275ace754847e"
+  },
+  {
+    "module": "Queue1_TLBundleA_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6243910da47460fe00d40efe5ffafc6d3ebab72cfd77f7a6803a4c6ed797d2dc",
+    "current_sha256": "6243910da47460fe00d40efe5ffafc6d3ebab72cfd77f7a6803a4c6ed797d2dc"
+  },
+  {
+    "module": "TLInterconnectCoupler_mbus_to_memory_controller_port_named_axi4.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "fe8ae43ddd87d05033f8bb5029fab1e8e935f7aaf89f7c282f4e2679ecf8b5b1",
+    "current_sha256": "fe8ae43ddd87d05033f8bb5029fab1e8e935f7aaf89f7c282f4e2679ecf8b5b1"
+  },
+  {
+    "module": "AsyncQueueSource_TLBundleA_a9d32s1k1z2u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9efd1d10132f3c250ee95a878e971efddfea9a41a1ffb47acf29b9a2bb2d9668",
+    "current_sha256": "9efd1d10132f3c250ee95a878e971efddfea9a41a1ffb47acf29b9a2bb2d9668"
+  },
+  {
+    "module": "Queue1_AXI4BundleARW.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3b7db0d9e4564947e431dea27e90ae07507c155833ac1ec016c276584f2a2c6a",
+    "current_sha256": "3b7db0d9e4564947e431dea27e90ae07507c155833ac1ec016c276584f2a2c6a"
+  },
+  {
+    "module": "AsyncQueueSink_DebugInternalBundle.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a9f87feca48750917eb788c17d66e16063f5b65645f4b27f7319714b9d1d265d",
+    "current_sha256": "a9f87feca48750917eb788c17d66e16063f5b65645f4b27f7319714b9d1d265d"
+  },
+  {
+    "module": "DebugTransportModuleJTAG.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c6f0192f0cb0c08f4edcaa96dcb0f6e02bfc21565ace43efd2eb7cbcbbe839bc",
+    "current_sha256": "c6f0192f0cb0c08f4edcaa96dcb0f6e02bfc21565ace43efd2eb7cbcbbe839bc"
+  },
+  {
+    "module": "TLAToBeat_SerialRAM_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9c1c561283d044fba2e0e8cc36dc49682ae81f06cf65e779d2131a0366ffb6ff",
+    "current_sha256": "9c1c561283d044fba2e0e8cc36dc49682ae81f06cf65e779d2131a0366ffb6ff"
+  },
+  {
+    "module": "ClockCrossingReg_w55.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "da666d110391f776fdb30f558c0befe1ffa1449f7c8efeb659008f9bd95d14ca",
+    "current_sha256": "da666d110391f776fdb30f558c0befe1ffa1449f7c8efeb659008f9bd95d14ca"
+  },
+  {
+    "module": "cc_banks_3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "779b5b92e1a5f479f864ae8430c639cea25fdabe3f58a6095d00cee95a42a587",
+    "current_sha256": "779b5b92e1a5f479f864ae8430c639cea25fdabe3f58a6095d00cee95a42a587"
+  },
+  {
+    "module": "InferredResetSynchronizerPrimitiveShiftReg_d3_i0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "c3a804c93927f35ca6d036e5fd3f142c41ab5519982590f9dbb5610632773c98",
+    "current_sha256": "c3a804c93927f35ca6d036e5fd3f142c41ab5519982590f9dbb5610632773c98"
+  },
+  {
+    "module": "I_MEM_8.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0cd5ac73c3d0ea5df30e2df6129a8de9f78cb7060d20040d3b213b29570d009e",
+    "current_sha256": "5bf4370cc1027aa84d103a05a7f7efc06d09b9f8e2e606c1e9df0031cab7e68b"
+  },
+  {
+    "module": "Queue1_DirectoryWrite.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "38150bbf3db76dcc3caa2633916a365a8a75c4905393039cc5ef71368088b40c",
+    "current_sha256": "38150bbf3db76dcc3caa2633916a365a8a75c4905393039cc5ef71368088b40c"
+  },
+  {
+    "module": "ram_2x116.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "2487d4cafca5132d53f1c2be75dda9bf428fa890a869488e585b2772553ba2e5",
+    "current_sha256": "2487d4cafca5132d53f1c2be75dda9bf428fa890a869488e585b2772553ba2e5"
+  },
+  {
+    "module": "temp_muls_mem_25.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "46c8bb2a3068bc6a963da925aa65cf9f19ca67857a73eb877e9d4069ab535908",
+    "current_sha256": "6334c4414366b2cd0158b335298274938bc2453742e67069b995339df9369630"
+  },
+  {
+    "module": "ClockCrossingReg_w15.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "daefb5f1fd34871f2384aba46ca91d8e2a92c6b1bff542e83fb6718b42c7deb0",
+    "current_sha256": "daefb5f1fd34871f2384aba46ca91d8e2a92c6b1bff542e83fb6718b42c7deb0"
+  },
+  {
+    "module": "head_2x4.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3c534e7182a21dacb5a049ae51e13d4b4c08a7abf38846b2f124ba9fd19facea",
+    "current_sha256": "3c534e7182a21dacb5a049ae51e13d4b4c08a7abf38846b2f124ba9fd19facea"
+  },
+  {
+    "module": "TLUART.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "78990c2742aba84c1ed00d70f46a8c0a6f27013e079026428e0ccb87727a74c8",
+    "current_sha256": "78990c2742aba84c1ed00d70f46a8c0a6f27013e079026428e0ccb87727a74c8"
+  },
+  {
+    "module": "ram_data_3x64.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5513674b6ba25e8cc1ce76e9ad3a1c40e456e4ba1d62e90c4faf7124dba3d081",
+    "current_sha256": "5513674b6ba25e8cc1ce76e9ad3a1c40e456e4ba1d62e90c4faf7124dba3d081"
+  },
+  {
+    "module": "AsyncQueueSink_TLBundleD_a9d32s1k1z2u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "be2237ff5089fa197acc50e08f8454915c96a8642531b3b73fcf4294516aa189",
+    "current_sha256": "be2237ff5089fa197acc50e08f8454915c96a8642531b3b73fcf4294516aa189"
+  },
+  {
+    "module": "Queue2_TLBundleD_a14d64s7k1z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "131616b853e983504b951af6f9464b599466f94bf5c1eb29e7646c02ff7b9d07",
+    "current_sha256": "131616b853e983504b951af6f9464b599466f94bf5c1eb29e7646c02ff7b9d07"
+  },
+  {
+    "module": "temp_muls_mem_27.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "8910b0659bddc1e5b9501e76f168efcab5756d10ee4123039c94ce7c16c780a1",
+    "current_sha256": "b7d025e8fa4c0a4383c414bc05de1a514fb3fdfc2720c5f7e563b706acb4ea70"
+  },
+  {
+    "module": "Atomics.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "402a372f044ded6c1690860ca0b613af7c14f8621281bef657656b8e7fbca788",
+    "current_sha256": "402a372f044ded6c1690860ca0b613af7c14f8621281bef657656b8e7fbca788"
+  },
+  {
+    "module": "InclusiveCacheBankScheduler.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d643756758dbf8276d2bf1aa91324868c315f5b61d908b7eff1583e803809337",
+    "current_sha256": "d643756758dbf8276d2bf1aa91324868c315f5b61d908b7eff1583e803809337"
+  },
+  {
+    "module": "IntSyncCrossingSource_n1x2.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "2e715bc10e9e0c854901f9bfb9fc5876be02aa94c7c2a5e1b4b259df2ee569f6",
+    "current_sha256": "2e715bc10e9e0c854901f9bfb9fc5876be02aa94c7c2a5e1b4b259df2ee569f6"
+  },
+  {
+    "module": "TLL2CtrlCrossing.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "aeef37a57fb192cc83f1b21a7f62a17bd597a7bfb85a9796cd56de28c71ed251",
+    "current_sha256": "aeef37a57fb192cc83f1b21a7f62a17bd597a7bfb85a9796cd56de28c71ed251"
+  },
+  {
+    "module": "TLDebugModule.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ff1c7b057f9f977f4b854c73bc12efc996b00c851ce42aadc452703870aec97d",
+    "current_sha256": "ff1c7b057f9f977f4b854c73bc12efc996b00c851ce42aadc452703870aec97d"
+  },
+  {
+    "module": "GenericDeserializer_TLBeatw67_f32_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "801e133571781c9bd7f22f8b27f434a800f70f77f6d1f18113238811cd94e98d",
+    "current_sha256": "801e133571781c9bd7f22f8b27f434a800f70f77f6d1f18113238811cd94e98d"
+  },
+  {
+    "module": "TLBuffer_a29d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a652126e6dae6c75271d408144166f5619339ad32e939a3c712401748ae4e113",
+    "current_sha256": "a652126e6dae6c75271d408144166f5619339ad32e939a3c712401748ae4e113"
+  },
+  {
+    "module": "ErrorDeviceWrapper.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4873a4711173839520aa0bd4d5bb7688f8b5f4ea2bbad6527919280a5a9f9750",
+    "current_sha256": "4873a4711173839520aa0bd4d5bb7688f8b5f4ea2bbad6527919280a5a9f9750"
+  },
+  {
+    "module": "TLBuffer_a28d64s4k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4e79d004d7e72a6d8d2ba98a8c32a237750751dc195aefdc062d988ab4b93f2d",
+    "current_sha256": "4e79d004d7e72a6d8d2ba98a8c32a237750751dc195aefdc062d988ab4b93f2d"
+  },
+  {
+    "module": "temp_muls_mem_8.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1d7f788021d0ba685ec84c12679be94e9f433ed8a3a1a63e51f1553311b08019",
+    "current_sha256": "b62d2f16f7b9c8afbf35eaf1d6158f2f147b8982f3db31c2020488064f137e31"
+  },
+  {
+    "module": "cc_dir.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1807906b6fa34e2ae9f50628042a65d6c3491e4a440086eb083f21fce4c6061a",
+    "current_sha256": "1807906b6fa34e2ae9f50628042a65d6c3491e4a440086eb083f21fce4c6061a"
+  },
+  {
+    "module": "TLBuffer_a14d64s7k1z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a4e6052cb23f56e87ba9830e6f1830491a8263edb51f64ef22b85f0708d39f24",
+    "current_sha256": "a4e6052cb23f56e87ba9830e6f1830491a8263edb51f64ef22b85f0708d39f24"
+  },
+  {
+    "module": "TLRAM_ScratchpadBank.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6d14960743b2b1cda31b9f272662a5e787d43f40bce8e223b6bd65faf49ded3a",
+    "current_sha256": "6d14960743b2b1cda31b9f272662a5e787d43f40bce8e223b6bd65faf49ded3a"
+  },
+  {
+    "module": "tail_21x6.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a560e19b24a0abad8a0c458cd2439b46a31be86d2e69b7f588db14116c1fc2c1",
+    "current_sha256": "a560e19b24a0abad8a0c458cd2439b46a31be86d2e69b7f588db14116c1fc2c1"
+  },
+  {
+    "module": "ram_2x112.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f950dc948cf0b98a7fcc24c7935cb4cbb7484bbe934b3ee38a02943cca81635c",
+    "current_sha256": "f950dc948cf0b98a7fcc24c7935cb4cbb7484bbe934b3ee38a02943cca81635c"
+  },
+  {
+    "module": "Queue2_TLBundleD_a32d64s2k3z4c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6a2a2fea0952690650f43cb249630b42aced82895e9a8d33750473d302990e18",
+    "current_sha256": "6a2a2fea0952690650f43cb249630b42aced82895e9a8d33750473d302990e18"
+  },
+  {
+    "module": "rockettile_icache_data_arrays_0_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a8544522f33e19475bb8cbf5ba1ca2c6a4371f8319fb4967b32fbfb486393005",
+    "current_sha256": "a8544522f33e19475bb8cbf5ba1ca2c6a4371f8319fb4967b32fbfb486393005"
+  },
+  {
+    "module": "Queue2_TLBundleD_a32d8s1k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "98aee5a7938a042b472c925c74edc664fd7480b6cfdb4f7fa39598196a463fcb",
+    "current_sha256": "98aee5a7938a042b472c925c74edc664fd7480b6cfdb4f7fa39598196a463fcb"
+  },
+  {
+    "module": "TLInterconnectCoupler_cbus_to_bootrom.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5b5a1cdecf402871bc2b2f1bf7271bb3ab234aac1bd786f6aed29dd858977420",
+    "current_sha256": "5b5a1cdecf402871bc2b2f1bf7271bb3ab234aac1bd786f6aed29dd858977420"
+  },
+  {
+    "module": "TLUARTClockSinkDomain.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d71e0d3deda0677d577830d3d9f1d48dd7c2a726316894ca660eb204b2169596",
+    "current_sha256": "d71e0d3deda0677d577830d3d9f1d48dd7c2a726316894ca660eb204b2169596"
+  },
+  {
+    "module": "PhitDemux_p32_f32_n5_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d046ce07d41d1fbe8e600efe90bc422c8402ab70af25e76cfb4fc02297279539",
+    "current_sha256": "d046ce07d41d1fbe8e600efe90bc422c8402ab70af25e76cfb4fc02297279539"
+  },
+  {
+    "module": "ResetCatchAndSync_d3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e308c33385feaaedd775a6775f04d47501f5c7820a150694e7e8a686337830ec",
+    "current_sha256": "e308c33385feaaedd775a6775f04d47501f5c7820a150694e7e8a686337830ec"
+  },
+  {
+    "module": "MemoryBus.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "46c9b76c0c0edbaca06ea835d91b8fb2536357778418bf0f364e6338f4790766",
+    "current_sha256": "46c9b76c0c0edbaca06ea835d91b8fb2536357778418bf0f364e6338f4790766"
+  },
+  {
+    "module": "AsyncResetRegVec_w1_i1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "72dc077146eafae38681afb9938bb4ee95399bfb4a16b206653471abd1cab6bd",
+    "current_sha256": "72dc077146eafae38681afb9938bb4ee95399bfb4a16b206653471abd1cab6bd"
+  },
+  {
+    "module": "temp_muls_mem_4.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ba834b9871c521a114a80709f1ad96cc5443163f55aab3a3466d0ce8fd437625",
+    "current_sha256": "140990b0a51f1af50483aca2b494ee028c41a3e0efc9c1e17ab8075a9f737b39"
+  },
+  {
+    "module": "RocketTile.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "53f489844a89a3a2aef4c630bf9d7278e643b2528cdd82e235841c398f62a53a",
+    "current_sha256": "0ec85aa231c33829934972d5cf6fbebfa81e8bc2de340f8c904f9e6d8c427208"
+  },
+  {
+    "module": "TLFragmenter_PLIC.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7044f96390553bcfde5b4bb74ed3983c37d41440e0e5c261355dfbc846aec764",
+    "current_sha256": "7044f96390553bcfde5b4bb74ed3983c37d41440e0e5c261355dfbc846aec764"
+  },
+  {
+    "module": "SinkA.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a8d3e3df63d10e48c24c463e8d968682e4f83fb9b7fee1facf4429091c13dec0",
+    "current_sha256": "a8d3e3df63d10e48c24c463e8d968682e4f83fb9b7fee1facf4429091c13dec0"
+  },
+  {
+    "module": "Repeater_TLBundleA_a28d64s4k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "dcd982be1e54ff6ca68eb57426fa2ac86151a72f1c17c7bea11fd15624349ecb",
+    "current_sha256": "dcd982be1e54ff6ca68eb57426fa2ac86151a72f1c17c7bea11fd15624349ecb"
+  },
+  {
+    "module": "IBuf.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7fd76b27a811954c0f9879d08bd01326fd960e5a7be56a3a71ad0c63e097401b",
+    "current_sha256": "7fd76b27a811954c0f9879d08bd01326fd960e5a7be56a3a71ad0c63e097401b"
+  },
+  {
+    "module": "Queue2_TLBundleA_a32d64s3k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9616452ae701535d26cb1e13a7a9178e32b44105143b309112eb2760af762195",
+    "current_sha256": "9616452ae701535d26cb1e13a7a9178e32b44105143b309112eb2760af762195"
+  },
+  {
+    "module": "AsyncQueue.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4f3bc8f416596df8e59e839b7779392c632f77371972321027bad0126694756b",
+    "current_sha256": "4f3bc8f416596df8e59e839b7779392c632f77371972321027bad0126694756b"
+  },
+  {
+    "module": "SBToTL.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7927ac67c298cd7c60058de1b346e61609ade9fc36864c13098817e9649057f5",
+    "current_sha256": "7927ac67c298cd7c60058de1b346e61609ade9fc36864c13098817e9649057f5"
+  },
+  {
+    "module": "Queue1_AXI4BundleW.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e025c7767adc27853957c9f0cefaf2b14ca462cb44f61295bff73eb1117b076c",
+    "current_sha256": "e025c7767adc27853957c9f0cefaf2b14ca462cb44f61295bff73eb1117b076c"
+  },
+  {
+    "module": "SerialRAM.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "dea8689375cd11097861eb2776ed20babcbcf3ae745afa54b6453e7995ccdb3f",
+    "current_sha256": "dea8689375cd11097861eb2776ed20babcbcf3ae745afa54b6453e7995ccdb3f"
+  },
+  {
+    "module": "temp_muls_mem_6.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "cddd6c41df74c055bb7fdd8354d2e8cee7cbfb0cf04ce6b16cbcd8c7eeebeec5",
+    "current_sha256": "c408a29394f825d053397543ffdc93b4582cfe0208a3a569f072e5c125e78b09"
+  },
+  {
+    "module": "temp_muls_mem_30.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d6682478b722e227d008c9d4fe6aa20f865927930d461aae787e97e5b786a235",
+    "current_sha256": "fdbe8c3a022d0f0f67c5ec1cf61a0214d7fa7f0c16acd0e8c7660e729bc935c3"
+  },
+  {
+    "module": "ShiftQueue.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "41d87727c90fa35e2f395161e0d6bc8f212c15946073b7b578f0f95885fcfb6d",
+    "current_sha256": "41d87727c90fa35e2f395161e0d6bc8f212c15946073b7b578f0f95885fcfb6d"
+  },
+  {
+    "module": "GenericSerializer_TLBeatw67_f32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "19b0fdd27a94f4ceccc44b1b6ff16b99be6fa4e480f531112e17bc2e352c498a",
+    "current_sha256": "19b0fdd27a94f4ceccc44b1b6ff16b99be6fa4e480f531112e17bc2e352c498a"
+  },
+  {
+    "module": "PhitArbiter_p32_f32_n5_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6c4d6812871ea3682915f8d7c19ab2a71cf59fb37f99d6e1bcac662688e0bf4d",
+    "current_sha256": "6c4d6812871ea3682915f8d7c19ab2a71cf59fb37f99d6e1bcac662688e0bf4d"
+  },
+  {
+    "module": "I_MEM_29.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "6f9abfbdd5a1675ea7a937175a51d304827a9b76e9c31e04173598929df4238d",
+    "current_sha256": "3d07e14defd6547d5dc26365cfafb5162ea3f041ae05d7d739d1fa53abe8872c"
+  },
+  {
+    "module": "SystemBus.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "502a0deebb1d171a4b233cc9804cc4177ac3bed8cbde9c22ebf2d3ea23d23edf",
+    "current_sha256": "502a0deebb1d171a4b233cc9804cc4177ac3bed8cbde9c22ebf2d3ea23d23edf"
+  },
+  {
+    "module": "Frontend.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1a7a6e0e87117fb0df82084b2746b8fa816af5e974870143876417bbea33ac8f",
+    "current_sha256": "1a7a6e0e87117fb0df82084b2746b8fa816af5e974870143876417bbea33ac8f"
+  },
+  {
+    "module": "ClockCrossingReg_w32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d3a2c515789de2ae5ece8cbf18a28c96d2e562d1ed393c0986195dd8550ad941",
+    "current_sha256": "d3a2c515789de2ae5ece8cbf18a28c96d2e562d1ed393c0986195dd8550ad941"
+  },
+  {
+    "module": "PLICClockSinkDomain.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7e7967055bb347d722cbcecc40360b030f5f5510ea7d30e01f9734bef00f9359",
+    "current_sha256": "7e7967055bb347d722cbcecc40360b030f5f5510ea7d30e01f9734bef00f9359"
+  },
+  {
+    "module": "JtagTapController.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "434626d715e445b29c8554338f5f1768fd4c8e52d983b3f393352b1aa175193c",
+    "current_sha256": "434626d715e445b29c8554338f5f1768fd4c8e52d983b3f393352b1aa175193c"
+  },
+  {
+    "module": "TLInterconnectCoupler_fbus_from_debug_sb.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9f03675efdbeb5c8c671891786eae6bd6fe205e6cdd21278191852343d58843f",
+    "current_sha256": "9f03675efdbeb5c8c671891786eae6bd6fe205e6cdd21278191852343d58843f"
+  },
+  {
+    "module": "Queue2_TLBundleD_a29d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "368d98ea49e4c8df3cf89319279b7f91e6d5d1cd8f57a7e9a2b0af4fa25c3d22",
+    "current_sha256": "368d98ea49e4c8df3cf89319279b7f91e6d5d1cd8f57a7e9a2b0af4fa25c3d22"
+  },
+  {
+    "module": "I_MEM_31.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3286f55c5882142c1088d000f69ac79fac76dbe2ffd6ffc94f6fce682e4fdf12",
+    "current_sha256": "5110e4ed6bbf8b9d928261fa237102298c128543c630c690081cdfa7ad7bc51a"
+  },
+  {
+    "module": "TLFragmenter_TileClockGater.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "2f89cfd4c2e1e21d2b24cd60607550d88b401baf13280d30036607f9d43490e6",
+    "current_sha256": "2f89cfd4c2e1e21d2b24cd60607550d88b401baf13280d30036607f9d43490e6"
+  },
+  {
+    "module": "Product_Generator.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "adbfa4ebb49fe4eb1b8ed4155b2ef79a7cdec65bb217b5ba6ceffc6034c2880f",
+    "current_sha256": "6da25280013a9f223cb4f11168ddb828ea765a957d3b169dbea54e1470fc95fa"
+  },
+  {
+    "module": "ram_2x119.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e56e4f471ddc62197be9637d81da08f4adf4989e23f21d24f75c40e0e5f18dcb",
+    "current_sha256": "e56e4f471ddc62197be9637d81da08f4adf4989e23f21d24f75c40e0e5f18dcb"
+  },
+  {
+    "module": "Queue8_UInt8.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "abfdb17440edd16a49b630829462e7ca91dac767d53b60a6a993b460d80f88c0",
+    "current_sha256": "abfdb17440edd16a49b630829462e7ca91dac767d53b60a6a993b460d80f88c0"
+  },
+  {
+    "module": "Queue12_TLBundleC_a32d64s3k3z3c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "544d914d83004f5bf0010c2e43a10d09d6ea0757b07730942f9f1f62549629c4",
+    "current_sha256": "544d914d83004f5bf0010c2e43a10d09d6ea0757b07730942f9f1f62549629c4"
+  },
+  {
+    "module": "TLInterconnectCoupler_cbus_to_debug.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b3b38619f962f4be1ea7ab8f7d561d1318cd55f5866da4e54f4c2e244bc646a6",
+    "current_sha256": "b3b38619f962f4be1ea7ab8f7d561d1318cd55f5866da4e54f4c2e244bc646a6"
+  },
+  {
+    "module": "TLBFromBeat_SerialRAM_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ba9b63bd03181980b46ec59b73a0a794cf8bedb1ef58e937f8d7099d1cfe02b0",
+    "current_sha256": "ba9b63bd03181980b46ec59b73a0a794cf8bedb1ef58e937f8d7099d1cfe02b0"
+  },
+  {
+    "module": "W_MEM_0_10.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "586d685059d612c0807bb9e6e94d0279a364c9715e71310bf880c31a5a8f1ece",
+    "current_sha256": "a939187d9047b7aea5eb87e29a55948308fa54d7e297504f7eeb1e17992d1804"
+  },
+  {
+    "module": "IDPool.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "87c2b25b3d763c8fcc3028215103604aab5c07ca077026f2099f1013c5514487",
+    "current_sha256": "87c2b25b3d763c8fcc3028215103604aab5c07ca077026f2099f1013c5514487"
+  },
+  {
+    "module": "Queue2_TLBundleD_a21d64s7k1z3u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "17aeb74603bb948880ea427aba01c5b9acaedd1758a95a57e8b1c7f50d374a3a",
+    "current_sha256": "17aeb74603bb948880ea427aba01c5b9acaedd1758a95a57e8b1c7f50d374a3a"
+  },
+  {
+    "module": "I_MEM_17.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1b8f8d4410700b73fe304a2c02524b4d01194d3657c21fbe949799551c1c9b09",
+    "current_sha256": "dcd32f45b3c9b13d3657e3ba7625bdcd323697ee35d19a049cdb4367c6c72e8d"
+  },
+  {
+    "module": "rockettile_dcache_tag_array_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "964e0933daf67532a135e5f8ee3f24bb93ae6e908e79f633d9af3322eaa65f29",
+    "current_sha256": "964e0933daf67532a135e5f8ee3f24bb93ae6e908e79f633d9af3322eaa65f29"
+  },
+  {
+    "module": "TLCToBeat_SerialRAM_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0813bad4ea3d30ed2061bf81cd26e53971871226f0ac9319dc0919981260ac09",
+    "current_sha256": "0813bad4ea3d30ed2061bf81cd26e53971871226f0ac9319dc0919981260ac09"
+  },
+  {
+    "module": "Queue2_TLBundleD_a32d64s1k3z4u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5921f6094526ef2e184059b3176d9f7ade98c70b05570dbead7d77b856401b35",
+    "current_sha256": "5921f6094526ef2e184059b3176d9f7ade98c70b05570dbead7d77b856401b35"
+  },
+  {
+    "module": "W_MEM_1_3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e2a7bfb843648bf44779103e1c537f8b1af9f671b35a4ffe5da24a0fcf79d706",
+    "current_sha256": "a5372c971b42d8c052bbcc12a31cd0b9bb8ee28daa8dfd52f4a4f1c73d0b29ae"
+  },
+  {
+    "module": "TLBFromBeat_serial_tl_0_a64d64s8k8z8c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "d40d8c57ec7fc4680ff1e2cb07d0a221537f4f59e5c6762f2e2dca581e08f9af",
+    "current_sha256": "d40d8c57ec7fc4680ff1e2cb07d0a221537f4f59e5c6762f2e2dca581e08f9af"
+  },
+  {
+    "module": "TLFragmenter_ScratchpadBank.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b1a975487407b87c1c0897f86259bf68550cfb06de8ebbcf4412d7714eb2c81b",
+    "current_sha256": "b1a975487407b87c1c0897f86259bf68550cfb06de8ebbcf4412d7714eb2c81b"
+  },
+  {
+    "module": "ram_2x40.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "631c0ba7999fba4031253551fc65117cb01f0571a3e57ce169f341bb5e38cacd",
+    "current_sha256": "631c0ba7999fba4031253551fc65117cb01f0571a3e57ce169f341bb5e38cacd"
+  },
+  {
+    "module": "W_MEM_0_12.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3b4e3725d0309c03f2a4919e731113a3f2bdd77b58d76f138e4e43cc494e0dda",
+    "current_sha256": "ffbffe5960c50d3156c8fbabc66e82cf8d744e76bd9caa432fbb3b8c464f53c8"
+  },
+  {
+    "module": "AsyncResetSynchronizerShiftReg_w4_d3_i0_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "077e5947316be625b3ab2af49a0a175a037035a68bdcfd9dc06dfefa7ea021f4",
+    "current_sha256": "077e5947316be625b3ab2af49a0a175a037035a68bdcfd9dc06dfefa7ea021f4"
+  },
+  {
+    "module": "W_MEM_0_11.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "3c2750690d94e7e5bcdd1f152053969b4aa593b6ce84b3ac67607dde636a4098",
+    "current_sha256": "dc59f8cacb25cee6ddae46386743c4e175a5d26b1fab14e1f0332d99e6ab0283"
+  },
+  {
+    "module": "TLFragmenter_Debug.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "1f9cf96d41105ca0967590b338eeee4c69d7170ecddb0c1d863625abbf9df8a0",
+    "current_sha256": "1f9cf96d41105ca0967590b338eeee4c69d7170ecddb0c1d863625abbf9df8a0"
+  },
+  {
+    "module": "AsyncResetSynchronizerShiftReg_w1_d3_i0_1_TestHarness_UNIQUIFIED.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7507dea6e1270c84d1760eb320219345acf3395ff550773e4c0fe216fc1a1c30",
+    "current_sha256": "7507dea6e1270c84d1760eb320219345acf3395ff550773e4c0fe216fc1a1c30"
+  },
+  {
+    "module": "Queue2_TLBundleC_a32d64s2k3z4c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "8f431bf22ced8ce922f46531115e91f06e8781ce69ce15514081d85da498282b",
+    "current_sha256": "8f431bf22ced8ce922f46531115e91f06e8781ce69ce15514081d85da498282b"
+  },
+  {
+    "module": "AsyncQueueSink_Phit.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "ab8e11ba57ff53143b30de34d0555937aefb61c5cfe8041a12d8ce3f0808a275",
+    "current_sha256": "ab8e11ba57ff53143b30de34d0555937aefb61c5cfe8041a12d8ce3f0808a275"
+  },
+  {
+    "module": "PLICFanIn.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "2a084a0488eb02af40ce9d8d0eed9759f5ebcf49a30407d64f119a5d9c5a6cf0",
+    "current_sha256": "2a084a0488eb02af40ce9d8d0eed9759f5ebcf49a30407d64f119a5d9c5a6cf0"
+  },
+  {
+    "module": "rockettile_icache_data_arrays_1_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "a21672c44b02b8f4206c6535d1d3a31229699c204ed9e9043198c5293aa51b4e",
+    "current_sha256": "a21672c44b02b8f4206c6535d1d3a31229699c204ed9e9043198c5293aa51b4e"
+  },
+  {
+    "module": "I_MEM_23.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "7c01d3d69ff1ae50017e7c41b2fa284bb3a0707433eb73768fa2a8250c8ff39e",
+    "current_sha256": "34d206f0497f2ab81c1645fe429673d8dc1eb41784afe29e061b91b2ef363603"
+  },
+  {
+    "module": "Queue1_TLBundleA_a32d64s6k3z3c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "fb6b2dd064f8212f6b0a0c25fd6280e5c1bbd9d3845155a96ba6633ce75e28ab",
+    "current_sha256": "fb6b2dd064f8212f6b0a0c25fd6280e5c1bbd9d3845155a96ba6633ce75e28ab"
+  },
+  {
+    "module": "AsyncQueueSink_TLBundleA_a9d32s1k1z2u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e50f8025169e49037fa39230e3f9348ef5fe10c5fbf1b74617c6fc259a0a232b",
+    "current_sha256": "e50f8025169e49037fa39230e3f9348ef5fe10c5fbf1b74617c6fc259a0a232b"
+  },
+  {
+    "module": "I_MEM_3.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b5525297354e1254e8bdf02c1b310ff844af3aa8662bdaafcf5b3d1318ad367d",
+    "current_sha256": "66b8194d0c4d0be1dc865d828930e743d9af893cda97f558e46078e9a838a1a1"
+  },
+  {
+    "module": "AsyncResetRegVec_w2_i0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4833358e799ce2a92d02b6152ab29fd36778df82c9efdd10592bc967eda2649d",
+    "current_sha256": "4833358e799ce2a92d02b6152ab29fd36778df82c9efdd10592bc967eda2649d"
+  },
+  {
+    "module": "Queue1_TLBundleD_a32d64s6k3z3c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f450187d76b42545e574a00b7745b5b2fbf8444fa4e25b83eb07a1e6032ebfad",
+    "current_sha256": "f450187d76b42545e574a00b7745b5b2fbf8444fa4e25b83eb07a1e6032ebfad"
+  },
+  {
+    "module": "I_MEM_14.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "08a6ec021f3fb7228bf41b19084e18a5c5fda7a0da7b86abd79eee9d3731b5ba",
+    "current_sha256": "95db8a205a65a20dada342fcdb77ccdbf9506fcbd8e747d7d6cacdb503268ca2"
+  },
+  {
+    "module": "W_MEM_1_14.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "54383c17d4cab887b3a2c03956c814991a700e86ddd1533ac80cc6a4debdf255",
+    "current_sha256": "4291096eb4be3cedc02fd19cb2cd0c9ad31c433138f6577e602400919a2744db"
+  },
+  {
+    "module": "BundleBridgeNexus_UInt1_1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "79b683061ab41315fc246120dace0a6844207e9f8385e7972278c7b488daaf8b",
+    "current_sha256": "79b683061ab41315fc246120dace0a6844207e9f8385e7972278c7b488daaf8b"
+  },
+  {
+    "module": "memories_0_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "46662ea95c8fb14b5165df36cf6e8a55e7ecd7008a099fcbf787d7a15e4e6492",
+    "current_sha256": "d99909868ce47d062b660c54eca2144dbbccc16fd50459a87ce3d8fc72872f0f"
+  },
+  {
+    "module": "DigitalTop.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "621bea6f9eca3d91c07c7f3c1643673d77dece468b68745a3225eeb6a9bc0e99",
+    "current_sha256": "621bea6f9eca3d91c07c7f3c1643673d77dece468b68745a3225eeb6a9bc0e99"
+  },
+  {
+    "module": "temp_muls_mem_17.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "9255a303dab8109e171c849573a1cb654297c7d3455226aacd93436fa36d6ea1",
+    "current_sha256": "695f767a8f106d00257b2125be913eda91c1cf0664761c2fed96787bc217eb4f"
+  },
+  {
+    "module": "LUMIXEDExample.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "610d20a4f27eba6688c7be4b0edf06ea683eadb43881f11a0c15ff05710bb97b",
+    "current_sha256": "b847ef67dce90852afb8a2d5a8625379089e5896291e5e2d956fb738512eb519"
+  },
+  {
+    "module": "AddRawFN.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "813e17b17ceaf994c79127326010a6eb272baf893a3232cc067621c1f3dd4f0c",
+    "current_sha256": "813e17b17ceaf994c79127326010a6eb272baf893a3232cc067621c1f3dd4f0c"
+  },
+  {
+    "module": "OptimizationBarrier_TLBEntryData.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "f13bc52d473df367abc77fc403c91c78c42552e6d66a58a07518288dd1257795",
+    "current_sha256": "f13bc52d473df367abc77fc403c91c78c42552e6d66a58a07518288dd1257795"
+  },
+  {
+    "module": "cc_banks_2.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e761e2997a7d60c9bdb4b7c5b974bd7a44fa0c5900b4231df1de7db1861d6cff",
+    "current_sha256": "e761e2997a7d60c9bdb4b7c5b974bd7a44fa0c5900b4231df1de7db1861d6cff"
+  },
+  {
+    "module": "W_MEM_1_12.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4883506906f6f8160d2aaa1ea59f6ad00d2b450b9106f03b99fd52736bf2d7d3",
+    "current_sha256": "b33c5b948941706080d9e5fc438d980adc92af56b3f33240ca1868715379fa50"
+  },
+  {
+    "module": "W_MEM_0_4.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "b352563758980d4a821fdc7c60a06e5f4e2567653fff61cdee0804fc839a7219",
+    "current_sha256": "68c7469a68ef9624ca5e178981cb04a0ef4510ba475d82a26e99387b34553c25"
+  },
+  {
+    "module": "TLXbar_sbus_i3_o2_a32d64s6k3z4c.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "05bc27e2589e12edf243d12c72011e5a2214a4eadd9a336eedab36e5d8630481",
+    "current_sha256": "05bc27e2589e12edf243d12c72011e5a2214a4eadd9a336eedab36e5d8630481"
+  },
+  {
+    "module": "W_MEM_1_0.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "0c574bc48a41fc1ff8f0dbe43dffb728ae498ae4d891c246e3a9c6b5f91dff2e",
+    "current_sha256": "689b50b260d15b5458906c54f5e99f22972fae8d342b8e46f00297aad5d6551b"
+  },
+  {
+    "module": "TLError_1.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "8b4755280e0124db764a2a69c248d0df0afdd208a86a9eb361a5a5558c9d8b5d",
+    "current_sha256": "8b4755280e0124db764a2a69c248d0df0afdd208a86a9eb361a5a5558c9d8b5d"
+  },
+  {
+    "module": "ram_2x104.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4d09f8759abe2aba523fd0cfecda3dd05eb1214c8e9c6cf9b4d9200501f42f6e",
+    "current_sha256": "4d09f8759abe2aba523fd0cfecda3dd05eb1214c8e9c6cf9b4d9200501f42f6e"
+  },
+  {
+    "module": "temp_muls_mem_5.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "5fc806d980fd8e8d988ae0e7dd7148327c082d2cca0a0c02b59f233d8dd7330c",
+    "current_sha256": "6fb0869a50bef94258935ea2f8acd5ace59e517c9c66c210cf83d104640e3339"
+  },
+  {
+    "module": "head_40x6.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "e5b7145ac4fffe3a5f0a883891d8c12f03125c150dfdcf2cc30dee6cc0a7230a",
+    "current_sha256": "e5b7145ac4fffe3a5f0a883891d8c12f03125c150dfdcf2cc30dee6cc0a7230a"
+  },
+  {
+    "module": "GenericSerializer_TLBeatw10_f32.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "4b89d1b449c9207be2d31c553f2d3a91b01dc9c1b7e857e14ae488d5daacc6b5",
+    "current_sha256": "4b89d1b449c9207be2d31c553f2d3a91b01dc9c1b7e857e14ae488d5daacc6b5"
+  },
+  {
+    "module": "TLAsyncCrossingSink_a9d32s1k1z2u.sv",
+    "equal_synthesis_text": true,
+    "reference_sha256": "cc365fcc73ac1e4d8bbc28c87e7186e138adcd3e8f303b697349b8f04511f73a",
+    "current_sha256": "cc365fcc73ac1e4d8bbc28c87e7186e138adcd3e8f303b697349b8f04511f73a"
+  }
+]

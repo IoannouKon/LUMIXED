@@ -1,0 +1,16 @@
+{
+  "rocket_cases": 120,
+  "rocket_outputs_identical_to_archived_rounded": 110,
+  "retirement_order_sensitive_cases": 10,
+  "reused_rocket": 11,
+  "new_rocket": 109,
+  "tilelink_supplemental_cases": 120,
+  "controlled_pairs": 35,
+  "arithmetic_mismatches": 0,
+  "unexpected_nan": 0,
+  "unexpected_inf": 0,
+  "ppa_configurations_verified": 8,
+  "unscaled_normalized_modules": 1936,
+  "production_rtl_modified": false,
+  "vivado_runs": 0
+}

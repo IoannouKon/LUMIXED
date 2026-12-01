@@ -1,0 +1,46 @@
+{
+  "shape": [
+    4,
+    1024,
+    2048
+  ],
+  "configuration": [
+    8,
+    4,
+    4,
+    8
+  ],
+  "scaling": "OFF",
+  "W": 8,
+  "k_windows": 32,
+  "exact": {
+    "total": 1406832,
+    "load_x": 5178,
+    "generate_brams": 8320,
+    "load_w": 1359215,
+    "select_accumulate": 416163,
+    "store_o": 8217,
+    "load_w_and_select": 1385117
+  },
+  "rounded": {
+    "total": 1408713,
+    "load_x": 5177,
+    "generate_brams": 8320,
+    "load_w": 1360884,
+    "select_accumulate": 453178,
+    "store_o": 8221,
+    "load_w_and_select": 1386995
+  },
+  "delta": {
+    "total": 1881,
+    "load_x": -1,
+    "generate_brams": 0,
+    "load_w": 1669,
+    "select_accumulate": 37015,
+    "store_o": 4,
+    "load_w_and_select": 1878
+  },
+  "elf_sha256": "734fc63b52341a821bc517b84c07d535d12212f5bdc0a35126a5dcf8b2e82430",
+  "rounded_reused": true,
+  "same_source_generator_dependencies_and_elf": true
+}

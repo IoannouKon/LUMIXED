@@ -1,0 +1,7 @@
+arithmetic,k_start,selection_entry,selection_exit,state_cycles,last_valid,last_pending
+exact,0,369,426,57,425,-1
+exact,32,779,836,57,835,-1
+exact,64,1189,1246,57,1245,-1
+rounded,0,369,427,58,425,426
+rounded,32,780,838,58,836,837
+rounded,64,1191,1249,58,1247,1248

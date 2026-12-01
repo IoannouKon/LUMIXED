@@ -1,0 +1,19 @@
+{
+  "method": "new full SoC build using frozen generator",
+  "sha256": "36435dcef7733b605fb5cf3b2a6001abd53a1b4beb45b6b06e2bcdaf2f10c916",
+  "build": {
+    "key": {
+      "config": [
+        8,
+        8,
+        2,
+        8
+      ],
+      "mode": "scaled",
+      "generator": "074c39c434b0088763a234a9451e6c254c3989e1674368faad545b768284a5f7",
+      "monitor": "fe4aff1bd19b9f4af0783b496a277ac86d6813593fff215094023732f89b3a58",
+      "build_script": "f7a0816969371fbbecdebdf7046ca1129df4c6da04462c13823f079b0ec52db2"
+    },
+    "simulator_sha256": "36435dcef7733b605fb5cf3b2a6001abd53a1b4beb45b6b06e2bcdaf2f10c916"
+  }
+}

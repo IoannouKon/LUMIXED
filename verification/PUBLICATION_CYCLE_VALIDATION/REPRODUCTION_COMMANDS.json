@@ -1,0 +1,5693 @@
+[
+  {
+    "case": "raw/controlled/exact_W2_K32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "32",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K32/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K32/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W2_K32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W2_K33/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "33",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K33/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K33/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W2_K33/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W2_K384/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "384",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K384/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K384/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W2_K384/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W2_K64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "64",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K64/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K64/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W2_K64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W2_K96/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "96",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K96/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K96/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W2_K96/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W4_K32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "32",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K32/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K32/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W4_K32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W4_K33/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "33",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K33/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K33/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W4_K33/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W4_K384/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "384",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K384/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K384/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W4_K384/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W4_K64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "64",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K64/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K64/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W4_K64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W4_K96/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "96",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K96/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K96/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W4_K96/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W8_K32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "32",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K32/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K32/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W8_K32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W8_K33/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "33",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K33/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K33/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W8_K33/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W8_K384/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "384",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K384/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K384/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W8_K384/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W8_K64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "64",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K64/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K64/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W8_K64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/exact_W8_K96/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact/simulator",
+        "4",
+        "96",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K96/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K96/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/exact_W8_K96/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W2_K32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "32",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K32/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K32/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W2_K32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W2_K33/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "33",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K33/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K33/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W2_K33/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W2_K384/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "384",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K384/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K384/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W2_K384/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W2_K64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "64",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K64/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K64/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W2_K64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W2_K96/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "96",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K96/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W2_K96/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W2_K96/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W4_K32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "32",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K32/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K32/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W4_K32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W4_K33/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "33",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K33/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K33/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W4_K33/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W4_K384/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "384",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K384/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K384/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W4_K384/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W4_K64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "64",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K64/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K64/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W4_K64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W4_K96/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "96",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K96/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W4_K96/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W4_K96/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W8_K32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "32",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K32/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K32/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W8_K32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W8_K33/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "33",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K33/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K33/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W8_K33/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W8_K384/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "384",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K384/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K384/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W8_K384/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W8_K64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "64",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K64/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K64/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W8_K64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled/rounded_W8_K96/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_rounded/simulator",
+        "4",
+        "96",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K96/input.bin",
+        "$CYCLE_ROOT/raw/control_inputs/W8_K96/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled/rounded_W8_K96/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W2_K384_G128/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "128",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G128/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G128/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G128/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W2_K384_G128/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W2_K384_G32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G32/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G32/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G32/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W2_K384_G32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W2_K384_G64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G64/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G64/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G64/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W2_K384_G64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W2_K96_G128/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "128",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G128/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G128/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G128/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W2_K96_G128/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W2_K96_G32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G32/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G32/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G32/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W2_K96_G32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W2_K96_G64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G64/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G64/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G64/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W2_K96_G64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W4_K384_G128/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "128",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G128/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G128/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G128/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W4_K384_G128/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W4_K384_G32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G32/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G32/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G32/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W4_K384_G32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W4_K384_G64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G64/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G64/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G64/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W4_K384_G64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W4_K96_G128/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "128",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G128/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G128/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G128/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W4_K96_G128/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W4_K96_G32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G32/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G32/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G32/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W4_K96_G32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W4_K96_G64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G64/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G64/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G64/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W4_K96_G64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W8_K384_G128/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "128",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G128/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G128/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G128/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W8_K384_G128/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W8_K384_G32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G32/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G32/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G32/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W8_K384_G32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W8_K384_G64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G64/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G64/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G64/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W8_K384_G64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W8_K96_G128/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "128",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G128/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G128/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G128/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W8_K96_G128/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W8_K96_G32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G32/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G32/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G32/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W8_K96_G32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/exact_W8_K96_G64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/control_exact_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G64/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G64/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G64/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/exact_W8_K96_G64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W2_K384_G128/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "128",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G128/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G128/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G128/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W2_K384_G128/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W2_K384_G32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G32/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G32/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G32/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W2_K384_G32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W2_K384_G64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G64/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G64/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K384_G64/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W2_K384_G64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W2_K96_G128/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "128",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G128/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G128/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G128/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W2_K96_G128/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W2_K96_G32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G32/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G32/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G32/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W2_K96_G32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W2_K96_G64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "2",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G64/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G64/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W2_K96_G64/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W2_K96_G64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W4_K384_G128/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "128",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G128/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G128/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G128/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W4_K384_G128/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W4_K384_G32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G32/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G32/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G32/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W4_K384_G32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W4_K384_G64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G64/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G64/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K384_G64/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W4_K384_G64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W4_K96_G128/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "128",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G128/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G128/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G128/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W4_K96_G128/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W4_K96_G32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G32/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G32/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G32/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W4_K96_G32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W4_K96_G64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "4",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G64/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G64/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W4_K96_G64/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W4_K96_G64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W8_K384_G128/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "128",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G128/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G128/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G128/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W8_K384_G128/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W8_K384_G32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G32/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G32/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G32/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W8_K384_G32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W8_K384_G64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "384",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G64/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G64/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K384_G64/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W8_K384_G64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W8_K96_G128/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "128",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G128/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G128/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G128/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W8_K96_G128/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W8_K96_G32/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G32/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G32/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G32/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W8_K96_G32/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/controlled_scaled/rounded_W8_K96_G64/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "96",
+        "8",
+        "8",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G64/input.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G64/weights.bin",
+        "$CYCLE_ROOT/raw/scaled_control_inputs/W8_K96_G64/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": "$CYCLE_ROOT/raw/controlled_scaled/rounded_W8_K96_G64/controller.vcd"
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W2_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W2_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W2_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W2_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W2_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W4_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W4_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W4_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W4_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W4_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W8_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W8_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W8_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W8_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_scaled_W8_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_scaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W2_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W2_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W2_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W2_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W2_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W4_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W4_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W4_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W4_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W4_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W8_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W8_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W8_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W8_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B16_RF4_YS2_ID8_unscaled_W8_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B16_RF4_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB16RF4YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W2_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W2_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W2_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W2_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W2_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W4_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W4_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W4_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W4_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W4_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W8_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W8_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W8_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W8_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_scaled_W8_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W2_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W2_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W2_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W2_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W2_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W4_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W4_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W4_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W4_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W4_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W8_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W8_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W8_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W8_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B4_RF4_YS4_ID8_unscaled_W8_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B4_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB4RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W2_DOWN/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W2_GATE_UP/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W2_K_V/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W2_O/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W2_Q/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W4_DOWN/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W4_GATE_UP/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W4_K_V/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W4_O/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W4_Q/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W8_DOWN/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W8_GATE_UP/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W8_K_V/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W8_O/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_scaled_W8_Q/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W2_DOWN/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W2_GATE_UP/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W2_K_V/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W2_O/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W2_Q/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W4_DOWN/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W4_GATE_UP/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W4_K_V/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W4_O/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W4_Q/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W8_DOWN/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W8_GATE_UP/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W8_K_V/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W8_O/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF4_YS4_ID8_unscaled_W8_Q/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-RoundedB8RF4YS4ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W2_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W2_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W2_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W2_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W2_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W4_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W4_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W4_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W4_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W4_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W8_DOWN/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W8_GATE_UP/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W8_K_V/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W8_O/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_scaled_W8_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Scaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W2_DOWN/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W2_GATE_UP/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W2_K_V/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W2_O/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W2_Q/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W4_DOWN/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W4_GATE_UP/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W4_K_V/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W4_O/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W4_Q/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W8_DOWN/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_DOWN/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_DOWN/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W8_GATE_UP/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_GATE_UP/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_GATE_UP/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W8_K_V/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_K_V/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_K_V/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W8_O/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_O/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_O/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket/B8_RF8_YS2_ID8_unscaled_W8_Q/simulation.command.json",
+    "command": [
+      "$ACCURACY_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-RoundedB8RF8YS2ID8Unscaled",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket_control/exact/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/exact/sim/simulator-chipyard.harness-PublicationExact",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$CYCLE_ROOT/raw/rocket_control_inputs/test.riscv",
+      "+permissive-off",
+      "$CYCLE_ROOT/raw/rocket_control_inputs/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket_control_inputs/compile.command.json",
+    "command": [
+      "$CHIPYARD_ROOT/generators/LUMIXED/verification/MIXED_WIDTH_V1/cache/gcc13/riscv-tools/bin/riscv64-unknown-elf-gcc",
+      "-O2",
+      "-march=rv64imac_zicsr_zifencei",
+      "-mabi=lp64",
+      "-mcmodel=medany",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-builtin-printf",
+      "-fno-common",
+      "-DRIN_MAX=4",
+      "-DCIN_MAX=64",
+      "-DCOUT_MAX=8",
+      "-DW_BITS=8",
+      "-Dbanks_per_row=8",
+      "-Dparallel_rows=4",
+      "-Dtable_capacity_factor=4",
+      "-DLUMIXED_GROUP_SCALE_MODE=0",
+      "-I$CHIPYARD_ROOT/generators/LUMIXED/verification/MIXED_WIDTH_V1/cache/include",
+      "-nostdlib",
+      "-static",
+      "harness.c",
+      "vectors.S",
+      "-Wl,--gc-sections",
+      "-Wl,-T,$CHIPYARD_ROOT/generators/LUMIXED/verification/MIXED_WIDTH_V1/cache/runtime13/htif.ld",
+      "-Wl,--start-group",
+      "$CHIPYARD_ROOT/generators/LUMIXED/verification/MIXED_WIDTH_V1/cache/runtime13/libc.a",
+      "$CHIPYARD_ROOT/generators/LUMIXED/verification/MIXED_WIDTH_V1/cache/runtime13/libgloss_htif.a",
+      "$CHIPYARD_ROOT/generators/LUMIXED/verification/MIXED_WIDTH_V1/cache/runtime13/libgcc_soft.a",
+      "-lgcc",
+      "-Wl,--end-group",
+      "-o",
+      "test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket_full_shape_control/exact_W8_Q/simulation.command.json",
+    "command": [
+      "$CYCLE_ROOT/build/exact/sim/simulator-chipyard.harness-PublicationExact",
+      "+permissive",
+      "+max-cycles=1000000000",
+      "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_Q/test.riscv",
+      "+permissive-off",
+      "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_Q/test.riscv"
+    ]
+  },
+  {
+    "case": "raw/rocket_timing_trace/exact/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/timing_trace_models/exact/simulator",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_Q/test.riscv"
+      ],
+      "environment": {
+        "CONTROLLER_TRACE": "$CYCLE_ROOT/raw/rocket_timing_trace/exact/controller.csv",
+        "LUMIXED_TRACE_PATH": "/dev/null"
+      }
+    }
+  },
+  {
+    "case": "raw/rocket_timing_trace/rounded/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/timing_trace_models/rounded/simulator",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_Q/test.riscv"
+      ],
+      "environment": {
+        "CONTROLLER_TRACE": "$CYCLE_ROOT/raw/rocket_timing_trace/rounded/controller.csv",
+        "LUMIXED_TRACE_PATH": "/dev/null"
+      }
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W2_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "2",
+        "16",
+        "4",
+        "2",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_DOWN/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_DOWN/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W2_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "2",
+        "16",
+        "4",
+        "2",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_GATE_UP/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_GATE_UP/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W2_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "2",
+        "16",
+        "4",
+        "2",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_K_V/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_K_V/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W2_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "2",
+        "16",
+        "4",
+        "2",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_O/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_O/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W2_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "2",
+        "16",
+        "4",
+        "2",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_Q/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W2_Q/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W4_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "4",
+        "16",
+        "4",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_DOWN/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_DOWN/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W4_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "4",
+        "16",
+        "4",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_GATE_UP/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_GATE_UP/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W4_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "4",
+        "16",
+        "4",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_K_V/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_K_V/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W4_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "4",
+        "16",
+        "4",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_O/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_O/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W4_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "4",
+        "16",
+        "4",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_Q/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W4_Q/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W8_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "8",
+        "16",
+        "4",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_DOWN/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_DOWN/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W8_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "8",
+        "16",
+        "4",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_GATE_UP/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_GATE_UP/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W8_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "8",
+        "16",
+        "4",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_K_V/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_K_V/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W8_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "8",
+        "16",
+        "4",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_O/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_O/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_scaled_W8_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "8",
+        "16",
+        "4",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_Q/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_scaled_W8_Q/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W2_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "2",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_DOWN/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W2_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "2",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_GATE_UP/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W2_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "2",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_K_V/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W2_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "2",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_O/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W2_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "2",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W2_Q/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W4_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "4",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_DOWN/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W4_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "4",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_GATE_UP/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W4_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "4",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_K_V/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W4_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "4",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_O/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W4_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "4",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W4_Q/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W8_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "8",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_DOWN/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W8_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "8",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_GATE_UP/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W8_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "8",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_K_V/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W8_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "8",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_O/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B16_RF4_YS2_unscaled_W8_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B16_RF4_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "8",
+        "16",
+        "4",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B16_RF4_YS2_ID8_unscaled_W8_Q/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W2_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "2",
+        "4",
+        "4",
+        "4",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_DOWN/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_DOWN/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W2_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "2",
+        "4",
+        "4",
+        "4",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_GATE_UP/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_GATE_UP/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W2_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "2",
+        "4",
+        "4",
+        "4",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_K_V/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_K_V/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W2_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "2",
+        "4",
+        "4",
+        "4",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_O/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_O/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W2_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "2",
+        "4",
+        "4",
+        "4",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_Q/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W2_Q/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W4_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "4",
+        "4",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_DOWN/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_DOWN/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W4_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "4",
+        "4",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_GATE_UP/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_GATE_UP/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W4_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "4",
+        "4",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_K_V/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_K_V/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W4_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "4",
+        "4",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_O/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_O/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W4_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "4",
+        "4",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_Q/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W4_Q/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W8_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "8",
+        "4",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_DOWN/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_DOWN/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W8_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "8",
+        "4",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_GATE_UP/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_GATE_UP/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W8_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "8",
+        "4",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_K_V/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_K_V/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W8_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "8",
+        "4",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_O/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_O/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_scaled_W8_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "8",
+        "4",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_Q/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_scaled_W8_Q/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W2_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "2",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_DOWN/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W2_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "2",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_GATE_UP/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W2_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "2",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_K_V/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W2_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "2",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_O/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W2_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "2",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W2_Q/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W4_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "4",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_DOWN/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W4_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "4",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_GATE_UP/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W4_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "4",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_K_V/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W4_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "4",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_O/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W4_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "4",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W4_Q/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W8_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "8",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_DOWN/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W8_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "8",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_GATE_UP/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W8_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "8",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_K_V/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W8_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "8",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_O/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B4_RF4_YS4_unscaled_W8_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B4_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "8",
+        "4",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B4_RF4_YS4_ID8_unscaled_W8_Q/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W2_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "2",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_DOWN/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_DOWN/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W2_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "2",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_GATE_UP/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_GATE_UP/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W2_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "2",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_K_V/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_K_V/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W2_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "2",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_O/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_O/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W2_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "2",
+        "8",
+        "4",
+        "4",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_Q/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_Q/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W4_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "4",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_DOWN/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_DOWN/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W4_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "4",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_GATE_UP/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_GATE_UP/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W4_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "4",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_K_V/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_K_V/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W4_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "4",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_O/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_O/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W4_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "4",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_Q/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_Q/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W8_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "8",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_DOWN/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_DOWN/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W8_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "8",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_GATE_UP/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_GATE_UP/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W8_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "8",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_K_V/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_K_V/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W8_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "8",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_O/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_O/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_scaled_W8_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_scaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "8",
+        "8",
+        "4",
+        "4",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_Q/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_Q/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W2_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_DOWN/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W2_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_GATE_UP/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W2_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_K_V/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W2_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_O/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W2_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "2",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_Q/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W4_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_DOWN/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W4_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_GATE_UP/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W4_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_K_V/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W4_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_O/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W4_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "4",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_Q/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W8_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_DOWN/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W8_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_GATE_UP/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W8_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_K_V/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W8_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_O/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF4_YS4_unscaled_W8_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF4_YS4_unscaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "8",
+        "8",
+        "4",
+        "4",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_Q/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W2_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "2",
+        "8",
+        "8",
+        "2",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_DOWN/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_DOWN/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W2_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "2",
+        "8",
+        "8",
+        "2",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_GATE_UP/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_GATE_UP/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W2_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "2",
+        "8",
+        "8",
+        "2",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_K_V/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_K_V/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W2_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "2",
+        "8",
+        "8",
+        "2",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_O/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_O/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W2_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "2",
+        "8",
+        "8",
+        "2",
+        "64",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_Q/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_Q/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W4_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "4",
+        "8",
+        "8",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_DOWN/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_DOWN/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W4_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "4",
+        "8",
+        "8",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_GATE_UP/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_GATE_UP/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W4_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "4",
+        "8",
+        "8",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_K_V/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_K_V/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W4_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "4",
+        "8",
+        "8",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_O/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_O/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W4_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "4",
+        "8",
+        "8",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_Q/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_Q/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W8_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "8",
+        "8",
+        "8",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_DOWN/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_DOWN/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W8_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "8",
+        "8",
+        "8",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_GATE_UP/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_GATE_UP/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W8_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "8",
+        "8",
+        "8",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_K_V/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_K_V/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W8_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "8",
+        "8",
+        "8",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_O/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_O/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_scaled_W8_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_scaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "8",
+        "8",
+        "8",
+        "2",
+        "32",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_Q/weights.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_Q/scales.bin"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W2_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "2",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_DOWN/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W2_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "2",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_GATE_UP/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W2_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "2",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_K_V/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W2_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "2",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_O/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W2_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "2",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_Q/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W4_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "4",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_DOWN/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W4_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "4",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_GATE_UP/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W4_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "4",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_K_V/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W4_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "4",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_O/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W4_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "4",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_Q/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W8_DOWN/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "3072",
+        "1024",
+        "8",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_DOWN/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_DOWN/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W8_GATE_UP/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "3072",
+        "8",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_GATE_UP/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_GATE_UP/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W8_K_V/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "1024",
+        "8",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_K_V/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_K_V/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W8_O/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "2048",
+        "1024",
+        "8",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_O/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_O/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  },
+  {
+    "case": "raw/rounded/B8_RF8_YS2_unscaled_W8_Q/simulation.command.json",
+    "command": {
+      "arguments": [
+        "$CYCLE_ROOT/cache/models/B8_RF8_YS2_unscaled/simulator",
+        "4",
+        "1024",
+        "2048",
+        "8",
+        "8",
+        "8",
+        "2",
+        "0",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_Q/input.bin",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_Q/weights.bin",
+        "-"
+      ],
+      "environment": {
+        "CYCLE_VCD": null
+      },
+      "measurement": "Original PC_* hardware registers after controller/DMA drain"
+    }
+  }
+]
