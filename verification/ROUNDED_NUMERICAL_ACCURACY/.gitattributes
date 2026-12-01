@@ -1,3 +1,5 @@
+# Preserve scientific evidence/source bytes on every platform.
+* -text
 # Preserve original CSV bytes/CRLF and historical checksums.
 *.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 archives/*.tar.gz -text -diff
