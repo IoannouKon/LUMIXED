@@ -1,0 +1,17 @@
+{
+  "configuration": [
+    8,
+    4,
+    4,
+    8
+  ],
+  "mode": "unscaled",
+  "precision": 8,
+  "R": 4,
+  "K": 1024,
+  "N": 2048,
+  "full_soc_output_sha256": "561491ecf51d9b87105d80b08b9654c79745023f4316db5097c96fee4fa89c82",
+  "direct_output_sha256": "561491ecf51d9b87105d80b08b9654c79745023f4316db5097c96fee4fa89c82",
+  "bitwise_equal": true,
+  "note": "Complete output payload equality for same frozen RTL and identical operand bytes"
+}

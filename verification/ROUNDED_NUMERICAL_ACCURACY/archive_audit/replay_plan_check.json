@@ -1,0 +1,11 @@
+{
+  "plan_only": true,
+  "simulation_executed": false,
+  "source_paths_validated": true,
+  "command": [
+    "/home/kioannou/Projects/chipyard-workspace/chipyard/.conda-env/bin/python3",
+    "/home/kioannou/Projects/chipyard-workspace/chipyard/generators/LUMIXED/verification/ROUNDED_NUMERICAL_ACCURACY/replay_archived_case.py",
+    "--case",
+    "runs/main/B8_RF4_YS4_ID8_scaled_W8_Q"
+  ]
+}

@@ -1,0 +1,2 @@
+git diff --cached --check: PASS
+CSV CRLF bytes are preserved using cr-at-eol attributes. Generated SVGs and the two byte-exact upstream RTL snapshots with existing whitespace are exempt from whitespace-style checks; scientific/source hashes remain unchanged. Handwritten experiment code and documentation retain normal checks.

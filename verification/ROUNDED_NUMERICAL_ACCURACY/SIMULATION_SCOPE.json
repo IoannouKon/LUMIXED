@@ -1,0 +1,23 @@
+{
+  "primary": "All 120 main cases use unchanged accelerator RTL including RoCC controller, DMA, group engine and output SRAM; ordered fixed-latency 6-cycle TileLink memory responder",
+  "rationale": "Accuracy study, no full-system performance claims; avoids Rocket/debug output transfer overhead",
+  "full_soc_supplementary_completed": [
+    "B8_RF4_YS4_ID8_unscaled_W4_O",
+    "B8_RF4_YS4_ID8_unscaled_W8_Q",
+    "B8_RF4_YS4_ID8_unscaled_W8_O",
+    "B8_RF4_YS4_ID8_unscaled_W8_GATE_UP",
+    "B8_RF8_YS2_ID8_unscaled_W8_Q",
+    "B8_RF4_YS4_ID8_unscaled_W4_K_V",
+    "B8_RF8_YS2_ID8_unscaled_W8_K_V",
+    "B8_RF4_YS4_ID8_unscaled_W8_DOWN",
+    "B8_RF4_YS4_ID8_unscaled_W8_K_V",
+    "B8_RF8_YS2_ID8_unscaled_W8_O",
+    "B8_RF4_YS4_ID8_unscaled_W4_Q"
+  ],
+  "full_soc_incomplete_preserved": [
+    "B8_RF4_YS4_ID8_unscaled_W4_GATE_UP",
+    "B8_RF8_YS2_ID8_unscaled_W8_GATE_UP"
+  ],
+  "no_RTL_edits": true,
+  "threshold_policy_unchanged": true
+}

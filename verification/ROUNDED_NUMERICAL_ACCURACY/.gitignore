@@ -1,0 +1,10 @@
+build/
+cache/
+__pycache__/
+/runs/
+/datasets/
+/interrupted_pilot/
+/interrupted_soc/
+/harness_setup_failures/
+/stress_root_cause/*/
+/stress_root_cause/conventional

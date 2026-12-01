@@ -1,0 +1,10 @@
+[
+  "g++",
+  "-O2",
+  "-std=c++17",
+  "-ffp-contract=off",
+  "-fno-fast-math",
+  "/home/kioannou/Projects/chipyard-workspace/chipyard/generators/LUMIXED/verification/ROUNDED_NUMERICAL_ACCURACY/stress_root_cause/conventional.cpp",
+  "-o",
+  "/home/kioannou/Projects/chipyard-workspace/chipyard/generators/LUMIXED/verification/ROUNDED_NUMERICAL_ACCURACY/stress_root_cause/conventional"
+]

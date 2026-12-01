@@ -1,0 +1,438 @@
+{
+  "source_repository": "IoannouKon/chipyard",
+  "source_commit": "1755773a6bdc811c1e8838927483d9b461326ef0",
+  "source_branch": "experiment/rounded-numerical-accuracy",
+  "original_raw_evidence_bytes": 1540549115,
+  "raw_archives_copied": false,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 396
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 162
+    },
+    {
+      "path": "EXACT_REFERENCE_PROVENANCE.md",
+      "bytes": 2338
+    },
+    {
+      "path": "FIGURE_CAPTIONS.md",
+      "bytes": 1597
+    },
+    {
+      "path": "PAPER_SECTION.md",
+      "bytes": 3173
+    },
+    {
+      "path": "POLICY.json",
+      "bytes": 2678
+    },
+    {
+      "path": "README.md",
+      "bytes": 7884
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 10077
+    },
+    {
+      "path": "SIMULATION_SCOPE.json",
+      "bytes": 942
+    },
+    {
+      "path": "STRESS_TEST_ROOT_CAUSE.md",
+      "bytes": 11910
+    },
+    {
+      "path": "accelerator_driver.cpp",
+      "bytes": 4732
+    },
+    {
+      "path": "analyze.py",
+      "bytes": 17753
+    },
+    {
+      "path": "archive_audit/archive_verification.json",
+      "bytes": 336
+    },
+    {
+      "path": "archive_audit/changed_files.txt",
+      "bytes": 13687
+    },
+    {
+      "path": "archive_audit/elaboration_evidence.csv",
+      "bytes": 166350
+    },
+    {
+      "path": "archive_audit/exact_reference_provenance.csv",
+      "bytes": 38158
+    },
+    {
+      "path": "archive_audit/finalization.json",
+      "bytes": 1446
+    },
+    {
+      "path": "archive_audit/numerical_consistency.json",
+      "bytes": 891
+    },
+    {
+      "path": "archive_audit/preexisting_worktree.patch.sha256",
+      "bytes": 65
+    },
+    {
+      "path": "archive_audit/preflight.json",
+      "bytes": 493
+    },
+    {
+      "path": "archive_audit/replay_plan_check.json",
+      "bytes": 391
+    },
+    {
+      "path": "archive_audit/source_hashes.sha256",
+      "bytes": 4741
+    },
+    {
+      "path": "archive_audit/whitespace_review.txt",
+      "bytes": 327
+    },
+    {
+      "path": "archives/SHA256SUMS",
+      "bytes": 3870
+    },
+    {
+      "path": "archives/evidence_index.json",
+      "bytes": 3476377
+    },
+    {
+      "path": "archives/excluded_files.csv",
+      "bytes": 73940
+    },
+    {
+      "path": "arithmetic.py",
+      "bytes": 1099
+    },
+    {
+      "path": "artifact_manifest.json",
+      "bytes": 1334944
+    },
+    {
+      "path": "audit.json",
+      "bytes": 249
+    },
+    {
+      "path": "audit.py",
+      "bytes": 2298
+    },
+    {
+      "path": "build.py",
+      "bytes": 4984
+    },
+    {
+      "path": "by_gemm.csv",
+      "bytes": 8766
+    },
+    {
+      "path": "by_hardware.csv",
+      "bytes": 7130
+    },
+    {
+      "path": "by_precision_scaling.csv",
+      "bytes": 11031
+    },
+    {
+      "path": "common.py",
+      "bytes": 2662
+    },
+    {
+      "path": "compare_soc.py",
+      "bytes": 1132
+    },
+    {
+      "path": "coverage.json",
+      "bytes": 336
+    },
+    {
+      "path": "data.py",
+      "bytes": 3638
+    },
+    {
+      "path": "direct_build.py",
+      "bytes": 2849
+    },
+    {
+      "path": "direct_run.py",
+      "bytes": 2400
+    },
+    {
+      "path": "extra_plan.json",
+      "bytes": 589
+    },
+    {
+      "path": "extras.py",
+      "bytes": 4637
+    },
+    {
+      "path": "extras_direct.py",
+      "bytes": 190
+    },
+    {
+      "path": "figures/main_bit_mismatch.pdf",
+      "bytes": 26781
+    },
+    {
+      "path": "figures/main_bit_mismatch.png",
+      "bytes": 502142
+    },
+    {
+      "path": "figures/main_bit_mismatch.svg",
+      "bytes": 169529
+    },
+    {
+      "path": "figures/stress_error_and_nonfinite.pdf",
+      "bytes": 23848
+    },
+    {
+      "path": "figures/stress_error_and_nonfinite.png",
+      "bytes": 585726
+    },
+    {
+      "path": "figures/stress_error_and_nonfinite.svg",
+      "bytes": 158429
+    },
+    {
+      "path": "figures/ulp_error_survival.pdf",
+      "bytes": 22220
+    },
+    {
+      "path": "figures/ulp_error_survival.png",
+      "bytes": 312900
+    },
+    {
+      "path": "figures/ulp_error_survival.svg",
+      "bytes": 124695
+    },
+    {
+      "path": "finalize.py",
+      "bytes": 4662
+    },
+    {
+      "path": "full_soc_comparison.csv",
+      "bytes": 1790
+    },
+    {
+      "path": "harness_equivalence.json",
+      "bytes": 441
+    },
+    {
+      "path": "metrics.py",
+      "bytes": 3491
+    },
+    {
+      "path": "nonfinite_outputs.csv",
+      "bytes": 21754
+    },
+    {
+      "path": "package_evidence.py",
+      "bytes": 7700
+    },
+    {
+      "path": "partial_checks.csv",
+      "bytes": 54099
+    },
+    {
+      "path": "production_sources.json",
+      "bytes": 1667
+    },
+    {
+      "path": "reference.py",
+      "bytes": 490
+    },
+    {
+      "path": "reference_sources/harness/harness.c",
+      "bytes": 2516
+    },
+    {
+      "path": "reference_sources/harness/lumixed_api.h",
+      "bytes": 6607
+    },
+    {
+      "path": "reference_sources/harness/lumixed_rocc.h",
+      "bytes": 7315
+    },
+    {
+      "path": "reference_sources/harness/rocc.h",
+      "bytes": 4450
+    },
+    {
+      "path": "reference_sources/prepare_test_vectors.py",
+      "bytes": 19049
+    },
+    {
+      "path": "replay.cpp",
+      "bytes": 2551
+    },
+    {
+      "path": "replay_archived_case.py",
+      "bytes": 1935
+    },
+    {
+      "path": "requirements-analysis.txt",
+      "bytes": 32
+    },
+    {
+      "path": "restore_sources.py",
+      "bytes": 401
+    },
+    {
+      "path": "retirement.cpp",
+      "bytes": 639
+    },
+    {
+      "path": "review_archive.py",
+      "bytes": 5766
+    },
+    {
+      "path": "run.py",
+      "bytes": 8937
+    },
+    {
+      "path": "selftest.py",
+      "bytes": 2171
+    },
+    {
+      "path": "selftest_results.json",
+      "bytes": 278
+    },
+    {
+      "path": "source_snapshot/rtl/ActivationAddressCounter.scala",
+      "bytes": 3494
+    },
+    {
+      "path": "source_snapshot/rtl/ChunkInfoModules.scala",
+      "bytes": 8184
+    },
+    {
+      "path": "source_snapshot/rtl/Config.scala",
+      "bytes": 5867
+    },
+    {
+      "path": "source_snapshot/rtl/DMA.scala",
+      "bytes": 13409
+    },
+    {
+      "path": "source_snapshot/rtl/ExactScaleMultiplier.scala",
+      "bytes": 1345
+    },
+    {
+      "path": "source_snapshot/rtl/FP16.scala",
+      "bytes": 4761
+    },
+    {
+      "path": "source_snapshot/rtl/GroupScaleEngine.scala",
+      "bytes": 9117
+    },
+    {
+      "path": "source_snapshot/rtl/LUMIXEDTopHelpers.scala",
+      "bytes": 7745
+    },
+    {
+      "path": "source_snapshot/rtl/LUMIXED_Top.scala",
+      "bytes": 99401
+    },
+    {
+      "path": "source_snapshot/rtl/OutputAccumulator.scala",
+      "bytes": 5044
+    },
+    {
+      "path": "source_snapshot/rtl/Product_Generator.scala",
+      "bytes": 5057
+    },
+    {
+      "path": "source_snapshot/rtl/SignExtractor.scala",
+      "bytes": 2968
+    },
+    {
+      "path": "source_snapshot/rtl/ZeroWeightSelector.scala",
+      "bytes": 4557
+    },
+    {
+      "path": "stress_root_cause/analyze_stress.py",
+      "bytes": 8113
+    },
+    {
+      "path": "stress_root_cause/arithmetic_traces.csv",
+      "bytes": 4591794
+    },
+    {
+      "path": "stress_root_cause/audit.json",
+      "bytes": 700
+    },
+    {
+      "path": "stress_root_cause/audit_root_cause.py",
+      "bytes": 1885
+    },
+    {
+      "path": "stress_root_cause/case_metrics.csv",
+      "bytes": 43432
+    },
+    {
+      "path": "stress_root_cause/compile.command.json",
+      "bytes": 386
+    },
+    {
+      "path": "stress_root_cause/conventional.cpp",
+      "bytes": 1508
+    },
+    {
+      "path": "stress_root_cause/conventional_comparison.csv",
+      "bytes": 135465
+    },
+    {
+      "path": "stress_root_cause/first_nan_per_output.csv",
+      "bytes": 71086
+    },
+    {
+      "path": "stress_root_cause/focused_ranges.py",
+      "bytes": 1584
+    },
+    {
+      "path": "stress_root_cause/input_ranges.csv",
+      "bytes": 13231
+    },
+    {
+      "path": "stress_root_cause/manifest.json",
+      "bytes": 134261
+    },
+    {
+      "path": "stress_root_cause/statistics.json",
+      "bytes": 2907
+    },
+    {
+      "path": "stress_root_cause/subtotal_overflows.csv",
+      "bytes": 2514
+    },
+    {
+      "path": "summary.csv",
+      "bytes": 156011
+    },
+    {
+      "path": "tool_versions.json",
+      "bytes": 696
+    },
+    {
+      "path": "verify_partials.py",
+      "bytes": 4689
+    },
+    {
+      "path": "worker.py",
+      "bytes": 443
+    },
+    {
+      "path": "worker_direct.py",
+      "bytes": 457
+    }
+  ],
+  "original_evidence_preserved": true
+}

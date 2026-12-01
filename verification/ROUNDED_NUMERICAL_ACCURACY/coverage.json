@@ -1,0 +1,14 @@
+{
+  "main_completed": 120,
+  "main_required": 120,
+  "realistic_completed": 6,
+  "realistic_required": 6,
+  "stress_completed": 72,
+  "stress_required": 72,
+  "recorded_failed": 0,
+  "retirement_updates": 141214144,
+  "retirement_mismatches": 0,
+  "strict_exact_main_failures": 40,
+  "subtotal_cases": 219,
+  "subtotal_mismatches": 0
+}

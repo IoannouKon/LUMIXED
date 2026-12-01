@@ -1,0 +1,9 @@
+{
+  "production_sources_unchanged": true,
+  "payload_hashes_checked_cases": 219,
+  "main_configurations_observed": 120,
+  "missing_main_configurations": [],
+  "extra_main_configurations": [],
+  "failed_cases": [],
+  "main_coverage_complete": true
+}

@@ -1,0 +1,40 @@
+{
+  "configuration": [
+    8,
+    4,
+    4,
+    8
+  ],
+  "stress_patterns": [
+    "cancellation",
+    "exponent_gap",
+    "rounding_ties",
+    "subnormals",
+    "finite_intermediate_overflow",
+    "gaussian"
+  ],
+  "precisions": [
+    8,
+    4,
+    2
+  ],
+  "group_sizes": [
+    0,
+    32,
+    64,
+    128
+  ],
+  "stress_shape": [
+    4,
+    384,
+    8
+  ],
+  "stress_cases": 72,
+  "realistic_cases": 6,
+  "realistic_shape": [
+    4,
+    1024,
+    1024
+  ],
+  "overflow_policy": "Intentionally test finite exact sums with overflowing rounded intermediates; report all resulting NaN/Inf"
+}

@@ -1,0 +1,19 @@
+{
+  "verilator": [
+    "Verilator 5.022 2024-02-24 rev conda-forge build 1"
+  ],
+  "firtool": [
+    "LLVM (http://llvm.org/):",
+    "  LLVM version 19.0.0git",
+    "  Optimized build."
+  ],
+  "host_cxx": [
+    "g++ (conda-forge gcc 15.3.0-7) 15.3.0",
+    "Copyright (C) 2025 Free Software Foundation, Inc.",
+    "This is free software; see the source for copying conditions.  There is NO"
+  ],
+  "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python_executable": "/home/kioannou/Projects/chipyard-workspace/chipyard/.conda-env/bin/python3",
+  "python_version": "3.10.14 | packaged by conda-forge | (main, Mar 20 2024, 12:45:18) [GCC 12.3.0]",
+  "byteorder": "little"
+}

@@ -1,0 +1,14 @@
+{
+  "prior_manifest_files_checked": 6825,
+  "prior_evidence_unchanged": true,
+  "production_sources_unchanged": true,
+  "new_focused_Verilator_cases": [
+    "runs/stress_root_cause/B8_RF4_YS4_ID8_scaled_W8_unit_cancellation",
+    "runs/stress_root_cause/B8_RF4_YS4_ID8_unscaled_W2_unit_cancellation",
+    "runs/stress_root_cause/B8_RF4_YS4_ID8_unscaled_W8_unit_cancellation",
+    "runs/stress_root_cause/B8_RF4_YS4_ID8_unscaled_W4_unit_cancellation",
+    "runs/stress_root_cause/B8_RF4_YS4_ID8_scaled_W4_unit_cancellation",
+    "runs/stress_root_cause/B8_RF4_YS4_ID8_scaled_W2_unit_cancellation"
+  ],
+  "original_manifest_sha256": "311a7de234d204bb206765c1373c2639751bbddc8d14557bdd4843e0cbf3c0fd"
+}

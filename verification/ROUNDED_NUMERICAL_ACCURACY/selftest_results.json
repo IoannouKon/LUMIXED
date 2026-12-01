@@ -1,0 +1,9 @@
+{
+  "ieee_operator_cases": 12000,
+  "finite_or_class_mismatches": 0,
+  "metrics_tests": "PASS",
+  "rounding": "FE_TONEAREST",
+  "FTZ": false,
+  "DAZ": false,
+  "reference": "Independent arbitrary-precision Python vs host IEEE float add/fmaf; NaN payload differences excluded"
+}

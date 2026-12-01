@@ -1,0 +1,8 @@
+{
+  "archives_verified": 45,
+  "objects_verified": 3197,
+  "logical_files_reconstructed": 7897,
+  "all_logical_file_hashes_verified": true,
+  "destination": "/home/kioannou/Projects/chipyard-workspace/chipyard/generators/LUMIXED/verification/ROUNDED_NUMERICAL_ACCURACY/cache/archive_restore_validation",
+  "archive_bytes": 1540549115
+}

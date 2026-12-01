@@ -1,0 +1,103 @@
+{
+  "registered_utc": "2026-11-30T14:27:59.639883+00:00",
+  "revision": "19e3ea2e19634407d423128f54c3af816a77db9b",
+  "purpose": "Numerical evaluation, not performance optimization",
+  "configurations": [
+    [
+      4,
+      4,
+      4,
+      8
+    ],
+    [
+      8,
+      4,
+      4,
+      8
+    ],
+    [
+      8,
+      8,
+      2,
+      8
+    ],
+    [
+      16,
+      4,
+      2,
+      8
+    ]
+  ],
+  "R": 4,
+  "max_K": 3072,
+  "max_N": 3072,
+  "FP_BITS": 32,
+  "GROUP_SCALE_YS": "equal to YS (full parallelism)",
+  "weight_bits": [
+    8,
+    4,
+    2
+  ],
+  "modes": [
+    "unscaled",
+    "scaled"
+  ],
+  "scaled_G": {
+    "8": 32,
+    "4": 32,
+    "2": 64
+  },
+  "shapes": [
+    [
+      "Q",
+      1024,
+      2048
+    ],
+    [
+      "K_V",
+      1024,
+      1024
+    ],
+    [
+      "O",
+      2048,
+      1024
+    ],
+    [
+      "GATE_UP",
+      1024,
+      3072
+    ],
+    [
+      "DOWN",
+      3072,
+      1024
+    ]
+  ],
+  "main_cases": 120,
+  "transport_criteria": "Simulator exit zero; guards intact; complete unique output; no assertions; matching input/reference hashes",
+  "exact_diagnostic": {
+    "atol": 0.0,
+    "rtol": 0.0,
+    "note": "FAIL means deviation from exact, not necessarily an RTL bug"
+  },
+  "rounded_arithmetic_criteria": "Zero finite bit mismatches vs exact-integer FP32 add/FMA replay of observed retirement order; NaN payload handled separately",
+  "near_zero_threshold": "max(float32 smallest positive NORMAL, 1e-6 * RMS(exact reference))",
+  "relative_percentiles": "P50,P90,P95,P99,P99.9,max on abs(reference)>near_zero_threshold; near-zero/zero results reported separately",
+  "NRMSE": "RMSE / (max(reference)-min(reference)); undefined constant reference reported null",
+  "relative_L2": "L2(actual-reference) / L2(reference); undefined zero reference norm reported null",
+  "ULP": "Integer distance on monotone finite FP32 encoding; +0/-0 collapse to same numerical zero; bit matches still distinguish signed zeros",
+  "quantile_method": "linear interpolation",
+  "threshold_tuning": "Prohibited; descriptive study without universal negligible-error acceptance threshold",
+  "nonfinite_policy": "Report all NaNs/Infs; classify actual nonfinite with finite exact reference as unexpected; never drop silently",
+  "realistic": "Separate native llama.cpp capture replays if available; exact real-valued GEMM references recomputed for selected captures",
+  "stress": [
+    "cancellation",
+    "large exponent differences",
+    "rounding ties",
+    "subnormals",
+    "dynamic range",
+    "G32/G64/G128"
+  ],
+  "source_policy": "Production RTL read-only; only observer SV/C++ added to private simulation build; existing archives immutable"
+}

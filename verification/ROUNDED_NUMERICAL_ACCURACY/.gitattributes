@@ -1,0 +1,7 @@
+# Preserve original CSV bytes/CRLF and historical checksums.
+*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+archives/*.tar.gz -text -diff
+# Machine-generated SVG and frozen source copies retain upstream whitespace.
+figures/*.svg -text -whitespace
+source_snapshot/rtl/Product_Generator.scala -text -whitespace
+source_snapshot/rtl/SignExtractor.scala -text -whitespace

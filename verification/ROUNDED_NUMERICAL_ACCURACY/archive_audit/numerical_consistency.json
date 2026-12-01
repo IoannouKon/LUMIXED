@@ -1,0 +1,29 @@
+{
+  "data_root": "/home/kioannou/Projects/chipyard-workspace/chipyard/generators/LUMIXED/verification/ROUNDED_NUMERICAL_ACCURACY/cache/archive_restore_validation",
+  "completed_cases": {
+    "direct_smoke": 8,
+    "main": 120,
+    "realistic": 6,
+    "smoke": 2,
+    "soc_crosscheck": 11,
+    "stress": 72,
+    "stress_root_cause": 6
+  },
+  "summary_cases_checked": 219,
+  "all_per_case_and_grouped_csv_metrics_match_raw": true,
+  "root_cause_cpu_comparisons": 252,
+  "nan_outputs": 280,
+  "nan_first_causes": {
+    "invalid_opposite_infinities_FMA": 252,
+    "invalid_opposite_infinities_ADD": 28
+  },
+  "unexpected_inf": 0,
+  "original_100_percent_L2_cases": 4,
+  "production_sources_unchanged": true,
+  "original_pngs_reproduced_byte_identically": [
+    "ulp_error_survival.png",
+    "stress_error_and_nonfinite.png",
+    "main_bit_mismatch.png"
+  ],
+  "rounded_contract_mismatches": 0
+}

@@ -1,0 +1,10 @@
+{
+  "prior_evidence_files": 6825,
+  "prior_evidence_all_hashes_match": true,
+  "root_cause_evidence_files": 615,
+  "root_cause_all_hashes_match": true,
+  "production_sources_unchanged": true,
+  "prior_manifest_sha256": "311a7de234d204bb206765c1373c2639751bbddc8d14557bdd4843e0cbf3c0fd",
+  "root_cause_manifest_sha256": "702d97fcddc6001abd4a65b4d2510590c7aa6e11745eb9cad51c71068ed39f23",
+  "preexisting_tracked_diff_sha256": "6ab58e70ba9ae70d511467be930e122564cb1182ea4b1aee41662660355540e9"
+}
