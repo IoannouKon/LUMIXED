@@ -1,0 +1,68 @@
+[
+    {
+        "case":  "ku_fp32_16_terms",
+        "simulator":  "Verilator --lint-only --timing -Wno-fatal --top-module RegisteredBoundary",
+        "status":  "PASS",
+        "port_count":  15,
+        "core_file_count":  1,
+        "wrapper_sha256":  "b07fe17fea18124e75058c82fbba2c4368cd46fb1f782d5cd82bc0c6a65b8758",
+        "clock_xdc_sha256":  "dd2a89bca662362d5f588c114ce332a6462c1c1e7e6fbf925c8932602d888a25",
+        "warnings":  36,
+        "errors":  0
+    },
+    {
+        "case":  "ku_int_16_terms",
+        "simulator":  "Verilator --lint-only --timing -Wno-fatal --top-module RegisteredBoundary",
+        "status":  "PASS",
+        "port_count":  15,
+        "core_file_count":  1,
+        "wrapper_sha256":  "b07fe17fea18124e75058c82fbba2c4368cd46fb1f782d5cd82bc0c6a65b8758",
+        "clock_xdc_sha256":  "dd2a89bca662362d5f588c114ce332a6462c1c1e7e6fbf925c8932602d888a25",
+        "warnings":  0,
+        "errors":  0
+    },
+    {
+        "case":  "ku_int_32_terms",
+        "simulator":  "Verilator --lint-only --timing -Wno-fatal --top-module RegisteredBoundary",
+        "status":  "PASS",
+        "port_count":  15,
+        "core_file_count":  1,
+        "wrapper_sha256":  "b07fe17fea18124e75058c82fbba2c4368cd46fb1f782d5cd82bc0c6a65b8758",
+        "clock_xdc_sha256":  "dd2a89bca662362d5f588c114ce332a6462c1c1e7e6fbf925c8932602d888a25",
+        "warnings":  0,
+        "errors":  0
+    },
+    {
+        "case":  "lumixed_compact_fp32",
+        "simulator":  "Verilator --lint-only --timing -Wno-fatal --top-module RegisteredBoundary",
+        "status":  "PASS",
+        "port_count":  66,
+        "core_file_count":  70,
+        "wrapper_sha256":  "e3c1c02687d133198daac8c402f6be6a2a767d6663d0f6182d29f67868bedbb3",
+        "clock_xdc_sha256":  "dd2a89bca662362d5f588c114ce332a6462c1c1e7e6fbf925c8932602d888a25",
+        "warnings":  45,
+        "errors":  0
+    },
+    {
+        "case":  "lumixed_compact_int",
+        "simulator":  "Verilator --lint-only --timing -Wno-fatal --top-module RegisteredBoundary",
+        "status":  "PASS",
+        "port_count":  66,
+        "core_file_count":  69,
+        "wrapper_sha256":  "e3c1c02687d133198daac8c402f6be6a2a767d6663d0f6182d29f67868bedbb3",
+        "clock_xdc_sha256":  "dd2a89bca662362d5f588c114ce332a6462c1c1e7e6fbf925c8932602d888a25",
+        "warnings":  45,
+        "errors":  0
+    },
+    {
+        "case":  "lumixed_wide_int",
+        "simulator":  "Verilator --lint-only --timing -Wno-fatal --top-module RegisteredBoundary",
+        "status":  "PASS",
+        "port_count":  66,
+        "core_file_count":  105,
+        "wrapper_sha256":  "e3c1c02687d133198daac8c402f6be6a2a767d6663d0f6182d29f67868bedbb3",
+        "clock_xdc_sha256":  "dd2a89bca662362d5f588c114ce332a6462c1c1e7e6fbf925c8932602d888a25",
+        "warnings":  93,
+        "errors":  0
+    }
+]

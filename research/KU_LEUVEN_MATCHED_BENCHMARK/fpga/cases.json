@@ -1,0 +1,30 @@
+{
+  "part": "xcu250-figd2104-2-e",
+  "period_ns": 20,
+  "cases": {
+    "lumixed_compact_int": {
+      "top": "LUMIXEDExample",
+      "rtl": "lumixed-compact-int/rtl"
+    },
+    "lumixed_wide_int": {
+      "top": "LUMIXEDExample",
+      "rtl": "lumixed-wide-int/rtl"
+    },
+    "ku_int_16_terms": {
+      "top": "KUBenchmark",
+      "rtl": "ku-rtl/int-3072-32-2-4"
+    },
+    "ku_int_32_terms": {
+      "top": "KUBenchmark",
+      "rtl": "ku-rtl/int-3072-32-4-4"
+    },
+    "lumixed_compact_fp32": {
+      "top": "LUMIXEDExample",
+      "rtl": "lumixed-compact-fp32/rtl"
+    },
+    "ku_fp32_16_terms": {
+      "top": "KUBenchmark",
+      "rtl": "ku-rtl/fp32-3072-32-2-4"
+    }
+  }
+}

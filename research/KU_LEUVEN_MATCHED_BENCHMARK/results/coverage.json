@@ -1,0 +1,25 @@
+{
+  "verified_pair_rows": 30,
+  "complete_weighted_comparisons": 6,
+  "data": {
+    "fp32-qwen.csv": {
+      "PASS": 20
+    },
+    "fp32-smoke.csv": {
+      "PASS": 12
+    },
+    "int-latency6.csv": {
+      "PASS": 10
+    },
+    "int-qwen.csv": {
+      "PASS": 40
+    },
+    "int-sensitivity.csv": {
+      "PASS": 6
+    },
+    "int-smoke.csv": {
+      "PASS": 18
+    }
+  },
+  "excluded_pairs": []
+}

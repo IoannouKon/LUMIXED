@@ -1,0 +1,11 @@
+{
+  "upstream_commit": "d88efb3eb2e80b254d9523f3766eb67207ab6c7a",
+  "command": "testOnly ternarylut.matmul.TopTester",
+  "backend": "Verilator",
+  "case": "MatMulTop_OS_INT8_4x8___4x8_gs_2",
+  "K": 40,
+  "N": 8,
+  "tests_succeeded": 1,
+  "tests_failed": 0,
+  "elaboration_width_warnings": 2
+}

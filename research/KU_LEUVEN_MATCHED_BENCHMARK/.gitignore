@@ -1,0 +1,7 @@
+/build/
+/__pycache__/
+**/__pycache__/
+*.dcp
+*.jou
+*.vcd
+*.fst

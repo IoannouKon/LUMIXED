@@ -1,0 +1,7 @@
+format,r,ku,lumixed,logical_macs,ku_ticks,lumixed_ticks,resident_cycle_ratio_lumixed_over_ku
+int,1,ku2,lumixed-compact-1,440401920,27912192,55333712,1.982421
+int,4,ku2,lumixed-compact-1,1761607680,111648768,111082188,0.994925
+int,1,ku4,lumixed-wide-1,440401920,14149632,55333908,3.910625
+int,4,ku4,lumixed-wide-1,1761607680,56598528,55958868,0.988698
+fp32,1,ku2,lumixed-compact-1,440401920,27901440,55441232,1.987038
+fp32,4,ku2,lumixed-compact-1,1761607680,111605760,111512268,0.999162
