@@ -1,0 +1,1022 @@
+[
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W2_DOWN",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W2_DOWN/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W2_DOWN/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W2_GATE_UP",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W2_GATE_UP/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W2_GATE_UP/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W2_K_V",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W2_K_V/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W2_K_V/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W2_O",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W2_O/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W2_O/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W2_Q",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W2_Q/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W2_Q/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W4_DOWN",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W4_DOWN/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W4_DOWN/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W4_GATE_UP",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W4_GATE_UP/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W4_GATE_UP/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W4_K_V",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W4_K_V/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W4_K_V/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W4_O",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W4_O/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W4_O/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W4_Q",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W4_Q/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W4_Q/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W8_DOWN",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W8_DOWN/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W8_DOWN/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W8_GATE_UP",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W8_GATE_UP/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W8_GATE_UP/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W8_K_V",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W8_K_V/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W8_K_V/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W8_O",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W8_O/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W8_O/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W8_Q",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W8_Q/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_scaled_W8_Q/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W2_DOWN",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W2_DOWN/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W2_DOWN/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W2_GATE_UP",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W2_GATE_UP/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W2_GATE_UP/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W2_K_V",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W2_K_V/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W2_K_V/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W2_O",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W2_O/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W2_O/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W2_Q",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W2_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W2_Q/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W2_Q/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W4_DOWN",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W4_DOWN/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W4_DOWN/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W4_GATE_UP",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W4_GATE_UP/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W4_GATE_UP/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W4_K_V",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W4_K_V/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W4_K_V/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W4_O",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W4_O/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W4_O/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W4_Q",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W4_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W4_Q/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W4_Q/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W8_DOWN",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W8_DOWN/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W8_DOWN/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W8_GATE_UP",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W8_GATE_UP/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W8_GATE_UP/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W8_K_V",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W8_K_V/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W8_K_V/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W8_O",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W8_O/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W8_O/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W8_Q",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF4_YS4_unscaled/sim/simulator-chipyard.harness-ID16B8RF4YS4Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_unscaled_W8_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W8_Q/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF4_YS4_ID16_unscaled_W8_Q/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W2_DOWN",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W2_DOWN/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W2_DOWN/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W2_GATE_UP",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W2_GATE_UP/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W2_GATE_UP/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W2_K_V",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W2_K_V/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W2_K_V/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W2_O",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W2_O/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W2_O/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W2_Q",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W2_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W2_Q/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W2_Q/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W4_DOWN",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W4_DOWN/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W4_DOWN/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W4_GATE_UP",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W4_GATE_UP/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W4_GATE_UP/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W4_K_V",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W4_K_V/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W4_K_V/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W4_O",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W4_O/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W4_O/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W4_Q",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W4_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W4_Q/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W4_Q/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W8_DOWN",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W8_DOWN/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W8_DOWN/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W8_GATE_UP",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W8_GATE_UP/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W8_GATE_UP/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W8_K_V",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W8_K_V/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W8_K_V/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W8_O",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W8_O/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W8_O/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W8_Q",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_scaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Scaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_scaled_W8_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W8_Q/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_scaled_W8_Q/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W2_DOWN",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W2_DOWN/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W2_DOWN/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W2_GATE_UP",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W2_GATE_UP/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W2_GATE_UP/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W2_K_V",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W2_K_V/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W2_K_V/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W2_O",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W2_O/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W2_O/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W2_Q",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W2_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W2_Q/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W2_Q/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W4_DOWN",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W4_DOWN/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W4_DOWN/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W4_GATE_UP",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W4_GATE_UP/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W4_GATE_UP/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W4_K_V",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W4_K_V/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W4_K_V/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W4_O",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W4_O/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W4_O/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W4_Q",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W4_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W4_Q/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W4_Q/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W8_DOWN",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W8_DOWN/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W8_DOWN/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W8_GATE_UP",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W8_GATE_UP/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W8_GATE_UP/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W8_K_V",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W8_K_V/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W8_K_V/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W8_O",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W8_O/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W8_O/dma_observation.json"
+      }
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W8_Q",
+    "command": {
+      "arguments": [
+        "$ID16_ROOT/build/B8_RF8_YS2_unscaled/sim/simulator-chipyard.harness-ID16B8RF8YS2Unscaled",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF8_YS2_ID8_unscaled_W8_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W8_Q/retirement.bin",
+        "LUMIXED_DMA_STATS": "$ID16_ROOT/raw/B8_RF8_YS2_ID16_unscaled_W8_Q/dma_observation.json"
+      }
+    }
+  }
+]

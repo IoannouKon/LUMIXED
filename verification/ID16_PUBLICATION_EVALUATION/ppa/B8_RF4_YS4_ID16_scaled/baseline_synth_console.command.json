@@ -1,0 +1,35 @@
+{
+  "command": [
+    "/tools/Xilinx/Vivado/2023.2/bin/vivado",
+    "-mode",
+    "batch",
+    "-nojournal",
+    "-log",
+    "/var/tmp/lumixed-rounded-scaling.3q0lokdm/rounded_on_ppa_20261127/cases/B8_RF4_YS4_ID8_ON_ROUNDED_FMA/implementation/synth.log",
+    "-source",
+    "/var/tmp/lumixed-rounded-scaling.3q0lokdm/rounded_on_ppa_20261127/flow/vivado_ppa_ooc.tcl",
+    "-tclargs",
+    "RegisteredContext",
+    "/var/tmp/lumixed-rounded-scaling.3q0lokdm/rounded_on_ppa_20261127/cases/B8_RF4_YS4_ID8_ON_ROUNDED_FMA/implementation/sources.txt",
+    "/var/tmp/lumixed-rounded-scaling.3q0lokdm/rounded_on_ppa_20261127/cases/B8_RF4_YS4_ID8_ON_ROUNDED_FMA/implementation/include_dirs.txt",
+    "xcu250-figd2104-2-e",
+    "clock",
+    "20",
+    "synth",
+    "/var/tmp/lumixed-rounded-scaling.3q0lokdm/rounded_on_ppa_20261127/cases/B8_RF4_YS4_ID8_ON_ROUNDED_FMA/implementation"
+  ],
+  "cwd": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/rounded_on_ppa_20261127",
+  "time": "2026-11-27T19:57:29.286146+02:00",
+  "timeout_seconds": 3600,
+  "max_threads": 8,
+  "cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+  ]
+}

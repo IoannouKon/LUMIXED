@@ -1,0 +1,16 @@
+{
+  "cases": 60,
+  "weighted_comparisons": 12,
+  "public_files_excluding_self_manifests": 89,
+  "public_bytes_excluding_self_manifests": 2452411,
+  "raw_archive_bytes": 584809801,
+  "raw_members_verified": 901,
+  "id8_archive_unchanged": true,
+  "original_numerical_archives_unchanged": 45,
+  "original_numerical_archive_bytes": 1540549115,
+  "production_source_files_unchanged": 13,
+  "only_experimental_files_changed": true,
+  "confidential_pattern_findings": [],
+  "all_new_files_below_50_MiB": true,
+  "Vivado_executed": false
+}

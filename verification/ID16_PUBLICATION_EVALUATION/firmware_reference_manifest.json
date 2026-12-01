@@ -1,0 +1,1382 @@
+[
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W8_DOWN",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/70ebf246d28ef4f7a17c30dcc72d742e3e025cb13126ecfd824935333dbefad4.riscv",
+      "sha256": "70ebf246d28ef4f7a17c30dcc72d742e3e025cb13126ecfd824935333dbefad4",
+      "bytes": 3629096
+    },
+    "exact_reference": {
+      "path": "raw/firmware/90ede0c9112164fc85684e9105012ae613969073a1fac88e14567f1f5b879e5f.bin",
+      "sha256": "90ede0c9112164fc85684e9105012ae613969073a1fac88e14567f1f5b879e5f",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W8_GATE_UP",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/6958fb095cd9324db11adc09c74a26c8ac6378016ff175095b6f6349427c29fb.riscv",
+      "sha256": "6958fb095cd9324db11adc09c74a26c8ac6378016ff175095b6f6349427c29fb",
+      "bytes": 3596328
+    },
+    "exact_reference": {
+      "path": "raw/firmware/24bf8c34c0c4453c72b22bc913a32daf46b4d79f9e9f00805965682027d87d84.bin",
+      "sha256": "24bf8c34c0c4453c72b22bc913a32daf46b4d79f9e9f00805965682027d87d84",
+      "bytes": 49152
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W8_K_V",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/fc782f47871c833fee0d834c778c06b53a458520d6a270283a36d1733552227d.riscv",
+      "sha256": "fc782f47871c833fee0d834c778c06b53a458520d6a270283a36d1733552227d",
+      "bytes": 1499176
+    },
+    "exact_reference": {
+      "path": "raw/firmware/35126ad111368eb8fda228e094fac46d1181b22733009f382dff6eafe1bbed3c.bin",
+      "sha256": "35126ad111368eb8fda228e094fac46d1181b22733009f382dff6eafe1bbed3c",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W8_O",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/16f228d72ebdf111d239e02612e69a129c11669044ceef3308bb9634cc0a6237.riscv",
+      "sha256": "16f228d72ebdf111d239e02612e69a129c11669044ceef3308bb9634cc0a6237",
+      "bytes": 2564136
+    },
+    "exact_reference": {
+      "path": "raw/firmware/9e50d3609ba0aa6d7aeee85e28237310dbe46891618c15701d484d985b7b965a.bin",
+      "sha256": "9e50d3609ba0aa6d7aeee85e28237310dbe46891618c15701d484d985b7b965a",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W8_Q",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/734fc63b52341a821bc517b84c07d535d12212f5bdc0a35126a5dcf8b2e82430.riscv",
+      "sha256": "734fc63b52341a821bc517b84c07d535d12212f5bdc0a35126a5dcf8b2e82430",
+      "bytes": 2547752
+    },
+    "exact_reference": {
+      "path": "raw/firmware/9b50ce5dd70fe416b2842dff824ca02455b31e48fdacaaf51743c9b99cc06832.bin",
+      "sha256": "9b50ce5dd70fe416b2842dff824ca02455b31e48fdacaaf51743c9b99cc06832",
+      "bytes": 32768
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W4_DOWN",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/852fb83ce05620c8c8d59ef20b554ff5d857c946bb1f3463baf50ee03c80ce64.riscv",
+      "sha256": "852fb83ce05620c8c8d59ef20b554ff5d857c946bb1f3463baf50ee03c80ce64",
+      "bytes": 2056232
+    },
+    "exact_reference": {
+      "path": "raw/firmware/8708da1e13c006e5bb7f4cc35edfa6d74cfa8b6ca2c9d8d0b9752bb9d874d8b5.bin",
+      "sha256": "8708da1e13c006e5bb7f4cc35edfa6d74cfa8b6ca2c9d8d0b9752bb9d874d8b5",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W4_GATE_UP",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/55bea9956e884b46d5a75d4b87c75f67590f82d386c91b9a4fd6b5ab5242ee30.riscv",
+      "sha256": "55bea9956e884b46d5a75d4b87c75f67590f82d386c91b9a4fd6b5ab5242ee30",
+      "bytes": 2023464
+    },
+    "exact_reference": {
+      "path": "raw/firmware/bcc05d6876993664135df6e4e4cf5af9a7e9b68623391497133f7583ae5d528f.bin",
+      "sha256": "bcc05d6876993664135df6e4e4cf5af9a7e9b68623391497133f7583ae5d528f",
+      "bytes": 49152
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W4_K_V",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/55657793edbf6129c859b06e24a34a18385bfd2bb58622e864a2b23076cb8302.riscv",
+      "sha256": "55657793edbf6129c859b06e24a34a18385bfd2bb58622e864a2b23076cb8302",
+      "bytes": 974888
+    },
+    "exact_reference": {
+      "path": "raw/firmware/d84a047f5d4acc0743de3539f83ee96c5ba34d681af6fd6023b9a7eee171a473.bin",
+      "sha256": "d84a047f5d4acc0743de3539f83ee96c5ba34d681af6fd6023b9a7eee171a473",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W4_O",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/ce2826ebc46ad1c10817374cd912eeee465572f73576ec9a85f64eb66e949e23.riscv",
+      "sha256": "ce2826ebc46ad1c10817374cd912eeee465572f73576ec9a85f64eb66e949e23",
+      "bytes": 1515560
+    },
+    "exact_reference": {
+      "path": "raw/firmware/da930706a5846eb549c65a8dea2e6c8246b06be1c362fdde509d6bedec4da06b.bin",
+      "sha256": "da930706a5846eb549c65a8dea2e6c8246b06be1c362fdde509d6bedec4da06b",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W4_Q",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/a71a6a19ffd73380e5dfb7a8885b1e01954b10c466da71d4b17c874c8a32e079.riscv",
+      "sha256": "a71a6a19ffd73380e5dfb7a8885b1e01954b10c466da71d4b17c874c8a32e079",
+      "bytes": 1499176
+    },
+    "exact_reference": {
+      "path": "raw/firmware/2aecfda87f5476b5a0903a181367342e60d8beaec19a3c72b2fffeb58875179c.bin",
+      "sha256": "2aecfda87f5476b5a0903a181367342e60d8beaec19a3c72b2fffeb58875179c",
+      "bytes": 32768
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W2_DOWN",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/a69ad2ca80e1ec78fdbd504c48116733c46d47d7a09258d44b372a3bdf780d27.riscv",
+      "sha256": "a69ad2ca80e1ec78fdbd504c48116733c46d47d7a09258d44b372a3bdf780d27",
+      "bytes": 1269800
+    },
+    "exact_reference": {
+      "path": "raw/firmware/ad3967f5ef2c43664a4122b09c1b0e9ba5d12be6062f274d4fb63379a6f39877.bin",
+      "sha256": "ad3967f5ef2c43664a4122b09c1b0e9ba5d12be6062f274d4fb63379a6f39877",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W2_GATE_UP",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/01c81b8664840012edfa24f2961de40592b8855dc54a8a7718ea852be2ada34e.riscv",
+      "sha256": "01c81b8664840012edfa24f2961de40592b8855dc54a8a7718ea852be2ada34e",
+      "bytes": 1237032
+    },
+    "exact_reference": {
+      "path": "raw/firmware/db81cbaaef15c4ab443f808d4c26fdc21f25e844a5b5f07ff04253bfce9cbe0e.bin",
+      "sha256": "db81cbaaef15c4ab443f808d4c26fdc21f25e844a5b5f07ff04253bfce9cbe0e",
+      "bytes": 49152
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W2_K_V",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/5cc5a8d318ed3786ad55455896eff1216880e28b198dfcb950e21dbbe3ba253d.riscv",
+      "sha256": "5cc5a8d318ed3786ad55455896eff1216880e28b198dfcb950e21dbbe3ba253d",
+      "bytes": 712744
+    },
+    "exact_reference": {
+      "path": "raw/firmware/864d567d6dc8e04650f86cb35ecacfcf66f9e46daee14a848154436e4251c929.bin",
+      "sha256": "864d567d6dc8e04650f86cb35ecacfcf66f9e46daee14a848154436e4251c929",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W2_O",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/fbcd93fc1f89531fadd1ddec816a6a8eaa259e36592443d1e4793033d60d0460.riscv",
+      "sha256": "fbcd93fc1f89531fadd1ddec816a6a8eaa259e36592443d1e4793033d60d0460",
+      "bytes": 991272
+    },
+    "exact_reference": {
+      "path": "raw/firmware/d1a6b7d972c40c529f175b12e668192c706bc91c7d24ef15dfdb56167d57788f.bin",
+      "sha256": "d1a6b7d972c40c529f175b12e668192c706bc91c7d24ef15dfdb56167d57788f",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_unscaled_W2_Q",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/74b4916cab64f6225e178d97d1fa3e38e55cdca940f4ac9b0b1c47e79d940269.riscv",
+      "sha256": "74b4916cab64f6225e178d97d1fa3e38e55cdca940f4ac9b0b1c47e79d940269",
+      "bytes": 974888
+    },
+    "exact_reference": {
+      "path": "raw/firmware/b0d523b6c47869289d8775719708a0f488ed9c559149795d90f09cf1ee4f5396.bin",
+      "sha256": "b0d523b6c47869289d8775719708a0f488ed9c559149795d90f09cf1ee4f5396",
+      "bytes": 32768
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W8_DOWN",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/82a944b132807877cd571687bb6c864952aedbc086e865960e40f239157f3680.riscv",
+      "sha256": "82a944b132807877cd571687bb6c864952aedbc086e865960e40f239157f3680",
+      "bytes": 3825952
+    },
+    "exact_reference": {
+      "path": "raw/firmware/d6a35ea1142158f0c05f37b1a4cef8bda279663151ce68f66f622e26df78f6e4.bin",
+      "sha256": "d6a35ea1142158f0c05f37b1a4cef8bda279663151ce68f66f622e26df78f6e4",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W8_GATE_UP",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/1377b4cfcffb6111ec52d684701b9ee8e25654f4c3ca054e62ef66f1b1347d15.riscv",
+      "sha256": "1377b4cfcffb6111ec52d684701b9ee8e25654f4c3ca054e62ef66f1b1347d15",
+      "bytes": 3793184
+    },
+    "exact_reference": {
+      "path": "raw/firmware/5ed777d66f82069998edcc4bfd469eb246f87a6dc6d7dd40b5b3e766b8665ad2.bin",
+      "sha256": "5ed777d66f82069998edcc4bfd469eb246f87a6dc6d7dd40b5b3e766b8665ad2",
+      "bytes": 49152
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W8_K_V",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/18da4e0de326ed9b3ed4fd5efd7861720322796ccdedefa7f7197a2ecfd21478.riscv",
+      "sha256": "18da4e0de326ed9b3ed4fd5efd7861720322796ccdedefa7f7197a2ecfd21478",
+      "bytes": 1564960
+    },
+    "exact_reference": {
+      "path": "raw/firmware/a459975608df7a5680349b07e3b1490fc4cb99d015f244d99b8965ddddf4f039.bin",
+      "sha256": "a459975608df7a5680349b07e3b1490fc4cb99d015f244d99b8965ddddf4f039",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W8_O",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/ce250b27a0e1ee3dacff7987d0aa4403879c0e1232a271e2f31b3c817d287f95.riscv",
+      "sha256": "ce250b27a0e1ee3dacff7987d0aa4403879c0e1232a271e2f31b3c817d287f95",
+      "bytes": 2695456
+    },
+    "exact_reference": {
+      "path": "raw/firmware/38c00f25b360d5533715b3039ca737573262bf7f468c493b98b054ace50e1c5d.bin",
+      "sha256": "38c00f25b360d5533715b3039ca737573262bf7f468c493b98b054ace50e1c5d",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W8_Q",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/adb6d13afbf6f5d3021c5314e363c0fe6f2747587a4451b30b15f840eb0958dd.riscv",
+      "sha256": "adb6d13afbf6f5d3021c5314e363c0fe6f2747587a4451b30b15f840eb0958dd",
+      "bytes": 2679072
+    },
+    "exact_reference": {
+      "path": "raw/firmware/f67617f7ee01e03cb30b240c5764c562082bc8d2fd9179c59dfd9ec3ec92a402.bin",
+      "sha256": "f67617f7ee01e03cb30b240c5764c562082bc8d2fd9179c59dfd9ec3ec92a402",
+      "bytes": 32768
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W4_DOWN",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/d5df87506c00bb5ff24472ffbc98c88e3c400a79984fc0a4a4737bbb46fd97e1.riscv",
+      "sha256": "d5df87506c00bb5ff24472ffbc98c88e3c400a79984fc0a4a4737bbb46fd97e1",
+      "bytes": 2253088
+    },
+    "exact_reference": {
+      "path": "raw/firmware/4ae8d892d7d207e223fa5ee6522988b39ae632cffbe124cee2884a369de02dfd.bin",
+      "sha256": "4ae8d892d7d207e223fa5ee6522988b39ae632cffbe124cee2884a369de02dfd",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W4_GATE_UP",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/375270ee3cedb72e5ddcd32b1f2d34bc8b1a9b760d671bb10907e250e2737328.riscv",
+      "sha256": "375270ee3cedb72e5ddcd32b1f2d34bc8b1a9b760d671bb10907e250e2737328",
+      "bytes": 2220320
+    },
+    "exact_reference": {
+      "path": "raw/firmware/9bcb647f9905f48356e4be0e8a016d31a25fe258dc98fd7d5c155ebe13496fc4.bin",
+      "sha256": "9bcb647f9905f48356e4be0e8a016d31a25fe258dc98fd7d5c155ebe13496fc4",
+      "bytes": 49152
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W4_K_V",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/1c4e982b1636cd57f41062418bdb324ad49769df6b723b1953ea008e2f53f8b9.riscv",
+      "sha256": "1c4e982b1636cd57f41062418bdb324ad49769df6b723b1953ea008e2f53f8b9",
+      "bytes": 1040672
+    },
+    "exact_reference": {
+      "path": "raw/firmware/4cd98c96465b5472ff192f452c5d935a267a040a271bc31594d4e99599c10e8a.bin",
+      "sha256": "4cd98c96465b5472ff192f452c5d935a267a040a271bc31594d4e99599c10e8a",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W4_O",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/09358aa8245fe1bd6567e38416f228fd6453ae4bd1b3cc3350d15228d7b73655.riscv",
+      "sha256": "09358aa8245fe1bd6567e38416f228fd6453ae4bd1b3cc3350d15228d7b73655",
+      "bytes": 1646880
+    },
+    "exact_reference": {
+      "path": "raw/firmware/dc39caec05bdae9ebf11668fd396143c2a08191f73dde745674dc5dccbd059b5.bin",
+      "sha256": "dc39caec05bdae9ebf11668fd396143c2a08191f73dde745674dc5dccbd059b5",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W4_Q",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/655d672a6240c8a9a37a257b7721e82c18a92a6eef4220fe6ab80974e331a344.riscv",
+      "sha256": "655d672a6240c8a9a37a257b7721e82c18a92a6eef4220fe6ab80974e331a344",
+      "bytes": 1630496
+    },
+    "exact_reference": {
+      "path": "raw/firmware/417f865e4d283c83defb827d37f826e5a8048fdc40300974407c8cf6159e255e.bin",
+      "sha256": "417f865e4d283c83defb827d37f826e5a8048fdc40300974407c8cf6159e255e",
+      "bytes": 32768
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W2_DOWN",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/659498af2848ff9b0ee8721400839fecd8fbc79b7b7e36aa6ff91d186be92272.riscv",
+      "sha256": "659498af2848ff9b0ee8721400839fecd8fbc79b7b7e36aa6ff91d186be92272",
+      "bytes": 1368352
+    },
+    "exact_reference": {
+      "path": "raw/firmware/14a6844be8786d8ca0813e825cdb0dfc986bc7e3d42d8b26a7a6bf33784008b1.bin",
+      "sha256": "14a6844be8786d8ca0813e825cdb0dfc986bc7e3d42d8b26a7a6bf33784008b1",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W2_GATE_UP",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/df97684b0c1d0d0b064f55f7a7d13e8c22c4a55172f7354269f7afb03a815040.riscv",
+      "sha256": "df97684b0c1d0d0b064f55f7a7d13e8c22c4a55172f7354269f7afb03a815040",
+      "bytes": 1335584
+    },
+    "exact_reference": {
+      "path": "raw/firmware/a8f8feda89e4cac1e617aee84f224fcaf3b178fbde1fdf14aab814e2935ba1da.bin",
+      "sha256": "a8f8feda89e4cac1e617aee84f224fcaf3b178fbde1fdf14aab814e2935ba1da",
+      "bytes": 49152
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W2_K_V",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/8115c350f66054a7ae187abe8815108eb22d959a949ee28b542b6245e2b8fae5.riscv",
+      "sha256": "8115c350f66054a7ae187abe8815108eb22d959a949ee28b542b6245e2b8fae5",
+      "bytes": 745760
+    },
+    "exact_reference": {
+      "path": "raw/firmware/376b842813e51eec702610687b106a77eeb1c3651fc49cf7a554a828839512f5.bin",
+      "sha256": "376b842813e51eec702610687b106a77eeb1c3651fc49cf7a554a828839512f5",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W2_O",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/d495dbb49f5494ea65d5ec318d024361a4d8b6cad7dda366c4e67b2b08c7bf38.riscv",
+      "sha256": "d495dbb49f5494ea65d5ec318d024361a4d8b6cad7dda366c4e67b2b08c7bf38",
+      "bytes": 1057056
+    },
+    "exact_reference": {
+      "path": "raw/firmware/abd16f115328676e63144134d848db7679d1645bc4f441b6d7d51de22c946d2c.bin",
+      "sha256": "abd16f115328676e63144134d848db7679d1645bc4f441b6d7d51de22c946d2c",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF4_YS4_ID16_scaled_W2_Q",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/35ac1e9816a5431027643205f1a1f83a11b54ba8a404d3852d78ef2025dce4cc.riscv",
+      "sha256": "35ac1e9816a5431027643205f1a1f83a11b54ba8a404d3852d78ef2025dce4cc",
+      "bytes": 1040672
+    },
+    "exact_reference": {
+      "path": "raw/firmware/82bd63ab13adc38ee25d4f2940116d4152777e5d07829299825476ab3a9ac36b.bin",
+      "sha256": "82bd63ab13adc38ee25d4f2940116d4152777e5d07829299825476ab3a9ac36b",
+      "bytes": 32768
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W8_DOWN",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/30a28735da9ae93ccff9a4d35d26dd5b43329faf8ed964e80541a8f85e70673c.riscv",
+      "sha256": "30a28735da9ae93ccff9a4d35d26dd5b43329faf8ed964e80541a8f85e70673c",
+      "bytes": 3629096
+    },
+    "exact_reference": {
+      "path": "raw/firmware/90ede0c9112164fc85684e9105012ae613969073a1fac88e14567f1f5b879e5f.bin",
+      "sha256": "90ede0c9112164fc85684e9105012ae613969073a1fac88e14567f1f5b879e5f",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W8_GATE_UP",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/1c28c39db95a5cdcaa9df2a61f6953702baf416448884ae781914094fbcb917b.riscv",
+      "sha256": "1c28c39db95a5cdcaa9df2a61f6953702baf416448884ae781914094fbcb917b",
+      "bytes": 3596328
+    },
+    "exact_reference": {
+      "path": "raw/firmware/24bf8c34c0c4453c72b22bc913a32daf46b4d79f9e9f00805965682027d87d84.bin",
+      "sha256": "24bf8c34c0c4453c72b22bc913a32daf46b4d79f9e9f00805965682027d87d84",
+      "bytes": 49152
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W8_K_V",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/f8e80eeb13fdf098331b1aa26fd3fa57814e4158627f8937f7e1d20910394583.riscv",
+      "sha256": "f8e80eeb13fdf098331b1aa26fd3fa57814e4158627f8937f7e1d20910394583",
+      "bytes": 1499176
+    },
+    "exact_reference": {
+      "path": "raw/firmware/35126ad111368eb8fda228e094fac46d1181b22733009f382dff6eafe1bbed3c.bin",
+      "sha256": "35126ad111368eb8fda228e094fac46d1181b22733009f382dff6eafe1bbed3c",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W8_O",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/03ab777dc406ef4ca93ae195cfa289c63bf297e783263f362b1299019a709819.riscv",
+      "sha256": "03ab777dc406ef4ca93ae195cfa289c63bf297e783263f362b1299019a709819",
+      "bytes": 2564136
+    },
+    "exact_reference": {
+      "path": "raw/firmware/9e50d3609ba0aa6d7aeee85e28237310dbe46891618c15701d484d985b7b965a.bin",
+      "sha256": "9e50d3609ba0aa6d7aeee85e28237310dbe46891618c15701d484d985b7b965a",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W8_Q",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/0b3245d26d5d3be23f2646a73df32cc63bd70c22b7b080a89e64581dc7955d0a.riscv",
+      "sha256": "0b3245d26d5d3be23f2646a73df32cc63bd70c22b7b080a89e64581dc7955d0a",
+      "bytes": 2547752
+    },
+    "exact_reference": {
+      "path": "raw/firmware/9b50ce5dd70fe416b2842dff824ca02455b31e48fdacaaf51743c9b99cc06832.bin",
+      "sha256": "9b50ce5dd70fe416b2842dff824ca02455b31e48fdacaaf51743c9b99cc06832",
+      "bytes": 32768
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W4_DOWN",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/55980422b385492c454e9a393bbb276aa9a2bd9ce5d523288311531951c4728e.riscv",
+      "sha256": "55980422b385492c454e9a393bbb276aa9a2bd9ce5d523288311531951c4728e",
+      "bytes": 2056232
+    },
+    "exact_reference": {
+      "path": "raw/firmware/8708da1e13c006e5bb7f4cc35edfa6d74cfa8b6ca2c9d8d0b9752bb9d874d8b5.bin",
+      "sha256": "8708da1e13c006e5bb7f4cc35edfa6d74cfa8b6ca2c9d8d0b9752bb9d874d8b5",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W4_GATE_UP",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/efee969234b3a7bc6571244032c17d60bb2f111c8606e1766d9dc8ed08e2c5fc.riscv",
+      "sha256": "efee969234b3a7bc6571244032c17d60bb2f111c8606e1766d9dc8ed08e2c5fc",
+      "bytes": 2023464
+    },
+    "exact_reference": {
+      "path": "raw/firmware/bcc05d6876993664135df6e4e4cf5af9a7e9b68623391497133f7583ae5d528f.bin",
+      "sha256": "bcc05d6876993664135df6e4e4cf5af9a7e9b68623391497133f7583ae5d528f",
+      "bytes": 49152
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W4_K_V",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/52a91413e2e0046656d599bd87a45baa2e08c836c38bc0088712cfd599031e15.riscv",
+      "sha256": "52a91413e2e0046656d599bd87a45baa2e08c836c38bc0088712cfd599031e15",
+      "bytes": 974888
+    },
+    "exact_reference": {
+      "path": "raw/firmware/d84a047f5d4acc0743de3539f83ee96c5ba34d681af6fd6023b9a7eee171a473.bin",
+      "sha256": "d84a047f5d4acc0743de3539f83ee96c5ba34d681af6fd6023b9a7eee171a473",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W4_O",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/32fbb67403751ba52fef12490feae44665f511dad7996a47f59f5e74ea1a67af.riscv",
+      "sha256": "32fbb67403751ba52fef12490feae44665f511dad7996a47f59f5e74ea1a67af",
+      "bytes": 1515560
+    },
+    "exact_reference": {
+      "path": "raw/firmware/da930706a5846eb549c65a8dea2e6c8246b06be1c362fdde509d6bedec4da06b.bin",
+      "sha256": "da930706a5846eb549c65a8dea2e6c8246b06be1c362fdde509d6bedec4da06b",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W4_Q",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/c10f55531587c673a37f1cf22098bb4e47c550bf5b47e669cc635c399902df60.riscv",
+      "sha256": "c10f55531587c673a37f1cf22098bb4e47c550bf5b47e669cc635c399902df60",
+      "bytes": 1499176
+    },
+    "exact_reference": {
+      "path": "raw/firmware/2aecfda87f5476b5a0903a181367342e60d8beaec19a3c72b2fffeb58875179c.bin",
+      "sha256": "2aecfda87f5476b5a0903a181367342e60d8beaec19a3c72b2fffeb58875179c",
+      "bytes": 32768
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W2_DOWN",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/b77c6d459e56cbbd6022f1a9ed90e40edea6b8f7ad3043d8994ce098a14ce2b8.riscv",
+      "sha256": "b77c6d459e56cbbd6022f1a9ed90e40edea6b8f7ad3043d8994ce098a14ce2b8",
+      "bytes": 1269800
+    },
+    "exact_reference": {
+      "path": "raw/firmware/ad3967f5ef2c43664a4122b09c1b0e9ba5d12be6062f274d4fb63379a6f39877.bin",
+      "sha256": "ad3967f5ef2c43664a4122b09c1b0e9ba5d12be6062f274d4fb63379a6f39877",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W2_GATE_UP",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/e119c23e40c19793b050a829f34d67cab2e92adcbae833b9bb2b5efa1efe7dcc.riscv",
+      "sha256": "e119c23e40c19793b050a829f34d67cab2e92adcbae833b9bb2b5efa1efe7dcc",
+      "bytes": 1237032
+    },
+    "exact_reference": {
+      "path": "raw/firmware/db81cbaaef15c4ab443f808d4c26fdc21f25e844a5b5f07ff04253bfce9cbe0e.bin",
+      "sha256": "db81cbaaef15c4ab443f808d4c26fdc21f25e844a5b5f07ff04253bfce9cbe0e",
+      "bytes": 49152
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W2_K_V",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/e07f237aabb79215c94bd3d28c8721d2fe98ca56a09e33b2de64483b7a8c2feb.riscv",
+      "sha256": "e07f237aabb79215c94bd3d28c8721d2fe98ca56a09e33b2de64483b7a8c2feb",
+      "bytes": 712744
+    },
+    "exact_reference": {
+      "path": "raw/firmware/864d567d6dc8e04650f86cb35ecacfcf66f9e46daee14a848154436e4251c929.bin",
+      "sha256": "864d567d6dc8e04650f86cb35ecacfcf66f9e46daee14a848154436e4251c929",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W2_O",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/b262985d9c17875e893198d5210b45dd11f6175e3ee66b4dc41c2eb2a245813e.riscv",
+      "sha256": "b262985d9c17875e893198d5210b45dd11f6175e3ee66b4dc41c2eb2a245813e",
+      "bytes": 991272
+    },
+    "exact_reference": {
+      "path": "raw/firmware/d1a6b7d972c40c529f175b12e668192c706bc91c7d24ef15dfdb56167d57788f.bin",
+      "sha256": "d1a6b7d972c40c529f175b12e668192c706bc91c7d24ef15dfdb56167d57788f",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_unscaled_W2_Q",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/d7dbcc9b6902fc17b3d8ce9378e71fbc217ef1145478a48ce6ae182f2bad1a05.riscv",
+      "sha256": "d7dbcc9b6902fc17b3d8ce9378e71fbc217ef1145478a48ce6ae182f2bad1a05",
+      "bytes": 974888
+    },
+    "exact_reference": {
+      "path": "raw/firmware/b0d523b6c47869289d8775719708a0f488ed9c559149795d90f09cf1ee4f5396.bin",
+      "sha256": "b0d523b6c47869289d8775719708a0f488ed9c559149795d90f09cf1ee4f5396",
+      "bytes": 32768
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W8_DOWN",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/3a84c98d65bc7c92ff0121cc25ca59de7db18271187506bf33826508dd6e8a54.riscv",
+      "sha256": "3a84c98d65bc7c92ff0121cc25ca59de7db18271187506bf33826508dd6e8a54",
+      "bytes": 3825952
+    },
+    "exact_reference": {
+      "path": "raw/firmware/d6a35ea1142158f0c05f37b1a4cef8bda279663151ce68f66f622e26df78f6e4.bin",
+      "sha256": "d6a35ea1142158f0c05f37b1a4cef8bda279663151ce68f66f622e26df78f6e4",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W8_GATE_UP",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/35a90cea6590eefc469e6129e0dc6aa865e7619407f836c1dffc437924e28ae5.riscv",
+      "sha256": "35a90cea6590eefc469e6129e0dc6aa865e7619407f836c1dffc437924e28ae5",
+      "bytes": 3793184
+    },
+    "exact_reference": {
+      "path": "raw/firmware/5ed777d66f82069998edcc4bfd469eb246f87a6dc6d7dd40b5b3e766b8665ad2.bin",
+      "sha256": "5ed777d66f82069998edcc4bfd469eb246f87a6dc6d7dd40b5b3e766b8665ad2",
+      "bytes": 49152
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W8_K_V",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/a5f33eb04882832f4b9c76d0725befb9a9f21d88ae80662494af6b0959779f37.riscv",
+      "sha256": "a5f33eb04882832f4b9c76d0725befb9a9f21d88ae80662494af6b0959779f37",
+      "bytes": 1564960
+    },
+    "exact_reference": {
+      "path": "raw/firmware/a459975608df7a5680349b07e3b1490fc4cb99d015f244d99b8965ddddf4f039.bin",
+      "sha256": "a459975608df7a5680349b07e3b1490fc4cb99d015f244d99b8965ddddf4f039",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W8_O",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/f9f4ee5d1d19690905ef3367608d7d738fae754218adf8a49e3b34401149e298.riscv",
+      "sha256": "f9f4ee5d1d19690905ef3367608d7d738fae754218adf8a49e3b34401149e298",
+      "bytes": 2695456
+    },
+    "exact_reference": {
+      "path": "raw/firmware/38c00f25b360d5533715b3039ca737573262bf7f468c493b98b054ace50e1c5d.bin",
+      "sha256": "38c00f25b360d5533715b3039ca737573262bf7f468c493b98b054ace50e1c5d",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W8_Q",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/aca5b0d937be529c7bc59241140ae2775b689d075f830f1f16d6ffbd8512579b.riscv",
+      "sha256": "aca5b0d937be529c7bc59241140ae2775b689d075f830f1f16d6ffbd8512579b",
+      "bytes": 2679072
+    },
+    "exact_reference": {
+      "path": "raw/firmware/f67617f7ee01e03cb30b240c5764c562082bc8d2fd9179c59dfd9ec3ec92a402.bin",
+      "sha256": "f67617f7ee01e03cb30b240c5764c562082bc8d2fd9179c59dfd9ec3ec92a402",
+      "bytes": 32768
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W4_DOWN",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/c43bf0005ccc0b64d284913eb723279f0cefda0caacaa4e42ca9f8e1fd6b0613.riscv",
+      "sha256": "c43bf0005ccc0b64d284913eb723279f0cefda0caacaa4e42ca9f8e1fd6b0613",
+      "bytes": 2253088
+    },
+    "exact_reference": {
+      "path": "raw/firmware/4ae8d892d7d207e223fa5ee6522988b39ae632cffbe124cee2884a369de02dfd.bin",
+      "sha256": "4ae8d892d7d207e223fa5ee6522988b39ae632cffbe124cee2884a369de02dfd",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W4_GATE_UP",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/1a7c5618c4b6f4dd27042e31ea7d654433e6350d8f18d22f0ebafecf49ef3b9e.riscv",
+      "sha256": "1a7c5618c4b6f4dd27042e31ea7d654433e6350d8f18d22f0ebafecf49ef3b9e",
+      "bytes": 2220320
+    },
+    "exact_reference": {
+      "path": "raw/firmware/9bcb647f9905f48356e4be0e8a016d31a25fe258dc98fd7d5c155ebe13496fc4.bin",
+      "sha256": "9bcb647f9905f48356e4be0e8a016d31a25fe258dc98fd7d5c155ebe13496fc4",
+      "bytes": 49152
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W4_K_V",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/ffba5d8fdba0be5615561538e722deced7e921ec59b8ddd3ffc58c5181070d66.riscv",
+      "sha256": "ffba5d8fdba0be5615561538e722deced7e921ec59b8ddd3ffc58c5181070d66",
+      "bytes": 1040672
+    },
+    "exact_reference": {
+      "path": "raw/firmware/4cd98c96465b5472ff192f452c5d935a267a040a271bc31594d4e99599c10e8a.bin",
+      "sha256": "4cd98c96465b5472ff192f452c5d935a267a040a271bc31594d4e99599c10e8a",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W4_O",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/d378be672580e5325ab3473912de1b237f54e29423d73603328b9184b0e0f063.riscv",
+      "sha256": "d378be672580e5325ab3473912de1b237f54e29423d73603328b9184b0e0f063",
+      "bytes": 1646880
+    },
+    "exact_reference": {
+      "path": "raw/firmware/dc39caec05bdae9ebf11668fd396143c2a08191f73dde745674dc5dccbd059b5.bin",
+      "sha256": "dc39caec05bdae9ebf11668fd396143c2a08191f73dde745674dc5dccbd059b5",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W4_Q",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/2e90b34472a7bd3a82e1df71c411db7c56c22238c227205ab95f3869ff01c683.riscv",
+      "sha256": "2e90b34472a7bd3a82e1df71c411db7c56c22238c227205ab95f3869ff01c683",
+      "bytes": 1630496
+    },
+    "exact_reference": {
+      "path": "raw/firmware/417f865e4d283c83defb827d37f826e5a8048fdc40300974407c8cf6159e255e.bin",
+      "sha256": "417f865e4d283c83defb827d37f826e5a8048fdc40300974407c8cf6159e255e",
+      "bytes": 32768
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W2_DOWN",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/76eef5a40ce2040a530919cd8e2cccc629f1c95406fdde8e7270f024d6e94008.riscv",
+      "sha256": "76eef5a40ce2040a530919cd8e2cccc629f1c95406fdde8e7270f024d6e94008",
+      "bytes": 1368352
+    },
+    "exact_reference": {
+      "path": "raw/firmware/14a6844be8786d8ca0813e825cdb0dfc986bc7e3d42d8b26a7a6bf33784008b1.bin",
+      "sha256": "14a6844be8786d8ca0813e825cdb0dfc986bc7e3d42d8b26a7a6bf33784008b1",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W2_GATE_UP",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/bef9e3aa3d49c0e9c6df1f004e30ba090413c35930951e6a8566f78281eeb7f8.riscv",
+      "sha256": "bef9e3aa3d49c0e9c6df1f004e30ba090413c35930951e6a8566f78281eeb7f8",
+      "bytes": 1335584
+    },
+    "exact_reference": {
+      "path": "raw/firmware/a8f8feda89e4cac1e617aee84f224fcaf3b178fbde1fdf14aab814e2935ba1da.bin",
+      "sha256": "a8f8feda89e4cac1e617aee84f224fcaf3b178fbde1fdf14aab814e2935ba1da",
+      "bytes": 49152
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W2_K_V",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/dde9bb0abdcfa3936c9e7ed7810eb80668cd547a52db10e16990d22e2fbf6083.riscv",
+      "sha256": "dde9bb0abdcfa3936c9e7ed7810eb80668cd547a52db10e16990d22e2fbf6083",
+      "bytes": 745760
+    },
+    "exact_reference": {
+      "path": "raw/firmware/376b842813e51eec702610687b106a77eeb1c3651fc49cf7a554a828839512f5.bin",
+      "sha256": "376b842813e51eec702610687b106a77eeb1c3651fc49cf7a554a828839512f5",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W2_O",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/69d4a0ff9e53b7a7d2494c022e60bf71641cd71aa4d99e4316f5b047770f4760.riscv",
+      "sha256": "69d4a0ff9e53b7a7d2494c022e60bf71641cd71aa4d99e4316f5b047770f4760",
+      "bytes": 1057056
+    },
+    "exact_reference": {
+      "path": "raw/firmware/abd16f115328676e63144134d848db7679d1645bc4f441b6d7d51de22c946d2c.bin",
+      "sha256": "abd16f115328676e63144134d848db7679d1645bc4f441b6d7d51de22c946d2c",
+      "bytes": 16384
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  },
+  {
+    "case": "B8_RF8_YS2_ID16_scaled_W2_Q",
+    "firmware_recompiled": false,
+    "firmware": {
+      "path": "raw/firmware/aa8ce545e9dc7014cb03f3bece74870b7485db2ead70fcb68e72b36a0fc84ab8.riscv",
+      "sha256": "aa8ce545e9dc7014cb03f3bece74870b7485db2ead70fcb68e72b36a0fc84ab8",
+      "bytes": 1040672
+    },
+    "exact_reference": {
+      "path": "raw/firmware/82bd63ab13adc38ee25d4f2940116d4152777e5d07829299825476ab3a9ac36b.bin",
+      "sha256": "82bd63ab13adc38ee25d4f2940116d4152777e5d07829299825476ab3a9ac36b",
+      "bytes": 32768
+    },
+    "source_id8_raw_archive": {
+      "filename": "publication-cycle-raw-evidence.tar.gz",
+      "bytes": 1399019931,
+      "sha256": "be56d355031fecddbb1bcf5f5252dbc60db2ed59f5b1a1446d9ba8fc5df213e5",
+      "files": 1893,
+      "stored_separately": true,
+      "simulator_build_artifacts_excluded": true,
+      "riscv_firmware_for_cycle_reproduction_included": true
+    }
+  }
+]

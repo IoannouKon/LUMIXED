@@ -1,0 +1,14 @@
+{
+  "cases": 60,
+  "arithmetic_mismatches": 0,
+  "outputs_identical_to_id8": 50,
+  "retirement_order_sensitive_cases": 10,
+  "unexpected_nan": 0,
+  "unexpected_inf": 0,
+  "projection_improvements": 40,
+  "projection_regressions": 20,
+  "projection_equal": 0,
+  "weighted_improvements": 7,
+  "Vivado_executed": false,
+  "production_RTL_modified": false
+}

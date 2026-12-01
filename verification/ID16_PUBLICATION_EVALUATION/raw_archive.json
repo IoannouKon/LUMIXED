@@ -1,0 +1,8 @@
+{
+  "filename": "id16-publication-raw-evidence.tar.gz",
+  "bytes": 584809801,
+  "sha256": "ce7d41dbbbff219afcd65a2855f23a4fb8efc93ef71da6919ca4031afe30fa89",
+  "members": 901,
+  "stored_separately": true,
+  "firmware_references_existing_id8_archive": true
+}

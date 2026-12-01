@@ -1,0 +1,20 @@
+{
+  "simulator_sha256": "8a54cc6ce3b4cd761c7d7f59cda2ba2a942306889d62b38a01607c8d1fbd48e8",
+  "build": {
+    "key": {
+      "config": [
+        8,
+        4,
+        4,
+        16
+      ],
+      "mode": "scaled",
+      "generator": "27973eca8d8ca8ed7ac6fdce6071196b28fbb5d9156bd7863a77ca95fe9a0e78",
+      "monitor": "eb681354855d81aaff3cb6735bc13357f72759e39aa8faa655989123ec890f8e",
+      "build_script": "f7a0816969371fbbecdebdf7046ca1129df4c6da04462c13823f079b0ec52db2"
+    },
+    "simulator_sha256": "8a54cc6ce3b4cd761c7d7f59cda2ba2a942306889d62b38a01607c8d1fbd48e8"
+  },
+  "observer_cpp_sha256": "e46429b7c5a4b6b94c40d49dc2b376efdf2ec0ae847214b87ebc701b4cfc0c1c",
+  "observer_sv_sha256": "527c1aae8d7c9fc0a17d79dcdc53fe102817fe3170070c5d29d1ff5983b51bb4"
+}

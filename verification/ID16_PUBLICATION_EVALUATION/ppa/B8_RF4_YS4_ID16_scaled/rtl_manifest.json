@@ -1,0 +1,617 @@
+{
+  "configuration": "B8_RF4_YS4_ID16_scaled",
+  "part": "xcu250-figd2104-2-e",
+  "clock_period_ns": 20,
+  "source_archive_sha256": "dd3dc56da1853645a6642111e5b96ab5fdcb23da57347f0212eebea30dcf5d1e",
+  "original_wrapper_member": "B8_RF4_YS4_ID8_ON_ROUNDED_FMA/RegisteredContext.scala",
+  "adapted_wrapper_sha256": "60576f26a200a770498e9fdd44e33727307a755b7496a5a4d1014d222dabf74a",
+  "source_id_bits": 4,
+  "inflight_tracking_bits": 16,
+  "unchanged_context_request_fifo_depth": 8,
+  "Vivado_executed": false,
+  "standalone_top": "LUMIXEDExample",
+  "context_top": "RegisteredContext",
+  "modules": 142,
+  "files": [
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/ActivationAddressCounter.sv",
+      "bytes": 11125,
+      "sha256": "e6ef92c39e6b5db20b36ef3670e4c7fd423e891a5c9ad65596c5ddf81aa4ed90"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/ChunkInfoModule_A.sv",
+      "bytes": 1959,
+      "sha256": "e1af7b0d9a76af9e26f8ec260b67998bc70ec8c0f8d5b30f9e6d8fc0afdcbac8"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/ChunkInfoModule_D.sv",
+      "bytes": 1253,
+      "sha256": "8dd60efe7fb6d31619526f2697f5ffbc40fa677176adc6bb44de429c61257e3c"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/ChunkSignExtender.sv",
+      "bytes": 333,
+      "sha256": "2b7e97959b77b234425cceabc8d042187c42bd3e681c2d619dc239f54d2bbed0"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/DmaModule.sv",
+      "bytes": 48916,
+      "sha256": "cd30d1b4195a19f590287a5474716070483d33caa774679e10f07a389f84c7d0"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/FP32AccumulatorFMA.sv",
+      "bytes": 9526,
+      "sha256": "02d9de62e196b6f5edb8e6e8beb82bf73c4c8f95a95cfa1767a4c27379ef036f"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/FixedToFP32.sv",
+      "bytes": 40588,
+      "sha256": "031a879cce15f2828c870a08a7fa418059e2e2c289ad39fd1b10de5c819ce289"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/GroupScaleEngine.sv",
+      "bytes": 87842,
+      "sha256": "d67f299bbf495f56e942ea072f7f91162c79c8ace74c5639748f417a684cfae1"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_0.sv",
+      "bytes": 614,
+      "sha256": "cc327ebf0c12e96af7bb6cf8f7abeeca458345c828047f609ca7ace0be57a9da"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_1.sv",
+      "bytes": 614,
+      "sha256": "c437e4d76c2bf5623a4d53a08b22faecc365eb244bbe8f9c6b8320c21d50ce08"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_10.sv",
+      "bytes": 615,
+      "sha256": "42f0729b9424493f8eedf8678ffea932b68c07d6c0839fcf974a59699485895a"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_11.sv",
+      "bytes": 615,
+      "sha256": "597dc6b16407982b9181663610a66d0487845c8e9fd6111a05fc0b24ce558d94"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_12.sv",
+      "bytes": 615,
+      "sha256": "21e4647f9158b13f3dd81780dda1eb6ce51acf49bf1ea634eb65fe014bce9ad3"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_13.sv",
+      "bytes": 615,
+      "sha256": "39a1d4876700697a272c57a7628013ea2b9433fe48f07c3bed12c9ad7ebb9fa5"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_14.sv",
+      "bytes": 615,
+      "sha256": "95db8a205a65a20dada342fcdb77ccdbf9506fcbd8e747d7d6cacdb503268ca2"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_15.sv",
+      "bytes": 615,
+      "sha256": "a78c8035640093605e165e5eafc70b7448b48727651737577e54aff9f16caf1b"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_16.sv",
+      "bytes": 615,
+      "sha256": "cf13d2823bacc607c943a0cf42e0320635d4cbcb452bc63b35901c31fb048cdd"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_17.sv",
+      "bytes": 615,
+      "sha256": "dcd32f45b3c9b13d3657e3ba7625bdcd323697ee35d19a049cdb4367c6c72e8d"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_18.sv",
+      "bytes": 615,
+      "sha256": "b7c35234d8e798dae9f60b85ecf9e7b0105187fc4de1699fa91f9ada17237f4f"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_19.sv",
+      "bytes": 615,
+      "sha256": "3e2939c2b97d855e8fe20403ad506386be1aa60027a2c471399662fb5aa4a7b4"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_2.sv",
+      "bytes": 614,
+      "sha256": "f4796ee02fea50d29d424b7f2c75430ba4cb3e154dcfee4eead68f21a6aa4bc7"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_20.sv",
+      "bytes": 615,
+      "sha256": "f514c24a9b49bc0ffeac74f683b9abac718d2652f59b6390055e49d3830b8cf1"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_21.sv",
+      "bytes": 615,
+      "sha256": "99b1b4e50e8274ba06dcf2aad4d89b793b86e8c4bce4f120744164ef5b18099d"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_22.sv",
+      "bytes": 615,
+      "sha256": "df1525b54317ba238f3148b7aa6ada54d5f0079879b03a25c331da8d7c5baed7"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_23.sv",
+      "bytes": 615,
+      "sha256": "34d206f0497f2ab81c1645fe429673d8dc1eb41784afe29e061b91b2ef363603"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_24.sv",
+      "bytes": 615,
+      "sha256": "ca160a63c6f4016f9a509bc65640edee0a04059462e76285527d1433f7a2f485"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_25.sv",
+      "bytes": 615,
+      "sha256": "fc6e802ca1245976d356b1680aaba9d0a0c7ade1034d9b240068178f89f08355"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_26.sv",
+      "bytes": 615,
+      "sha256": "ae4488f12af145666a478b2352a16a36928d23b98e718fb3385500214ab72217"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_27.sv",
+      "bytes": 615,
+      "sha256": "2e80715d7bf25d761bcdd9fb8f802f3e5576448181074d77859425e46ccb64dc"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_28.sv",
+      "bytes": 615,
+      "sha256": "988625d17065dc9b09c39c48ec8c88e922a2208f823e09383ca29790af9028a9"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_29.sv",
+      "bytes": 615,
+      "sha256": "3d07e14defd6547d5dc26365cfafb5162ea3f041ae05d7d739d1fa53abe8872c"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_3.sv",
+      "bytes": 614,
+      "sha256": "66b8194d0c4d0be1dc865d828930e743d9af893cda97f558e46078e9a838a1a1"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_30.sv",
+      "bytes": 615,
+      "sha256": "13b8d9d2a5801d7e948a48797d7da24f55d5ffeb8d5138a7badff9242185d5dd"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_31.sv",
+      "bytes": 615,
+      "sha256": "5110e4ed6bbf8b9d928261fa237102298c128543c630c690081cdfa7ad7bc51a"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_4.sv",
+      "bytes": 614,
+      "sha256": "77c9996a38537e224ae15beea3b0e93eb11e2708d83cbe3751b5118ceb30ce53"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_5.sv",
+      "bytes": 614,
+      "sha256": "7cec7a9d248868297cd09bed2e7796fb5ab65585b438d126ac37be3a497f714b"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_6.sv",
+      "bytes": 614,
+      "sha256": "939454632aa37e8f771096276fab44b7f07d1bbcfc7b4d670f7ef0eceec0547d"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_7.sv",
+      "bytes": 614,
+      "sha256": "d28b97de978743d462af81949108614d97ef0392f07bf48249f3f9e2acb50d2c"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_8.sv",
+      "bytes": 614,
+      "sha256": "5bf4370cc1027aa84d103a05a7f7efc06d09b9f8e2e606c1e9df0031cab7e68b"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/I_MEM_9.sv",
+      "bytes": 614,
+      "sha256": "cb5c2e2c27333ec637196cecb6b015a8ad923c09180892dc81a8900fb76efafc"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/LUMIXEDExample.sv",
+      "bytes": 969159,
+      "sha256": "d8ea5e1c09fd0a0d72d566545392f091cad5235c17e2f47b8dc6172eae5e6064"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/MulAddRecFNToRaw_postMul_e8_s24.sv",
+      "bytes": 10260,
+      "sha256": "aa72c5e002a751f463490c6b47b929aae9e797d3fe35813aabf7cbdedf6d4bde"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/MulAddRecFNToRaw_preMul_e8_s24.sv",
+      "bytes": 10097,
+      "sha256": "49d91d0401a31c8452dc390ed2442651368d272327189caa276e86b36bd43f79"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/MulAddRecFN_e8_s24.sv",
+      "bytes": 10911,
+      "sha256": "c3b8246b9ef07dd3f5e6be1e0712f235c3f6e6e5a8fe9f43ec48493737f0a05e"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/OutputAccumulator.sv",
+      "bytes": 24853,
+      "sha256": "92fe6bb9aa8b9a1f288aab29b753ccdba64e4d42d20229b37a66b5b07a849f9b"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/Product_Generator.sv",
+      "bytes": 6107,
+      "sha256": "0c6137823d4a5119099c067aea44270c6daba17cb31429ab5a8bf8cb401478c8"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/Queue16_UInt4.sv",
+      "bytes": 7195,
+      "sha256": "378b57f8908f26d72688d11a19c607f122070e0395c8280c18cb7ae7153ab4ad"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/Queue1_RoCCResponse.sv",
+      "bytes": 5255,
+      "sha256": "3cf53c577fb2a2292d4f4b1c31992b13fad28c21a36373e6f8c933ec23a27ad3"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/Queue2_RoCCCommand.sv",
+      "bytes": 22868,
+      "sha256": "bb098a6eaeb22473431d9be2648d30098d85beea218b77d97ec6a42c99b1a7cc"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/Queue4_UInt64.sv",
+      "bytes": 7204,
+      "sha256": "ced5ccc7a319a2826871ede84007c280ed0e960c0376b6ccf2b975b8f951490e"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/Queue8_Fragment.sv",
+      "bytes": 9569,
+      "sha256": "0192a13f06ae8fd33cbc5fc0c4cd3915663500f175bd88e575a156f275f78748"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/RRArbiter.sv",
+      "bytes": 19705,
+      "sha256": "c7b640dd2c221090dcca14e1ab84dae190a1c3ec62f0b8e751aa98d14fa6d032"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/RecFNToRecFN.sv",
+      "bytes": 1800,
+      "sha256": "026d41caf106ee49bb43dd0145ef50f7ac25db5f2ba641750f640a58e0aeff45"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/RoundAnyRawFNToRecFN_ie5_is11_oe8_os24.sv",
+      "bytes": 1733,
+      "sha256": "4bb96382fd0ea973e8a60ce72a04a9a7dd077e5c8ae3899db460ed5b470fabae"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/RoundAnyRawFNToRecFN_ie8_is26_oe8_os24.sv",
+      "bytes": 5305,
+      "sha256": "9a25b1264305b8c7ce712845fe5298182bf2ce0516d98e68527b045ae59121d7"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/RoundRawFNToRecFN_e8_s24.sv",
+      "bytes": 1589,
+      "sha256": "813f5ad13d1103f31bf1710972f1f1eef7dbba84dc4e93133296a42e117f25a6"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_0_0.sv",
+      "bytes": 616,
+      "sha256": "b4d71d986ddbb7abdd392fc8a71f7a351f3af1e23da9036151c23c88266e5cce"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_0_1.sv",
+      "bytes": 616,
+      "sha256": "4882f64704b547d502dae1063a31cda2c7b68c7086521c0f11361fb3acbfbf84"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_0_2.sv",
+      "bytes": 616,
+      "sha256": "1b836b5be752940485880b565d991f7ea00927c14d7757fb418f4122591141f7"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_0_3.sv",
+      "bytes": 616,
+      "sha256": "e707411e16875e5b8cffb43964e1b702184b4891092fcd9143e4cf05823c9098"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_0_4.sv",
+      "bytes": 616,
+      "sha256": "68c7469a68ef9624ca5e178981cb04a0ef4510ba475d82a26e99387b34553c25"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_0_5.sv",
+      "bytes": 616,
+      "sha256": "8e79534e7c52978902a4aea7a0c03a80abea2f88801de1ba4e35fc738a81b04f"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_0_6.sv",
+      "bytes": 616,
+      "sha256": "89a063c2a1b1029d3863a19e5d7e0d32a7d0829f4412cb06f4a3ab9d479a4166"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_0_7.sv",
+      "bytes": 616,
+      "sha256": "8ebc97b20e083f859f1e19be94c5501de127cedbe7639dbad0ab923e35dfe4cf"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_1_0.sv",
+      "bytes": 616,
+      "sha256": "689b50b260d15b5458906c54f5e99f22972fae8d342b8e46f00297aad5d6551b"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_1_1.sv",
+      "bytes": 616,
+      "sha256": "64688c8a69929d302f66e0c804e4bf488ae397875db847d1199d876469927e2e"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_1_2.sv",
+      "bytes": 616,
+      "sha256": "6319bff6303c6ec97999286ddb049690283b32b5687f4106de3e06d75c4be4dc"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_1_3.sv",
+      "bytes": 616,
+      "sha256": "a5372c971b42d8c052bbcc12a31cd0b9bb8ee28daa8dfd52f4a4f1c73d0b29ae"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_1_4.sv",
+      "bytes": 616,
+      "sha256": "00b303f5378d8d73dae7faf4ce7b6a81fe534ec7172797a48e44bfc27841fbc8"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_1_5.sv",
+      "bytes": 616,
+      "sha256": "b789dc1e4f3b9b69c9d25a7d052eb42add1d27163f695b92ea53cfa5ce6bc9e7"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_1_6.sv",
+      "bytes": 616,
+      "sha256": "459ea33290cdde54b5956d4d739689e177fbddaef0afef5c483f9cbbf9b308cd"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/W_MEM_1_7.sv",
+      "bytes": 616,
+      "sha256": "59a7981f693f68cdb7fb9bd7e6765142c069ca35e594cf82e6943f23956d098e"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/chipyard.harness.TestHarness.ID16B8RF4YS4Scaled.top.mems.v",
+      "bytes": 53941,
+      "sha256": "bce4e9cefbc11583274a3a1f2d4cfc9e1dd393d12553eaa6f3f66ba1ecc6e913"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/mem.sv",
+      "bytes": 685,
+      "sha256": "be8d2c08b79cf096e0fccd08c869aa878c283f5c8269212d5c7a972b446ca211"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/mem_16x4.sv",
+      "bytes": 2825,
+      "sha256": "7d27b048f9302889d613be97c2c00ed3cca95fd56b9ba1bda66218fbb1cadc1c"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/memories_0_0.sv",
+      "bytes": 644,
+      "sha256": "d99909868ce47d062b660c54eca2144dbbccc16fd50459a87ce3d8fc72872f0f"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/memories_0_1.sv",
+      "bytes": 644,
+      "sha256": "e62b88740c7427ff55a47b925f8b3156123b108e1cf30491744bf9e2b734c7e3"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/memories_1_0.sv",
+      "bytes": 644,
+      "sha256": "f4b3746e94bf9f5c4919e445807fe9b6ea3239f5fc3ab0e2c69c137c2dab4372"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/memories_1_1.sv",
+      "bytes": 644,
+      "sha256": "6d48c0c3d45ed208c37e4af52184f57641f3f0dc57354812b62260bac7fff6d2"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/memories_2_0.sv",
+      "bytes": 644,
+      "sha256": "579752f05a37930329ff84f8d624682b9afbdd87ee88e480a5eb30c8323c815f"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/memories_2_1.sv",
+      "bytes": 644,
+      "sha256": "de86c7b00403eed2f9c8358785f45f441f6e4794482967010b52d514474b96ad"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/memories_3_0.sv",
+      "bytes": 644,
+      "sha256": "e6b75145fd2639c9cec0bc62ffce29f364ea45ff4d98304b6b98d83c02a96f4e"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/memories_3_1.sv",
+      "bytes": 644,
+      "sha256": "a022627dfe3eb6189aee977ca8f7926980dce3c9ab2a8363ac565b4fb2b451dc"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/ram_2x265.sv",
+      "bytes": 1702,
+      "sha256": "384faddeb3d4551904056f5a778c3c59f72e82bfccfb8caba8ec5108cf4f21ba"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/ram_4x64.sv",
+      "bytes": 1684,
+      "sha256": "f0289c04b5baee60e209eda4b57510e6cb3c4d2d5c25b42321c0cce9c4ec574a"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/ram_8x1208.sv",
+      "bytes": 1721,
+      "sha256": "5ec58d404e0b46f57dda22b78ff846c0263f8ca9d59bbd3e84d90210a07b45de"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/scales.sv",
+      "bytes": 623,
+      "sha256": "a8df1feca27c0080705e151e6b90387182ae6e7f5b66a1b879769ddbf3396649"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_0.sv",
+      "bytes": 638,
+      "sha256": "829c8132ec701c4a63e169214756569f59f411b8eb8c5382690eb8cce8ca3f24"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_1.sv",
+      "bytes": 638,
+      "sha256": "30a3f66caebd92fc6b9605f8e45fbbb7097df575398e9aaafbf62a4333c91a66"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_10.sv",
+      "bytes": 639,
+      "sha256": "bd69a87d081eb05006a7286414f207b5ecb9964d6e500083588b10862d0317a3"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_11.sv",
+      "bytes": 639,
+      "sha256": "2ac990f66a5b83d39d9b6fedfd9e98bc5a6fe5c91099d0aa684ef5288447b855"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_12.sv",
+      "bytes": 639,
+      "sha256": "0147678cf2d84735702bea5e2085135eef759d14e4e8b1510735f54b7fe727a3"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_13.sv",
+      "bytes": 639,
+      "sha256": "bec35abc86e8dc45ded078826534b3ae6a03a2f2c5b12aee1eb0f03a5c2bf0b8"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_14.sv",
+      "bytes": 639,
+      "sha256": "2e76e6c8205337d63462bf184ebd2b743af781c0203a2f634c62dd420e6da7cd"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_15.sv",
+      "bytes": 639,
+      "sha256": "c992f28480b196b38f0a5670cfd06728e9f2e8f1eed995dc1df0cd16a7cf038a"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_16.sv",
+      "bytes": 639,
+      "sha256": "ad14c371c2882180d28b1c9c3c9bf6defcb1e5cc2d16f51971bc3eeab8f226a4"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_17.sv",
+      "bytes": 639,
+      "sha256": "695f767a8f106d00257b2125be913eda91c1cf0664761c2fed96787bc217eb4f"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_18.sv",
+      "bytes": 639,
+      "sha256": "3e95da3bf5240e4566267b7d554bf69bdf6243ca5cea5362bf9d55f5aa186b01"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_19.sv",
+      "bytes": 639,
+      "sha256": "399096bd81226a90ead52e9c90b36b39c5ad4e8b1485d26fc5b71c3a8c6b5a6f"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_2.sv",
+      "bytes": 638,
+      "sha256": "2faadefa5146262bbe2c2e6deacad17ba2c4926a3ab540fdc81ca8d091708fbf"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_20.sv",
+      "bytes": 639,
+      "sha256": "b675a75f036d4e829eb522a1372111a412a7bc8da35dabbc3f3e697a2bfdec94"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_21.sv",
+      "bytes": 639,
+      "sha256": "d22fc5d1cc0ae30a268d7e32bc04d59e84e3cbc78b2c60bbb8218f29c0d7e99f"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_22.sv",
+      "bytes": 639,
+      "sha256": "535caab59a060896edad6fb0b0f6b06e8aca4044b7f791b756b3f93d4be72966"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_23.sv",
+      "bytes": 639,
+      "sha256": "65f5c1b64822a2f3bfef900a98416820cdfce4b1fc602a3613fc3d6601d0922e"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_24.sv",
+      "bytes": 639,
+      "sha256": "92d151b2ada1621f41eb81e474ca4cc4fce463afde16e7c27e02b778934f262b"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_25.sv",
+      "bytes": 639,
+      "sha256": "6334c4414366b2cd0158b335298274938bc2453742e67069b995339df9369630"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_26.sv",
+      "bytes": 639,
+      "sha256": "eb15411d1d2a528e80554b24bf99ddcde67d2d87306b936c8ef91c9ff48d0ad8"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_27.sv",
+      "bytes": 639,
+      "sha256": "b7d025e8fa4c0a4383c414bc05de1a514fb3fdfc2720c5f7e563b706acb4ea70"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_28.sv",
+      "bytes": 639,
+      "sha256": "a9b1fe07de7ab390c9ad53694a6085d8804dbc40384d5b65626de56ef568e8f7"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_29.sv",
+      "bytes": 639,
+      "sha256": "bd4b8a3aa7fdf03e97e872fa4c59429b4be9032ddebc815f64fd58c4bc441c07"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_3.sv",
+      "bytes": 638,
+      "sha256": "1129fd7f8e582d73f4a49e742c5482aeb26a0f426840fa20181e79028f8762d5"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_30.sv",
+      "bytes": 639,
+      "sha256": "fdbe8c3a022d0f0f67c5ec1cf61a0214d7fa7f0c16acd0e8c7660e729bc935c3"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_31.sv",
+      "bytes": 639,
+      "sha256": "99b36b7f50c2dc6e605f8d36ae4932781d2c16ce96c2b597a7765d4516c70cba"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_4.sv",
+      "bytes": 638,
+      "sha256": "140990b0a51f1af50483aca2b494ee028c41a3e0efc9c1e17ab8075a9f737b39"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_5.sv",
+      "bytes": 638,
+      "sha256": "6fb0869a50bef94258935ea2f8acd5ace59e517c9c66c210cf83d104640e3339"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_6.sv",
+      "bytes": 638,
+      "sha256": "c408a29394f825d053397543ffdc93b4582cfe0208a3a569f072e5c125e78b09"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_7.sv",
+      "bytes": 638,
+      "sha256": "742e5a621c638db3e581f80cf001f1cf2080f7d8394e1d0c2816f28274532423"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_8.sv",
+      "bytes": 638,
+      "sha256": "b62d2f16f7b9c8afbf35eaf1d6158f2f147b8982f3db31c2020488064f137e31"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/core/temp_muls_mem_9.sv",
+      "bytes": 638,
+      "sha256": "b5fa57860e7bfc56801c976852160b242ab1adeae049b50cb85c17677f8401b6"
+    },
+    {
+      "path": "raw/ppa/B8_RF4_YS4_ID16_scaled/wrapper/RegisteredContext.sv",
+      "bytes": 55132,
+      "sha256": "33ba6df5b84ed9149d3ff2eea287f4e63d34dd21e155fae4914ffd18b4140005"
+    }
+  ]
+}

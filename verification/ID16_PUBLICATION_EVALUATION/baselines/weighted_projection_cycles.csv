@@ -1,0 +1,13 @@
+B,RF,YS,W,scaling,DMA_ID,cases,calls,logical_macs,load_x,generate_brams,load_w,select_accumulate,store_o,load_w_and_select,total,boundary
+8,4,4,2,OFF,8,5,196,1761607680,1040032,71680,29342292,55051360,1234996,55051360,57398068,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,4,4,2,ON,8,5,196,1761607680,4192188,71680,29526812,55051136,1266916,55053824,60584608,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,4,4,4,OFF,8,5,196,1761607680,1102864,179200,66257436,57591604,1342516,68164628,70789208,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,4,4,4,ON,8,5,196,1761607680,7407204,179200,66985408,57104684,1349152,69015156,77950712,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,4,4,8,OFF,8,5,196,1761607680,1457652,2329600,283290812,94646412,1381464,288770580,293939296,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,4,4,8,ON,8,5,196,1761607680,7743092,2329600,245561120,88514972,1385188,248850924,260308804,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,8,2,2,OFF,8,5,196,1761607680,1067528,143360,53803820,110102440,1271228,110102440,112584556,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,8,2,2,ON,8,5,196,1761607680,4216072,143360,53978568,110102048,1280552,110106752,115746736,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,8,2,4,OFF,8,5,196,1761607680,1100484,358400,112201180,111920396,1351476,115499188,118309548,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,8,2,4,ON,8,5,196,1761607680,7400400,358400,112523768,111707708,1359540,115648652,124766992,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,8,2,8,OFF,8,5,196,1761607680,1302000,4659200,348664960,178258948,1382584,348415060,355758844,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,8,2,8,ON,8,5,196,1761607680,7593040,4659200,350562184,164657332,1390508,350432208,364074956,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim

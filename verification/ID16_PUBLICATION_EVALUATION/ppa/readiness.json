@@ -1,0 +1,34 @@
+[
+  {
+    "configuration": "B8_RF4_YS4_ID16_unscaled",
+    "part": "xcu250-figd2104-2-e",
+    "clock_period_ns": 20,
+    "modules": 132,
+    "lint_pass": true,
+    "Vivado_executed": false
+  },
+  {
+    "configuration": "B8_RF4_YS4_ID16_scaled",
+    "part": "xcu250-figd2104-2-e",
+    "clock_period_ns": 20,
+    "modules": 142,
+    "lint_pass": true,
+    "Vivado_executed": false
+  },
+  {
+    "configuration": "B8_RF8_YS2_ID16_unscaled",
+    "part": "xcu250-figd2104-2-e",
+    "clock_period_ns": 20,
+    "modules": 96,
+    "lint_pass": true,
+    "Vivado_executed": false
+  },
+  {
+    "configuration": "B8_RF8_YS2_ID16_scaled",
+    "part": "xcu250-figd2104-2-e",
+    "clock_period_ns": 20,
+    "modules": 106,
+    "lint_pass": true,
+    "Vivado_executed": false
+  }
+]

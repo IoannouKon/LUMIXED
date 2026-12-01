@@ -1,0 +1,794 @@
+{
+  "frozen_generator_identical": true,
+  "tapeout_identical": true,
+  "scala_compiler_jars_identical": true,
+  "tools": {
+    "verilator": {
+      "version": "Verilator 5.022 2024-02-24 rev conda-forge build 1",
+      "sha256": "8f524b25347f8cf62eccf30adbc58d056f9d8a4497dea4e6640381a6e13e8c07",
+      "same_as_id8": true
+    },
+    "firtool": {
+      "version": "LLVM (http://llvm.org/):",
+      "sha256": "cd4a5be2461207f2d1261f8cfba7ddb8c74648ddc3f2bf64a4a1a23abe11726a",
+      "same_as_id8": true
+    },
+    "host_cxx": {
+      "version": "x86_64-conda-linux-gnu-c++ (conda-forge gcc 15.3.0-7) 15.3.0",
+      "sha256": "e802ef021bccd09d2ae1dae3f9400e53ab2c2c7bc2b4e47dc29a81c7ec3bcd31",
+      "same_as_id8": true
+    },
+    "verilator_bin": {
+      "sha256": "c853855702fc049d578c354e6576961d8e6b03b36eb59eb261966269937c6e81",
+      "version_header_sha256": "fbf042bfe9f461e89cf217c0e168899a1e6f748b47d99f922791a67d9fe6d357"
+    }
+  },
+  "builds": [
+    {
+      "configuration": "B8_RF4_YS4_unscaled",
+      "common_runtime_objects": [
+        {
+          "object": "remote_bitbang.o",
+          "id8_sha256": "b66bbb68b217b5df81d8f484e73646b3ba5ddae7acb0a0e9621daf3150ae679b",
+          "id16_sha256": "b66bbb68b217b5df81d8f484e73646b3ba5ddae7acb0a0e9621daf3150ae679b",
+          "identical": true
+        },
+        {
+          "object": "testchip_tsi.o",
+          "id8_sha256": "5707cb2f8da16a2b01c403cf2cdd4467cb5b020dde2cfdf230fcdf3c0c57aa80",
+          "id16_sha256": "5707cb2f8da16a2b01c403cf2cdd4467cb5b020dde2cfdf230fcdf3c0c57aa80",
+          "identical": true
+        },
+        {
+          "object": "uart.o",
+          "id8_sha256": "c05b8db3fba5eb28a290b4f2aca03d8eac37f6cbfdb44cdb656061a8d383223b",
+          "id16_sha256": "c05b8db3fba5eb28a290b4f2aca03d8eac37f6cbfdb44cdb656061a8d383223b",
+          "identical": true
+        },
+        {
+          "object": "mm.o",
+          "id8_sha256": "43d8fe1a0eb91fa8ac5ec9433cc7cfbf71bcc46a9dc08958fb0bceeb08829877",
+          "id16_sha256": "e0e6a0e972f1194b01adb5b4a897a09ae547b2d5661d4b094010669f9f9f3775",
+          "identical": false
+        },
+        {
+          "object": "SimUART.o",
+          "id8_sha256": "57daa772be4fed53513354248ddcf0037ab711f45dfde6f3c615e4bbaff50c58",
+          "id16_sha256": "57daa772be4fed53513354248ddcf0037ab711f45dfde6f3c615e4bbaff50c58",
+          "identical": true
+        },
+        {
+          "object": "SimJTAG.o",
+          "id8_sha256": "43a7da584dabd2b5dad7f7f830e3540b99d5971ddc7b4318511d1898b34a4070",
+          "id16_sha256": "43a7da584dabd2b5dad7f7f830e3540b99d5971ddc7b4318511d1898b34a4070",
+          "identical": true
+        },
+        {
+          "object": "mm_dramsim2.o",
+          "id8_sha256": "d3c68546c9e8cf39b43674eac70f43b47431a73c74bba36bd3880f7dcee3492b",
+          "id16_sha256": "2b491bc0bbbdd55f3c8af4b2c343fc599be7848fadaabe255d61218c05608721",
+          "identical": false
+        },
+        {
+          "object": "testchip_htif.o",
+          "id8_sha256": "5e5d3ed150cd6f78fd16c35f6bc37e28e6f32c0e83ed5d999d280f1e8d59b150",
+          "id16_sha256": "5e5d3ed150cd6f78fd16c35f6bc37e28e6f32c0e83ed5d999d280f1e8d59b150",
+          "identical": true
+        },
+        {
+          "object": "SimDRAM.o",
+          "id8_sha256": "c2673ac2d34834b72973771297f5ff306a5c4e7d49d84021b8b1277a9098f7a6",
+          "id16_sha256": "c4454718ddc54c3d1b0e3502163ae6bb6a854a5e43bba7d749dd2f0e147afbbf",
+          "identical": false
+        },
+        {
+          "object": "SimTSI.o",
+          "id8_sha256": "50d9c1a048ae962aa1f115f70aa161430623b8b65dabd1ab210a24c75e30cca6",
+          "id16_sha256": "50d9c1a048ae962aa1f115f70aa161430623b8b65dabd1ab210a24c75e30cca6",
+          "identical": true
+        }
+      ],
+      "dramsim_inputs": [
+        {
+          "name": "libdramsim.so",
+          "id8_sha256": "d6f0fd6838fa836d304d90da407b199444b592b6bc9a963e1f30fc67b756c25c",
+          "id16_sha256": "d6f0fd6838fa836d304d90da407b199444b592b6bc9a963e1f30fc67b756c25c",
+          "identical": true
+        },
+        {
+          "name": "Bank.h",
+          "id8_sha256": "f1133addd9a06809c1e0dfaa1ade9c260374e386ed85d92746b241446cb6ac67",
+          "id16_sha256": "f1133addd9a06809c1e0dfaa1ade9c260374e386ed85d92746b241446cb6ac67",
+          "identical": true
+        },
+        {
+          "name": "libdramsim.a",
+          "id8_sha256": "2f548374a684ff7c6364b0bd86267ab8d9e033df516de63e356b1b8376abb954",
+          "id16_sha256": "2f548374a684ff7c6364b0bd86267ab8d9e033df516de63e356b1b8376abb954",
+          "identical": true
+        },
+        {
+          "name": "CommandQueue.h",
+          "id8_sha256": "25285f3af9c4f7022bbabe3c15b8c25a75a187d8c233ee04a387c2e321b9a7da",
+          "id16_sha256": "25285f3af9c4f7022bbabe3c15b8c25a75a187d8c233ee04a387c2e321b9a7da",
+          "identical": true
+        },
+        {
+          "name": "SystemConfiguration.h",
+          "id8_sha256": "7dbab0b97dcc21097b96c626fb340ebcdddfff214afed3c23d2f4010c47073c6",
+          "id16_sha256": "7dbab0b97dcc21097b96c626fb340ebcdddfff214afed3c23d2f4010c47073c6",
+          "identical": true
+        },
+        {
+          "name": "SimulatorObject.h",
+          "id8_sha256": "0d400a4796d7b76b89443661285f1cc63d4a712ff5a1d60fba4be16c12952d10",
+          "id16_sha256": "0d400a4796d7b76b89443661285f1cc63d4a712ff5a1d60fba4be16c12952d10",
+          "identical": true
+        },
+        {
+          "name": "BankState.h",
+          "id8_sha256": "6c13fadf08c7df77b03e6a3bdfa9b68ce7ca4184a50ace975a8a89d5a2ba76bd",
+          "id16_sha256": "6c13fadf08c7df77b03e6a3bdfa9b68ce7ca4184a50ace975a8a89d5a2ba76bd",
+          "identical": true
+        },
+        {
+          "name": "DRAMSim.h",
+          "id8_sha256": "706a02a2a03c36a53dd5763afc8e55b292b355f072fddd1de7624167ba3753c3",
+          "id16_sha256": "706a02a2a03c36a53dd5763afc8e55b292b355f072fddd1de7624167ba3753c3",
+          "identical": true
+        },
+        {
+          "name": "Transaction.h",
+          "id8_sha256": "7245723730357f8326c242de0e0aec43c7a3f36d666100e967ea96062de7ddc4",
+          "id16_sha256": "7245723730357f8326c242de0e0aec43c7a3f36d666100e967ea96062de7ddc4",
+          "identical": true
+        },
+        {
+          "name": "CSVWriter.h",
+          "id8_sha256": "ba1fb1c2f92cd115e5e6867dbedf5a719abe6b2c27eba9bfd1ba6eb7ce84f634",
+          "id16_sha256": "ba1fb1c2f92cd115e5e6867dbedf5a719abe6b2c27eba9bfd1ba6eb7ce84f634",
+          "identical": true
+        },
+        {
+          "name": "ClockDomain.h",
+          "id8_sha256": "0cfd8e1e2911305600b9e87482b83e0915bd9cc8b9126cca3fe512d1b171372d",
+          "id16_sha256": "0cfd8e1e2911305600b9e87482b83e0915bd9cc8b9126cca3fe512d1b171372d",
+          "identical": true
+        },
+        {
+          "name": "PrintMacros.h",
+          "id8_sha256": "3e579f92d29c7d59459aea23f1abbb7078ed5cb1282a11891bc598d07b39201f",
+          "id16_sha256": "3e579f92d29c7d59459aea23f1abbb7078ed5cb1282a11891bc598d07b39201f",
+          "identical": true
+        },
+        {
+          "name": "IniReader.h",
+          "id8_sha256": "b8fc3c4b45008d51129317c1698ddd97db8a244908903525aa808deb79230483",
+          "id16_sha256": "b8fc3c4b45008d51129317c1698ddd97db8a244908903525aa808deb79230483",
+          "identical": true
+        },
+        {
+          "name": "MemorySystem.h",
+          "id8_sha256": "730000fad29a401a3ddf53208c7ac484bb1787c0e8a4605f4f9f9fc5290db59e",
+          "id16_sha256": "730000fad29a401a3ddf53208c7ac484bb1787c0e8a4605f4f9f9fc5290db59e",
+          "identical": true
+        },
+        {
+          "name": "BusPacket.h",
+          "id8_sha256": "eff2f68b6d6418990cabcc47b6f7a61223412b941d9a95969e275cfedc6fa245",
+          "id16_sha256": "eff2f68b6d6418990cabcc47b6f7a61223412b941d9a95969e275cfedc6fa245",
+          "identical": true
+        },
+        {
+          "name": "AddressMapping.h",
+          "id8_sha256": "7d0625d0f943d83acc6acd4e1084044b0766703e49136dc2514003870ab60fca",
+          "id16_sha256": "7d0625d0f943d83acc6acd4e1084044b0766703e49136dc2514003870ab60fca",
+          "identical": true
+        },
+        {
+          "name": "Rank.h",
+          "id8_sha256": "8a916f65fca83b111ce2af3e0e018120107d3ebddacea406afe44e0fd516c52a",
+          "id16_sha256": "8a916f65fca83b111ce2af3e0e018120107d3ebddacea406afe44e0fd516c52a",
+          "identical": true
+        },
+        {
+          "name": "Callback.h",
+          "id8_sha256": "1df8885a0b33918f41e2b93ac9623a06d523fc3a0aa9814849a412f9401f8747",
+          "id16_sha256": "1df8885a0b33918f41e2b93ac9623a06d523fc3a0aa9814849a412f9401f8747",
+          "identical": true
+        },
+        {
+          "name": "MemoryController.h",
+          "id8_sha256": "4c14596090d1c5c7e095681138fe3308eb2cba62881376386f2c4b59c921cf01",
+          "id16_sha256": "4c14596090d1c5c7e095681138fe3308eb2cba62881376386f2c4b59c921cf01",
+          "identical": true
+        },
+        {
+          "name": "MultiChannelMemorySystem.h",
+          "id8_sha256": "91f24ad27ab0846da761eda3c6662173ae0c6dc896c8542b6fd7ae8d82274fbb",
+          "id16_sha256": "91f24ad27ab0846da761eda3c6662173ae0c6dc896c8542b6fd7ae8d82274fbb",
+          "identical": true
+        }
+      ],
+      "memory_model": "mm_magic_t selected because +dramsim is absent",
+      "firmware_recompiled": false,
+      "compiler_flags": "same frozen make flow: O3, timing, threads1"
+    },
+    {
+      "configuration": "B8_RF4_YS4_scaled",
+      "common_runtime_objects": [
+        {
+          "object": "remote_bitbang.o",
+          "id8_sha256": "b66bbb68b217b5df81d8f484e73646b3ba5ddae7acb0a0e9621daf3150ae679b",
+          "id16_sha256": "b66bbb68b217b5df81d8f484e73646b3ba5ddae7acb0a0e9621daf3150ae679b",
+          "identical": true
+        },
+        {
+          "object": "testchip_tsi.o",
+          "id8_sha256": "5707cb2f8da16a2b01c403cf2cdd4467cb5b020dde2cfdf230fcdf3c0c57aa80",
+          "id16_sha256": "5707cb2f8da16a2b01c403cf2cdd4467cb5b020dde2cfdf230fcdf3c0c57aa80",
+          "identical": true
+        },
+        {
+          "object": "uart.o",
+          "id8_sha256": "c05b8db3fba5eb28a290b4f2aca03d8eac37f6cbfdb44cdb656061a8d383223b",
+          "id16_sha256": "c05b8db3fba5eb28a290b4f2aca03d8eac37f6cbfdb44cdb656061a8d383223b",
+          "identical": true
+        },
+        {
+          "object": "mm.o",
+          "id8_sha256": "e52492c0a311a665cded1413fb1aa3c3cd68166149ad77bf6a95ce4b01b7026a",
+          "id16_sha256": "37ba7beaf60ed168238d42f718a8a86c146109615ffe5d82b2c48b7b46d54db2",
+          "identical": false
+        },
+        {
+          "object": "SimUART.o",
+          "id8_sha256": "57daa772be4fed53513354248ddcf0037ab711f45dfde6f3c615e4bbaff50c58",
+          "id16_sha256": "57daa772be4fed53513354248ddcf0037ab711f45dfde6f3c615e4bbaff50c58",
+          "identical": true
+        },
+        {
+          "object": "SimJTAG.o",
+          "id8_sha256": "43a7da584dabd2b5dad7f7f830e3540b99d5971ddc7b4318511d1898b34a4070",
+          "id16_sha256": "43a7da584dabd2b5dad7f7f830e3540b99d5971ddc7b4318511d1898b34a4070",
+          "identical": true
+        },
+        {
+          "object": "mm_dramsim2.o",
+          "id8_sha256": "20921cdf6947e056087804823d1ac5b5132cce2b81949e2d5c4c0f0958dc1f6b",
+          "id16_sha256": "22c3d1c2ef754eb9f076159983d7b4d0ba8bd914af2b9a80215d7d4291734a3b",
+          "identical": false
+        },
+        {
+          "object": "testchip_htif.o",
+          "id8_sha256": "5e5d3ed150cd6f78fd16c35f6bc37e28e6f32c0e83ed5d999d280f1e8d59b150",
+          "id16_sha256": "5e5d3ed150cd6f78fd16c35f6bc37e28e6f32c0e83ed5d999d280f1e8d59b150",
+          "identical": true
+        },
+        {
+          "object": "SimDRAM.o",
+          "id8_sha256": "2cd4ba4d353299297122380b10b0f7d385f9edd0fd128c9fcda9e074bcb037d0",
+          "id16_sha256": "20f6423d4a52bc497308393ca4ec529c9ccddb7e0f74483a2ce2eb9cc422be34",
+          "identical": false
+        },
+        {
+          "object": "SimTSI.o",
+          "id8_sha256": "50d9c1a048ae962aa1f115f70aa161430623b8b65dabd1ab210a24c75e30cca6",
+          "id16_sha256": "50d9c1a048ae962aa1f115f70aa161430623b8b65dabd1ab210a24c75e30cca6",
+          "identical": true
+        }
+      ],
+      "dramsim_inputs": [
+        {
+          "name": "libdramsim.so",
+          "id8_sha256": "d6f0fd6838fa836d304d90da407b199444b592b6bc9a963e1f30fc67b756c25c",
+          "id16_sha256": "d6f0fd6838fa836d304d90da407b199444b592b6bc9a963e1f30fc67b756c25c",
+          "identical": true
+        },
+        {
+          "name": "Bank.h",
+          "id8_sha256": "f1133addd9a06809c1e0dfaa1ade9c260374e386ed85d92746b241446cb6ac67",
+          "id16_sha256": "f1133addd9a06809c1e0dfaa1ade9c260374e386ed85d92746b241446cb6ac67",
+          "identical": true
+        },
+        {
+          "name": "libdramsim.a",
+          "id8_sha256": "2f548374a684ff7c6364b0bd86267ab8d9e033df516de63e356b1b8376abb954",
+          "id16_sha256": "2f548374a684ff7c6364b0bd86267ab8d9e033df516de63e356b1b8376abb954",
+          "identical": true
+        },
+        {
+          "name": "CommandQueue.h",
+          "id8_sha256": "25285f3af9c4f7022bbabe3c15b8c25a75a187d8c233ee04a387c2e321b9a7da",
+          "id16_sha256": "25285f3af9c4f7022bbabe3c15b8c25a75a187d8c233ee04a387c2e321b9a7da",
+          "identical": true
+        },
+        {
+          "name": "SystemConfiguration.h",
+          "id8_sha256": "7dbab0b97dcc21097b96c626fb340ebcdddfff214afed3c23d2f4010c47073c6",
+          "id16_sha256": "7dbab0b97dcc21097b96c626fb340ebcdddfff214afed3c23d2f4010c47073c6",
+          "identical": true
+        },
+        {
+          "name": "SimulatorObject.h",
+          "id8_sha256": "0d400a4796d7b76b89443661285f1cc63d4a712ff5a1d60fba4be16c12952d10",
+          "id16_sha256": "0d400a4796d7b76b89443661285f1cc63d4a712ff5a1d60fba4be16c12952d10",
+          "identical": true
+        },
+        {
+          "name": "BankState.h",
+          "id8_sha256": "6c13fadf08c7df77b03e6a3bdfa9b68ce7ca4184a50ace975a8a89d5a2ba76bd",
+          "id16_sha256": "6c13fadf08c7df77b03e6a3bdfa9b68ce7ca4184a50ace975a8a89d5a2ba76bd",
+          "identical": true
+        },
+        {
+          "name": "DRAMSim.h",
+          "id8_sha256": "706a02a2a03c36a53dd5763afc8e55b292b355f072fddd1de7624167ba3753c3",
+          "id16_sha256": "706a02a2a03c36a53dd5763afc8e55b292b355f072fddd1de7624167ba3753c3",
+          "identical": true
+        },
+        {
+          "name": "Transaction.h",
+          "id8_sha256": "7245723730357f8326c242de0e0aec43c7a3f36d666100e967ea96062de7ddc4",
+          "id16_sha256": "7245723730357f8326c242de0e0aec43c7a3f36d666100e967ea96062de7ddc4",
+          "identical": true
+        },
+        {
+          "name": "CSVWriter.h",
+          "id8_sha256": "ba1fb1c2f92cd115e5e6867dbedf5a719abe6b2c27eba9bfd1ba6eb7ce84f634",
+          "id16_sha256": "ba1fb1c2f92cd115e5e6867dbedf5a719abe6b2c27eba9bfd1ba6eb7ce84f634",
+          "identical": true
+        },
+        {
+          "name": "ClockDomain.h",
+          "id8_sha256": "0cfd8e1e2911305600b9e87482b83e0915bd9cc8b9126cca3fe512d1b171372d",
+          "id16_sha256": "0cfd8e1e2911305600b9e87482b83e0915bd9cc8b9126cca3fe512d1b171372d",
+          "identical": true
+        },
+        {
+          "name": "PrintMacros.h",
+          "id8_sha256": "3e579f92d29c7d59459aea23f1abbb7078ed5cb1282a11891bc598d07b39201f",
+          "id16_sha256": "3e579f92d29c7d59459aea23f1abbb7078ed5cb1282a11891bc598d07b39201f",
+          "identical": true
+        },
+        {
+          "name": "IniReader.h",
+          "id8_sha256": "b8fc3c4b45008d51129317c1698ddd97db8a244908903525aa808deb79230483",
+          "id16_sha256": "b8fc3c4b45008d51129317c1698ddd97db8a244908903525aa808deb79230483",
+          "identical": true
+        },
+        {
+          "name": "MemorySystem.h",
+          "id8_sha256": "730000fad29a401a3ddf53208c7ac484bb1787c0e8a4605f4f9f9fc5290db59e",
+          "id16_sha256": "730000fad29a401a3ddf53208c7ac484bb1787c0e8a4605f4f9f9fc5290db59e",
+          "identical": true
+        },
+        {
+          "name": "BusPacket.h",
+          "id8_sha256": "eff2f68b6d6418990cabcc47b6f7a61223412b941d9a95969e275cfedc6fa245",
+          "id16_sha256": "eff2f68b6d6418990cabcc47b6f7a61223412b941d9a95969e275cfedc6fa245",
+          "identical": true
+        },
+        {
+          "name": "AddressMapping.h",
+          "id8_sha256": "7d0625d0f943d83acc6acd4e1084044b0766703e49136dc2514003870ab60fca",
+          "id16_sha256": "7d0625d0f943d83acc6acd4e1084044b0766703e49136dc2514003870ab60fca",
+          "identical": true
+        },
+        {
+          "name": "Rank.h",
+          "id8_sha256": "8a916f65fca83b111ce2af3e0e018120107d3ebddacea406afe44e0fd516c52a",
+          "id16_sha256": "8a916f65fca83b111ce2af3e0e018120107d3ebddacea406afe44e0fd516c52a",
+          "identical": true
+        },
+        {
+          "name": "Callback.h",
+          "id8_sha256": "1df8885a0b33918f41e2b93ac9623a06d523fc3a0aa9814849a412f9401f8747",
+          "id16_sha256": "1df8885a0b33918f41e2b93ac9623a06d523fc3a0aa9814849a412f9401f8747",
+          "identical": true
+        },
+        {
+          "name": "MemoryController.h",
+          "id8_sha256": "4c14596090d1c5c7e095681138fe3308eb2cba62881376386f2c4b59c921cf01",
+          "id16_sha256": "4c14596090d1c5c7e095681138fe3308eb2cba62881376386f2c4b59c921cf01",
+          "identical": true
+        },
+        {
+          "name": "MultiChannelMemorySystem.h",
+          "id8_sha256": "91f24ad27ab0846da761eda3c6662173ae0c6dc896c8542b6fd7ae8d82274fbb",
+          "id16_sha256": "91f24ad27ab0846da761eda3c6662173ae0c6dc896c8542b6fd7ae8d82274fbb",
+          "identical": true
+        }
+      ],
+      "memory_model": "mm_magic_t selected because +dramsim is absent",
+      "firmware_recompiled": false,
+      "compiler_flags": "same frozen make flow: O3, timing, threads1"
+    },
+    {
+      "configuration": "B8_RF8_YS2_unscaled",
+      "common_runtime_objects": [
+        {
+          "object": "remote_bitbang.o",
+          "id8_sha256": "b66bbb68b217b5df81d8f484e73646b3ba5ddae7acb0a0e9621daf3150ae679b",
+          "id16_sha256": "b66bbb68b217b5df81d8f484e73646b3ba5ddae7acb0a0e9621daf3150ae679b",
+          "identical": true
+        },
+        {
+          "object": "testchip_tsi.o",
+          "id8_sha256": "5707cb2f8da16a2b01c403cf2cdd4467cb5b020dde2cfdf230fcdf3c0c57aa80",
+          "id16_sha256": "5707cb2f8da16a2b01c403cf2cdd4467cb5b020dde2cfdf230fcdf3c0c57aa80",
+          "identical": true
+        },
+        {
+          "object": "uart.o",
+          "id8_sha256": "c05b8db3fba5eb28a290b4f2aca03d8eac37f6cbfdb44cdb656061a8d383223b",
+          "id16_sha256": "c05b8db3fba5eb28a290b4f2aca03d8eac37f6cbfdb44cdb656061a8d383223b",
+          "identical": true
+        },
+        {
+          "object": "mm.o",
+          "id8_sha256": "1892992060524ea53d35723893d5f79c452b232af92648cbf7b875ac31cb37b4",
+          "id16_sha256": "a02da48e66805a63cfca22763fd2b655a962f4ccfce94d75d64cff8a3dc69973",
+          "identical": false
+        },
+        {
+          "object": "SimUART.o",
+          "id8_sha256": "57daa772be4fed53513354248ddcf0037ab711f45dfde6f3c615e4bbaff50c58",
+          "id16_sha256": "57daa772be4fed53513354248ddcf0037ab711f45dfde6f3c615e4bbaff50c58",
+          "identical": true
+        },
+        {
+          "object": "SimJTAG.o",
+          "id8_sha256": "43a7da584dabd2b5dad7f7f830e3540b99d5971ddc7b4318511d1898b34a4070",
+          "id16_sha256": "43a7da584dabd2b5dad7f7f830e3540b99d5971ddc7b4318511d1898b34a4070",
+          "identical": true
+        },
+        {
+          "object": "mm_dramsim2.o",
+          "id8_sha256": "348a493bf1bea5eabd2bb34b896ed0dfcc410e60e96454e3490065caa28d3e65",
+          "id16_sha256": "fa81cc8b8f18af844a84c6571db3d9cbda36efc264fbf7ac4ab4a7f202b93f88",
+          "identical": false
+        },
+        {
+          "object": "testchip_htif.o",
+          "id8_sha256": "5e5d3ed150cd6f78fd16c35f6bc37e28e6f32c0e83ed5d999d280f1e8d59b150",
+          "id16_sha256": "5e5d3ed150cd6f78fd16c35f6bc37e28e6f32c0e83ed5d999d280f1e8d59b150",
+          "identical": true
+        },
+        {
+          "object": "SimDRAM.o",
+          "id8_sha256": "e77054dd95d6f4ac99ec6c1c399c168e78b1e1ac39bddf7cd3aebe66d9a55b26",
+          "id16_sha256": "cb913ba181fc1f03c4eecc39e05bc497f14a71073a9715cdbfcd71d771b55a31",
+          "identical": false
+        },
+        {
+          "object": "SimTSI.o",
+          "id8_sha256": "50d9c1a048ae962aa1f115f70aa161430623b8b65dabd1ab210a24c75e30cca6",
+          "id16_sha256": "50d9c1a048ae962aa1f115f70aa161430623b8b65dabd1ab210a24c75e30cca6",
+          "identical": true
+        }
+      ],
+      "dramsim_inputs": [
+        {
+          "name": "libdramsim.so",
+          "id8_sha256": "d6f0fd6838fa836d304d90da407b199444b592b6bc9a963e1f30fc67b756c25c",
+          "id16_sha256": "d6f0fd6838fa836d304d90da407b199444b592b6bc9a963e1f30fc67b756c25c",
+          "identical": true
+        },
+        {
+          "name": "Bank.h",
+          "id8_sha256": "f1133addd9a06809c1e0dfaa1ade9c260374e386ed85d92746b241446cb6ac67",
+          "id16_sha256": "f1133addd9a06809c1e0dfaa1ade9c260374e386ed85d92746b241446cb6ac67",
+          "identical": true
+        },
+        {
+          "name": "libdramsim.a",
+          "id8_sha256": "2f548374a684ff7c6364b0bd86267ab8d9e033df516de63e356b1b8376abb954",
+          "id16_sha256": "2f548374a684ff7c6364b0bd86267ab8d9e033df516de63e356b1b8376abb954",
+          "identical": true
+        },
+        {
+          "name": "CommandQueue.h",
+          "id8_sha256": "25285f3af9c4f7022bbabe3c15b8c25a75a187d8c233ee04a387c2e321b9a7da",
+          "id16_sha256": "25285f3af9c4f7022bbabe3c15b8c25a75a187d8c233ee04a387c2e321b9a7da",
+          "identical": true
+        },
+        {
+          "name": "SystemConfiguration.h",
+          "id8_sha256": "7dbab0b97dcc21097b96c626fb340ebcdddfff214afed3c23d2f4010c47073c6",
+          "id16_sha256": "7dbab0b97dcc21097b96c626fb340ebcdddfff214afed3c23d2f4010c47073c6",
+          "identical": true
+        },
+        {
+          "name": "SimulatorObject.h",
+          "id8_sha256": "0d400a4796d7b76b89443661285f1cc63d4a712ff5a1d60fba4be16c12952d10",
+          "id16_sha256": "0d400a4796d7b76b89443661285f1cc63d4a712ff5a1d60fba4be16c12952d10",
+          "identical": true
+        },
+        {
+          "name": "BankState.h",
+          "id8_sha256": "6c13fadf08c7df77b03e6a3bdfa9b68ce7ca4184a50ace975a8a89d5a2ba76bd",
+          "id16_sha256": "6c13fadf08c7df77b03e6a3bdfa9b68ce7ca4184a50ace975a8a89d5a2ba76bd",
+          "identical": true
+        },
+        {
+          "name": "DRAMSim.h",
+          "id8_sha256": "706a02a2a03c36a53dd5763afc8e55b292b355f072fddd1de7624167ba3753c3",
+          "id16_sha256": "706a02a2a03c36a53dd5763afc8e55b292b355f072fddd1de7624167ba3753c3",
+          "identical": true
+        },
+        {
+          "name": "Transaction.h",
+          "id8_sha256": "7245723730357f8326c242de0e0aec43c7a3f36d666100e967ea96062de7ddc4",
+          "id16_sha256": "7245723730357f8326c242de0e0aec43c7a3f36d666100e967ea96062de7ddc4",
+          "identical": true
+        },
+        {
+          "name": "CSVWriter.h",
+          "id8_sha256": "ba1fb1c2f92cd115e5e6867dbedf5a719abe6b2c27eba9bfd1ba6eb7ce84f634",
+          "id16_sha256": "ba1fb1c2f92cd115e5e6867dbedf5a719abe6b2c27eba9bfd1ba6eb7ce84f634",
+          "identical": true
+        },
+        {
+          "name": "ClockDomain.h",
+          "id8_sha256": "0cfd8e1e2911305600b9e87482b83e0915bd9cc8b9126cca3fe512d1b171372d",
+          "id16_sha256": "0cfd8e1e2911305600b9e87482b83e0915bd9cc8b9126cca3fe512d1b171372d",
+          "identical": true
+        },
+        {
+          "name": "PrintMacros.h",
+          "id8_sha256": "3e579f92d29c7d59459aea23f1abbb7078ed5cb1282a11891bc598d07b39201f",
+          "id16_sha256": "3e579f92d29c7d59459aea23f1abbb7078ed5cb1282a11891bc598d07b39201f",
+          "identical": true
+        },
+        {
+          "name": "IniReader.h",
+          "id8_sha256": "b8fc3c4b45008d51129317c1698ddd97db8a244908903525aa808deb79230483",
+          "id16_sha256": "b8fc3c4b45008d51129317c1698ddd97db8a244908903525aa808deb79230483",
+          "identical": true
+        },
+        {
+          "name": "MemorySystem.h",
+          "id8_sha256": "730000fad29a401a3ddf53208c7ac484bb1787c0e8a4605f4f9f9fc5290db59e",
+          "id16_sha256": "730000fad29a401a3ddf53208c7ac484bb1787c0e8a4605f4f9f9fc5290db59e",
+          "identical": true
+        },
+        {
+          "name": "BusPacket.h",
+          "id8_sha256": "eff2f68b6d6418990cabcc47b6f7a61223412b941d9a95969e275cfedc6fa245",
+          "id16_sha256": "eff2f68b6d6418990cabcc47b6f7a61223412b941d9a95969e275cfedc6fa245",
+          "identical": true
+        },
+        {
+          "name": "AddressMapping.h",
+          "id8_sha256": "7d0625d0f943d83acc6acd4e1084044b0766703e49136dc2514003870ab60fca",
+          "id16_sha256": "7d0625d0f943d83acc6acd4e1084044b0766703e49136dc2514003870ab60fca",
+          "identical": true
+        },
+        {
+          "name": "Rank.h",
+          "id8_sha256": "8a916f65fca83b111ce2af3e0e018120107d3ebddacea406afe44e0fd516c52a",
+          "id16_sha256": "8a916f65fca83b111ce2af3e0e018120107d3ebddacea406afe44e0fd516c52a",
+          "identical": true
+        },
+        {
+          "name": "Callback.h",
+          "id8_sha256": "1df8885a0b33918f41e2b93ac9623a06d523fc3a0aa9814849a412f9401f8747",
+          "id16_sha256": "1df8885a0b33918f41e2b93ac9623a06d523fc3a0aa9814849a412f9401f8747",
+          "identical": true
+        },
+        {
+          "name": "MemoryController.h",
+          "id8_sha256": "4c14596090d1c5c7e095681138fe3308eb2cba62881376386f2c4b59c921cf01",
+          "id16_sha256": "4c14596090d1c5c7e095681138fe3308eb2cba62881376386f2c4b59c921cf01",
+          "identical": true
+        },
+        {
+          "name": "MultiChannelMemorySystem.h",
+          "id8_sha256": "91f24ad27ab0846da761eda3c6662173ae0c6dc896c8542b6fd7ae8d82274fbb",
+          "id16_sha256": "91f24ad27ab0846da761eda3c6662173ae0c6dc896c8542b6fd7ae8d82274fbb",
+          "identical": true
+        }
+      ],
+      "memory_model": "mm_magic_t selected because +dramsim is absent",
+      "firmware_recompiled": false,
+      "compiler_flags": "same frozen make flow: O3, timing, threads1"
+    },
+    {
+      "configuration": "B8_RF8_YS2_scaled",
+      "common_runtime_objects": [
+        {
+          "object": "remote_bitbang.o",
+          "id8_sha256": "b66bbb68b217b5df81d8f484e73646b3ba5ddae7acb0a0e9621daf3150ae679b",
+          "id16_sha256": "b66bbb68b217b5df81d8f484e73646b3ba5ddae7acb0a0e9621daf3150ae679b",
+          "identical": true
+        },
+        {
+          "object": "testchip_tsi.o",
+          "id8_sha256": "5707cb2f8da16a2b01c403cf2cdd4467cb5b020dde2cfdf230fcdf3c0c57aa80",
+          "id16_sha256": "5707cb2f8da16a2b01c403cf2cdd4467cb5b020dde2cfdf230fcdf3c0c57aa80",
+          "identical": true
+        },
+        {
+          "object": "uart.o",
+          "id8_sha256": "c05b8db3fba5eb28a290b4f2aca03d8eac37f6cbfdb44cdb656061a8d383223b",
+          "id16_sha256": "c05b8db3fba5eb28a290b4f2aca03d8eac37f6cbfdb44cdb656061a8d383223b",
+          "identical": true
+        },
+        {
+          "object": "mm.o",
+          "id8_sha256": "a53103885e6d7030c4c337a9dd8402670e14d6a5d342c755e0141dacbc1ee7de",
+          "id16_sha256": "662023a3bcae44b11a5f976f525c2e05c332856d34788d77a5334bb9c09e6ee8",
+          "identical": false
+        },
+        {
+          "object": "SimUART.o",
+          "id8_sha256": "57daa772be4fed53513354248ddcf0037ab711f45dfde6f3c615e4bbaff50c58",
+          "id16_sha256": "57daa772be4fed53513354248ddcf0037ab711f45dfde6f3c615e4bbaff50c58",
+          "identical": true
+        },
+        {
+          "object": "SimJTAG.o",
+          "id8_sha256": "43a7da584dabd2b5dad7f7f830e3540b99d5971ddc7b4318511d1898b34a4070",
+          "id16_sha256": "43a7da584dabd2b5dad7f7f830e3540b99d5971ddc7b4318511d1898b34a4070",
+          "identical": true
+        },
+        {
+          "object": "mm_dramsim2.o",
+          "id8_sha256": "db93495f6cb7e03579460459ad7f6adc887eb965d00caee0fa9ef4e420a9b19e",
+          "id16_sha256": "62ebe6cb924f87ec151a794698714231a522c5f75a8d6967ac4db3c30cb70834",
+          "identical": false
+        },
+        {
+          "object": "testchip_htif.o",
+          "id8_sha256": "5e5d3ed150cd6f78fd16c35f6bc37e28e6f32c0e83ed5d999d280f1e8d59b150",
+          "id16_sha256": "5e5d3ed150cd6f78fd16c35f6bc37e28e6f32c0e83ed5d999d280f1e8d59b150",
+          "identical": true
+        },
+        {
+          "object": "SimDRAM.o",
+          "id8_sha256": "061c2b19a6b7151d606ec3eff7f1b55d51574839478b99a9fbbf8b719f1a06ba",
+          "id16_sha256": "34aee433f172cb934488d28f864a23c84eabf6b86ae5629e9cfedce538ec75d4",
+          "identical": false
+        },
+        {
+          "object": "SimTSI.o",
+          "id8_sha256": "50d9c1a048ae962aa1f115f70aa161430623b8b65dabd1ab210a24c75e30cca6",
+          "id16_sha256": "50d9c1a048ae962aa1f115f70aa161430623b8b65dabd1ab210a24c75e30cca6",
+          "identical": true
+        }
+      ],
+      "dramsim_inputs": [
+        {
+          "name": "libdramsim.so",
+          "id8_sha256": "d6f0fd6838fa836d304d90da407b199444b592b6bc9a963e1f30fc67b756c25c",
+          "id16_sha256": "d6f0fd6838fa836d304d90da407b199444b592b6bc9a963e1f30fc67b756c25c",
+          "identical": true
+        },
+        {
+          "name": "Bank.h",
+          "id8_sha256": "f1133addd9a06809c1e0dfaa1ade9c260374e386ed85d92746b241446cb6ac67",
+          "id16_sha256": "f1133addd9a06809c1e0dfaa1ade9c260374e386ed85d92746b241446cb6ac67",
+          "identical": true
+        },
+        {
+          "name": "libdramsim.a",
+          "id8_sha256": "2f548374a684ff7c6364b0bd86267ab8d9e033df516de63e356b1b8376abb954",
+          "id16_sha256": "2f548374a684ff7c6364b0bd86267ab8d9e033df516de63e356b1b8376abb954",
+          "identical": true
+        },
+        {
+          "name": "CommandQueue.h",
+          "id8_sha256": "25285f3af9c4f7022bbabe3c15b8c25a75a187d8c233ee04a387c2e321b9a7da",
+          "id16_sha256": "25285f3af9c4f7022bbabe3c15b8c25a75a187d8c233ee04a387c2e321b9a7da",
+          "identical": true
+        },
+        {
+          "name": "SystemConfiguration.h",
+          "id8_sha256": "7dbab0b97dcc21097b96c626fb340ebcdddfff214afed3c23d2f4010c47073c6",
+          "id16_sha256": "7dbab0b97dcc21097b96c626fb340ebcdddfff214afed3c23d2f4010c47073c6",
+          "identical": true
+        },
+        {
+          "name": "SimulatorObject.h",
+          "id8_sha256": "0d400a4796d7b76b89443661285f1cc63d4a712ff5a1d60fba4be16c12952d10",
+          "id16_sha256": "0d400a4796d7b76b89443661285f1cc63d4a712ff5a1d60fba4be16c12952d10",
+          "identical": true
+        },
+        {
+          "name": "BankState.h",
+          "id8_sha256": "6c13fadf08c7df77b03e6a3bdfa9b68ce7ca4184a50ace975a8a89d5a2ba76bd",
+          "id16_sha256": "6c13fadf08c7df77b03e6a3bdfa9b68ce7ca4184a50ace975a8a89d5a2ba76bd",
+          "identical": true
+        },
+        {
+          "name": "DRAMSim.h",
+          "id8_sha256": "706a02a2a03c36a53dd5763afc8e55b292b355f072fddd1de7624167ba3753c3",
+          "id16_sha256": "706a02a2a03c36a53dd5763afc8e55b292b355f072fddd1de7624167ba3753c3",
+          "identical": true
+        },
+        {
+          "name": "Transaction.h",
+          "id8_sha256": "7245723730357f8326c242de0e0aec43c7a3f36d666100e967ea96062de7ddc4",
+          "id16_sha256": "7245723730357f8326c242de0e0aec43c7a3f36d666100e967ea96062de7ddc4",
+          "identical": true
+        },
+        {
+          "name": "CSVWriter.h",
+          "id8_sha256": "ba1fb1c2f92cd115e5e6867dbedf5a719abe6b2c27eba9bfd1ba6eb7ce84f634",
+          "id16_sha256": "ba1fb1c2f92cd115e5e6867dbedf5a719abe6b2c27eba9bfd1ba6eb7ce84f634",
+          "identical": true
+        },
+        {
+          "name": "ClockDomain.h",
+          "id8_sha256": "0cfd8e1e2911305600b9e87482b83e0915bd9cc8b9126cca3fe512d1b171372d",
+          "id16_sha256": "0cfd8e1e2911305600b9e87482b83e0915bd9cc8b9126cca3fe512d1b171372d",
+          "identical": true
+        },
+        {
+          "name": "PrintMacros.h",
+          "id8_sha256": "3e579f92d29c7d59459aea23f1abbb7078ed5cb1282a11891bc598d07b39201f",
+          "id16_sha256": "3e579f92d29c7d59459aea23f1abbb7078ed5cb1282a11891bc598d07b39201f",
+          "identical": true
+        },
+        {
+          "name": "IniReader.h",
+          "id8_sha256": "b8fc3c4b45008d51129317c1698ddd97db8a244908903525aa808deb79230483",
+          "id16_sha256": "b8fc3c4b45008d51129317c1698ddd97db8a244908903525aa808deb79230483",
+          "identical": true
+        },
+        {
+          "name": "MemorySystem.h",
+          "id8_sha256": "730000fad29a401a3ddf53208c7ac484bb1787c0e8a4605f4f9f9fc5290db59e",
+          "id16_sha256": "730000fad29a401a3ddf53208c7ac484bb1787c0e8a4605f4f9f9fc5290db59e",
+          "identical": true
+        },
+        {
+          "name": "BusPacket.h",
+          "id8_sha256": "eff2f68b6d6418990cabcc47b6f7a61223412b941d9a95969e275cfedc6fa245",
+          "id16_sha256": "eff2f68b6d6418990cabcc47b6f7a61223412b941d9a95969e275cfedc6fa245",
+          "identical": true
+        },
+        {
+          "name": "AddressMapping.h",
+          "id8_sha256": "7d0625d0f943d83acc6acd4e1084044b0766703e49136dc2514003870ab60fca",
+          "id16_sha256": "7d0625d0f943d83acc6acd4e1084044b0766703e49136dc2514003870ab60fca",
+          "identical": true
+        },
+        {
+          "name": "Rank.h",
+          "id8_sha256": "8a916f65fca83b111ce2af3e0e018120107d3ebddacea406afe44e0fd516c52a",
+          "id16_sha256": "8a916f65fca83b111ce2af3e0e018120107d3ebddacea406afe44e0fd516c52a",
+          "identical": true
+        },
+        {
+          "name": "Callback.h",
+          "id8_sha256": "1df8885a0b33918f41e2b93ac9623a06d523fc3a0aa9814849a412f9401f8747",
+          "id16_sha256": "1df8885a0b33918f41e2b93ac9623a06d523fc3a0aa9814849a412f9401f8747",
+          "identical": true
+        },
+        {
+          "name": "MemoryController.h",
+          "id8_sha256": "4c14596090d1c5c7e095681138fe3308eb2cba62881376386f2c4b59c921cf01",
+          "id16_sha256": "4c14596090d1c5c7e095681138fe3308eb2cba62881376386f2c4b59c921cf01",
+          "identical": true
+        },
+        {
+          "name": "MultiChannelMemorySystem.h",
+          "id8_sha256": "91f24ad27ab0846da761eda3c6662173ae0c6dc896c8542b6fd7ae8d82274fbb",
+          "id16_sha256": "91f24ad27ab0846da761eda3c6662173ae0c6dc896c8542b6fd7ae8d82274fbb",
+          "identical": true
+        }
+      ],
+      "memory_model": "mm_magic_t selected because +dramsim is absent",
+      "firmware_recompiled": false,
+      "compiler_flags": "same frozen make flow: O3, timing, threads1"
+    }
+  ],
+  "unavoidable_differences": [
+    "DMA source-ID width and derived queues/storage",
+    "configuration class names and generated RTL/model hashes",
+    "read-only DMA observation bind/callback; production datapath untouched",
+    "build paths and metadata"
+  ]
+}

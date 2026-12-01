@@ -1,0 +1,50 @@
+--- archived ID8 context
++++ prepared ID16 context
+@@ -8,12 +8,12 @@
+ "auto_tl_out_a_ready" -> Input(Bool()),
+ "auto_tl_out_a_valid" -> Output(Bool()),
+ "auto_tl_out_a_bits_opcode" -> Output(UInt(3.W)),
+-"auto_tl_out_a_bits_source" -> Output(UInt(3.W)),
++"auto_tl_out_a_bits_source" -> Output(UInt(4.W)),
+ "auto_tl_out_a_bits_address" -> Output(UInt(32.W)),
+ "auto_tl_out_a_bits_mask" -> Output(UInt(8.W)),
+ "auto_tl_out_a_bits_data" -> Output(UInt(64.W)),
+ "auto_tl_out_d_valid" -> Input(Bool()),
+-"auto_tl_out_d_bits_source" -> Input(UInt(3.W)),
++"auto_tl_out_d_bits_source" -> Input(UInt(4.W)),
+ "auto_tl_out_d_bits_data" -> Input(UInt(64.W)),
+ "io_cmd_ready" -> Output(Bool()),
+ "io_cmd_valid" -> Input(Bool()),
+@@ -228,7 +228,7 @@
+   when(cmdValid && !u("io_cmd_ready").asBool){commandStalls:=commandStalls+1.U}
+   // Registered 8-entry request FIFO. Enqueue exactly on A.valid && A.ready;
+   // output ownership survives all random stalls; byte masks apply before ack.
+-  class Request extends Bundle {val opcode=UInt(3.W);val source=UInt(3.W);val address=UInt(32.W);val mask=UInt(8.W);val data=UInt(64.W)}
++  class Request extends Bundle {val opcode=UInt(3.W);val source=UInt(4.W);val address=UInt(32.W);val mask=UInt(8.W);val data=UInt(64.W)}
+   val requests=Reg(Vec(8,new Request));val wr=RegInit(0.U(3.W));val rd=RegInit(0.U(3.W));val count=RegInit(0.U(4.W))
+   val aGate=RegNext(rng(8,6)=/=0.U,false.B)
+   val aReady=initialized && count<8.U && aGate
+@@ -263,7 +263,7 @@
+   }
+   when(pop){current:=requests(rd);rd:=rd+1.U;memoryState:=1.U}
+   when(push=/=pop){count:=Mux(push,count+1.U,count-1.U)}
+-  val dValid=RegInit(false.B);val dSource=Reg(UInt(3.W));val dData=Reg(UInt(64.W))
++  val dValid=RegInit(false.B);val dSource=Reg(UInt(4.W));val dData=Reg(UInt(64.W))
+   dValid:=false.B // This pruned TL interface's D.ready is structurally constant 1.
+   when(memoryState===1.U){
+     val mask=Cat((0 until 8).reverse.map(i=>Fill(8,current.mask(i))))
+@@ -276,11 +276,11 @@
+   val memoryStalls=RegInit(0.U(32.W));io.memoryStalls:=memoryStalls
+   when(u("auto_tl_out_a_valid").asBool && !aReady){memoryStalls:=memoryStalls+1.U}
+   when(memWriteEnable){backing.write(memWriteAddr,memWriteData)}
+-  val inflight=RegInit(0.U(8.W))
++  val inflight=RegInit(0.U(16.W))
+   when(push){assert(!inflight(u("auto_tl_out_a_bits_source")))}
+   // A source cannot be reused before the registered D beat is delivered.
+-  val addMask=Mux(push,1.U(8.W)<<u("auto_tl_out_a_bits_source"),0.U)
+-  val delMask=Mux(dValid,1.U(8.W)<<dSource,0.U)
++  val addMask=Mux(push,1.U(16.W)<<u("auto_tl_out_a_bits_source"),0.U)
++  val delMask=Mux(dValid,1.U(16.W)<<dSource,0.U)
+   inflight:=(inflight|addMask)& ~delMask
+   val stalled=RegNext(cmdValid && !u("io_cmd_ready").asBool,false.B)
+   val priorCommand=RegNext(Cat(cmdFunct,cmdRs1,cmdRs2,cmdRd))
