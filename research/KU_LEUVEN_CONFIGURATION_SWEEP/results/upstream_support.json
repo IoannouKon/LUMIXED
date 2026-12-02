@@ -1,0 +1,63 @@
+{
+  "revision": "d88efb3eb2e80b254d9523f3766eb67207ab6c7a",
+  "configurations": [
+    {
+      "mu": 2,
+      "L": 4,
+      "J": 2,
+      "terms_per_cycle": 16,
+      "static_support": true,
+      "key_bits": 4,
+      "table_entries_per_lut": 4,
+      "scheduled_cases": 10
+    },
+    {
+      "mu": 4,
+      "L": 2,
+      "J": 2,
+      "terms_per_cycle": 16,
+      "static_support": true,
+      "key_bits": 7,
+      "table_entries_per_lut": 40,
+      "scheduled_cases": 10
+    },
+    {
+      "mu": 4,
+      "L": 1,
+      "J": 4,
+      "terms_per_cycle": 16,
+      "static_support": true,
+      "key_bits": 7,
+      "table_entries_per_lut": 40,
+      "scheduled_cases": 10
+    },
+    {
+      "mu": 4,
+      "L": 4,
+      "J": 2,
+      "terms_per_cycle": 32,
+      "static_support": true,
+      "key_bits": 7,
+      "table_entries_per_lut": 40,
+      "scheduled_cases": 10
+    },
+    {
+      "mu": 4,
+      "L": 2,
+      "J": 4,
+      "terms_per_cycle": 32,
+      "static_support": true,
+      "key_bits": 7,
+      "table_entries_per_lut": 40,
+      "scheduled_cases": 10
+    }
+  ],
+  "unsupported_static": [],
+  "evidence": [
+    "MatMulTop accepts positive groupSize and L/J bounded by N_key/M_key",
+    "MatMulController accepts these L/J values; physical tile32 divisible by J",
+    "LUTGenCombV1MuAll implements both mu2 and mu>=3 without arithmetic edits",
+    "LUTGenUtil derives key widths: mu2=4, mu4=7; zero index 4/40"
+  ],
+  "acceptance_gate": "Elaboration, exhaustive packing/HDL smoke and baseline-cycle cross-check required before accepting projected workload cycles"
+}

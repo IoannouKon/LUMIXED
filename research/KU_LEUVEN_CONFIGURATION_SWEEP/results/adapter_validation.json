@@ -1,0 +1,7 @@
+{
+  "cases": 24,
+  "zero_bit_mismatches": true,
+  "mu2_baseline_cycle_crosschecks": 4,
+  "key_patterns": "all 9/81 sign-index codes exercised; INT8 extrema and zero/tail fixtures",
+  "unchanged_measurement_boundaries": true
+}

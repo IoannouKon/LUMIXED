@@ -1,0 +1,17 @@
+{
+  "accepted_projection_cases": 50,
+  "bit_mismatches": 0,
+  "adapter_checks": {
+    "cases": 24,
+    "zero_bit_mismatches": true,
+    "mu2_baseline_cycle_crosschecks": 4,
+    "key_patterns": "all 9/81 sign-index codes exercised; INT8 extrema and zero/tail fixtures",
+    "unchanged_measurement_boundaries": true
+  },
+  "production_RTL_unchanged": true,
+  "upstream_RTL_unchanged": true,
+  "baseline_evidence_unchanged": true,
+  "raw_artifacts_local": true,
+  "compact_bytes_before_review": 457376,
+  "Vivado": false
+}

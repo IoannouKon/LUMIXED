@@ -1,0 +1,44 @@
+[
+  {
+    "r": 1,
+    "terms": 16,
+    "best_cycles": 27912192,
+    "tied_configurations": [
+      "ku2",
+      "mu2-L4-J2",
+      "mu4-L2-J2",
+      "mu4-L1-J4"
+    ]
+  },
+  {
+    "r": 1,
+    "terms": 32,
+    "best_cycles": 14149632,
+    "tied_configurations": [
+      "ku4",
+      "mu4-L4-J2",
+      "mu4-L2-J4"
+    ]
+  },
+  {
+    "r": 4,
+    "terms": 16,
+    "best_cycles": 111648768,
+    "tied_configurations": [
+      "ku2",
+      "mu2-L4-J2",
+      "mu4-L2-J2",
+      "mu4-L1-J4"
+    ]
+  },
+  {
+    "r": 4,
+    "terms": 32,
+    "best_cycles": 56598528,
+    "tied_configurations": [
+      "ku4",
+      "mu4-L4-J2",
+      "mu4-L2-J4"
+    ]
+  }
+]

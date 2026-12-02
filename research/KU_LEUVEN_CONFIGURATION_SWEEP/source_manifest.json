@@ -1,0 +1,65 @@
+{
+  "parent_commit": "6ace1ce03aa2b4bd706e36f25d39a846632e1c32",
+  "upstream_revision": "d88efb3eb2e80b254d9523f3766eb67207ab6c7a",
+  "fp_dependency_revision": "3bfc89bc5dfa8a9d958266d7a772c5d84c264018",
+  "upstream_scala_sha256": {
+    "src/main/scala/ternarylut/EmitVerilog.scala": "80e436ef4a56c0c33f171b3262d2a84902d03fb2b8bd2d1554ec9a66dab01197",
+    "src/main/scala/ternarylut/matmul/MatMulDatapathSplittedFP.scala": "f889c77a3f537ad6ca24c03a1d6d1dbc2e81e180e34d8924ed2f6b968b4abda8",
+    "src/main/scala/ternarylut/matmul/MatMulMux.scala": "f176b6ec5914b80cdf304a0166d0733d1435d57d1725882d6319ef37fe1f398c",
+    "src/main/scala/ternarylut/matmul/MatMulStates.scala": "0c85727d66fec000d9a544aed7b789af143e87106ce53a954e04c133a51a0e51",
+    "src/main/scala/ternarylut/matmul/MatMulControllerFP.scala": "b8dd44974100726edd990fb40940a31fbf0a6e5a9f8603c3325c07fae713bc9b",
+    "src/main/scala/ternarylut/matmul/MatMulTop.scala": "251740f987f4e92b784bf0c7693e9b9cf844b6a60b53414aef5034407fe6e165",
+    "src/main/scala/ternarylut/matmul/MatMulMuxFP.scala": "cb9cf5b09f90ced33f132a8788a8f3fce2e12c256f5f579967009fbb89cf1ad9",
+    "src/main/scala/ternarylut/matmul/MatMulController.scala": "667f0b7b887ec507184105c6bc09e1f2459b5b9ab9b4790ff9abc576b2170a57",
+    "src/main/scala/ternarylut/matmul/MatMulTopFP.scala": "9458a25e506d8fe5c484b2957eee2ac8c72291ae4bce162a3bdaea8b5c72384b",
+    "src/main/scala/ternarylut/matmul/MatMulDatapathSplitted.scala": "b365553700580df2e9a3e66fca0aec10de4d3ceb8c04e8d766fe1f4578d7e17a",
+    "src/main/scala/ternarylut/matmul/TopMM.scala": "257c521c9e6cdacef6e5a3fb9d1ac6d261745b91c757516c6348b0f33650611c",
+    "src/main/scala/ternarylut/lutgen/LUTGenUtil.scala": "f3ad5904a8d0c3a5a0ecaa12383719a80a2bd6c452a612390eb88f4888fb8c61",
+    "src/main/scala/ternarylut/lutgen/LUTGenPipelined.scala": "4f884e0d5b9d6c6a15a5e7cacedab5fef32bc1a30cae97e069f221398717c1f0",
+    "src/main/scala/ternarylut/lutgen/TernaryTruthTable.scala": "b5c297dfe80a5a384a4a5e6f4f20ac403637f3107ecf30c5d318fe9d893bfa54",
+    "src/main/scala/ternarylut/lutgen/LUTGenComb.scala": "213805770385ed666cba9990a89d36f459a9d07e6c3e5248eb23a20bf6ae4c10",
+    "src/test/scala/ternarylut/matmul/TopTesterINT.scala": "dfa384ee6511ce941af139228c3c85a143132afe8ba8c39ceeb115fe87fd449f",
+    "src/test/scala/ternarylut/matmul/TopTesterFP.scala": "1d6fa83fa72412cf0bd3ed607a4d7e8b859996f202aca9316831f36cc70d4a04",
+    "src/test/scala/ternarylut/matmul/MatmulUtil.scala": "e41deeac872a705fd3fa487a0ed60cc9552ad06995b732f540e169e4117f2a15",
+    "src/test/scala/ternarylut/lutgen/LutGenTester.scala": "15868031f3a2e2b1f76017a200edbe99bac5d70c36c311c78b5c67d2c435be86"
+  },
+  "production_lumixed_sha256": {
+    "ActivationAddressCounter.scala": "eb29f55bb0ac867b99f918372f96edb914638a804358dc8e15913629a8b84712",
+    "ChunkInfoModules.scala": "c3852632caa0134eae791366db4587ab260b9c2c3212fc432c6390d8fbff1c0b",
+    "Config.scala": "4b1b716b95671a864c2e142a566d141dbc025236498b1b55edbcd2d70fa2d755",
+    "DMA.scala": "0e869e24d3e25b43f105846cf896ffd9b59997012f692ee1441856a30e721a60",
+    "ExactScaleMultiplier.scala": "2fe1f0674a21ddc5ecffe790f190e390778411d2a317e721dc22698ec2eb7122",
+    "FP16.scala": "dc012ce0ec9c74fa44b73428228d8af91925e7cf1eb8bb2ea0a032be3098d0e3",
+    "GroupScaleEngine.scala": "8ce199ac06931cdad4f4d24f464fe2b01f87a5adcfbe6886731945d46655b2de",
+    "LUMIXEDTopHelpers.scala": "c61c3e500754182b556ddbd4eadb145270e3c3a06d5bb33d44e009c446f90634",
+    "LUMIXED_Top.scala": "edffd2977349764c2a521e9eacffe4e6f60b6e940fee3c61fc536c70c9d8c002",
+    "OutputAccumulator.scala": "570e429ddc85d123d06507eecf3af489d3ca664327d384afef1b6577d89035cb",
+    "Product_Generator.scala": "3608d89c8f15b09e21cbf0485f07d3ac5f8432fe26a6344bffa074bda07f6931",
+    "SignExtractor.scala": "f5da3a43b182829927758cfad335fc218a74989953ae9d60c05deb4217a2e8e6",
+    "ZeroWeightSelector.scala": "d3f8be9d5a92193654a46ec60623d0eb1686ba5b88f905ce225e08ed5f5cccd8"
+  },
+  "verilator": "Verilator 5.022 2024-02-24 rev conda-forge build 1",
+  "baseline_results_sha256": {
+    "research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv": "6db4c57813b41b1569edf775ff5546327481668157e57b5f070061341b2f8680",
+    "research/KU_LEUVEN_MATCHED_BENCHMARK/results/provenance.json": "4abc989b6be5ec3968028e43c571cf372903fd18b7b23df3848d399a15062adb",
+    "research/KU_LEUVEN_R1_OPTIMIZATION/results/projection_cycles.csv": "6cf004a5cd5d8d97224b4f4ba42c39de10e08e0df77349fbb312134f984957fd",
+    "research/KU_LEUVEN_R1_OPTIMIZATION/results/validation.json": "09ffd0968a4082246911487a4b50d01b160b56e0b8e39634c3ceeec91b601276"
+  },
+  "harness_sha256": {
+    "tools/EmitKUSweep.scala": "41975998acf31040374fa83a792cba2995ea482ec630158a0d158542618e643e",
+    "tools/ku_sweep_driver.cpp": "53bd454aea0e7919b489687cd3e59f6b42b1712319be084ca9f7a6b648672904",
+    "tools/bench_io.hpp": "5d44a2256b3b96bd24b51fcbc3d5e037ec6c768dbfe4a6ec95038e2a53eb4c3e",
+    "sweep.py": "3499dc2e56fb6a3cf0c99699e86340224f292a2dda77d7453499829671d0d0e5",
+    "resume.sh": "bdcd759769fd1f0dcc24d316d16566ba6cc3998f3b91db34739b25481261c860",
+    "launch.py": "1a3470f5042265a7aaf93ea6b7cd6d5f5e79dfed6d7ba0ded731b1ee2317b8bd"
+  },
+  "upstream_arithmetic_modified": false,
+  "measurement": "Same reset/start/done/readout native-interface boundaries as previous KU benchmark; physical output tile32; row/column tiling unchanged",
+  "configuration_changes": "mu,L,J and benchmark-only activation/key port packing; INT8 ternary INT32; immutable weights and logical inputs",
+  "tools": {
+    "scala": "2.13.14",
+    "chisel": "6.4.0",
+    "firtool": "1.62.0"
+  },
+  "Vivado": false
+}

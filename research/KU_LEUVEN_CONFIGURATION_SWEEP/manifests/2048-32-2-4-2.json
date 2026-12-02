@@ -1,0 +1,12 @@
+{
+  "k": 2048,
+  "physical_n": 32,
+  "mu": 2,
+  "L": 4,
+  "J": 2,
+  "rtl_sha256": {
+    "KUSweep.sv": "7c4d649d020f0c3844ceed7158ff4932a3c34a05969e117ec600c2159bb87b2e"
+  },
+  "upstream_revision": "d88efb3eb2e80b254d9523f3766eb67207ab6c7a",
+  "wrapper_sha256": "41975998acf31040374fa83a792cba2995ea482ec630158a0d158542618e643e"
+}

@@ -1,0 +1,2231 @@
+{
+  "local_root": "/home/kioannou/ku-configuration-sweep-build",
+  "files": [
+    {
+      "path": "cases/adapter/mu2-L4-J2-adapter-balanced-R4-balanced.json",
+      "bytes": 1469,
+      "sha256": "5f391e5b6e7441f793d0fabd99ce1bfba698facc08021728cb5cbb37d3ec2406"
+    },
+    {
+      "path": "cases/adapter/mu2-L4-J2-adapter-exhaustive-R1-exhaustive.json",
+      "bytes": 1466,
+      "sha256": "1cfc96b738ea5e67c970fa8c73d2b79f2de3e1ea94a740b2a55450160e617d9d"
+    },
+    {
+      "path": "cases/adapter/mu2-L4-J2-adapter-exhaustive-R4-exhaustive.json",
+      "bytes": 1473,
+      "sha256": "176494841172df35d3cee2f9176e7cf8cf66094239af95bebd4919855a35d895"
+    },
+    {
+      "path": "cases/adapter/mu2-L4-J2-adapter-zero-R1-zeros.json",
+      "bytes": 1442,
+      "sha256": "0c10453a477d0e73c2f62b9c75ceb1b9c5a2ecc716a2c5b5a9cda1cd573f1024"
+    },
+    {
+      "path": "cases/adapter/mu4-L1-J4-adapter-balanced-R4-balanced.json",
+      "bytes": 1458,
+      "sha256": "d15af17b9f5f47401289fe3ff53e732e243dc4417915911add0fad6fe6dbfac9"
+    },
+    {
+      "path": "cases/adapter/mu4-L1-J4-adapter-exhaustive-R1-exhaustive.json",
+      "bytes": 1475,
+      "sha256": "3b688b20f77a666c6f58b0ef174d361665e8b1eec2a2868f22c105cc23416cb3"
+    },
+    {
+      "path": "cases/adapter/mu4-L1-J4-adapter-exhaustive-R4-exhaustive.json",
+      "bytes": 1479,
+      "sha256": "7c13424dac5bf772270f20af56d0c52e29fbf4addc2ea019f3b79a527e2957b5"
+    },
+    {
+      "path": "cases/adapter/mu4-L1-J4-adapter-zero-R1-zeros.json",
+      "bytes": 1454,
+      "sha256": "c84e313160067d7603edd4fcc7d75a3a7db829d87ab6be04622f4e2066ae6ee8"
+    },
+    {
+      "path": "cases/adapter/mu4-L2-J2-adapter-balanced-R4-balanced.json",
+      "bytes": 1469,
+      "sha256": "a1eaabf305ce7de754d3586473323e65c82d3f47e1dd06253c907985997d35fe"
+    },
+    {
+      "path": "cases/adapter/mu4-L2-J2-adapter-exhaustive-R1-exhaustive.json",
+      "bytes": 1477,
+      "sha256": "5e996e304cab7d569d673af46e4864095649077f0f34387d884a4edfa53378a9"
+    },
+    {
+      "path": "cases/adapter/mu4-L2-J2-adapter-exhaustive-R4-exhaustive.json",
+      "bytes": 1481,
+      "sha256": "9277af9828a67453ba69a6bd4ec109ecf786f5b91dfbf7b93aec025b1acc8724"
+    },
+    {
+      "path": "cases/adapter/mu4-L2-J2-adapter-zero-R1-zeros.json",
+      "bytes": 1442,
+      "sha256": "65bacb47ae2aac4307e933f7e0d472526d97b205bf90979e47fce3ef22b18435"
+    },
+    {
+      "path": "cases/adapter/mu4-L2-J4-adapter-balanced-R4-balanced.json",
+      "bytes": 1460,
+      "sha256": "513075ef45b9faa5d9c3f741de9f5943fcbb7b3038272e322bc12b1e8c9afaf4"
+    },
+    {
+      "path": "cases/adapter/mu4-L2-J4-adapter-exhaustive-R1-exhaustive.json",
+      "bytes": 1474,
+      "sha256": "073446ac538a5d5439e37e7633d5ce64596fe1dee3e97d29fa0f5788677da874"
+    },
+    {
+      "path": "cases/adapter/mu4-L2-J4-adapter-exhaustive-R4-exhaustive.json",
+      "bytes": 1480,
+      "sha256": "13e7b9f46f464a0c23c20f7e4923934b36c2543c52cf93077e60ad3f95c1f6e9"
+    },
+    {
+      "path": "cases/adapter/mu4-L2-J4-adapter-zero-R1-zeros.json",
+      "bytes": 1431,
+      "sha256": "0a2e0ea8b532380397931287ef4a1db06fded88828e6e177ecc00583a9ec2f3d"
+    },
+    {
+      "path": "cases/adapter/mu4-L4-J2-adapter-balanced-R4-balanced.json",
+      "bytes": 1459,
+      "sha256": "eaf12046d46dd20f33296cad3c88c16a632731d55d81e10a4a8cac27e59f17fc"
+    },
+    {
+      "path": "cases/adapter/mu4-L4-J2-adapter-exhaustive-R1-exhaustive.json",
+      "bytes": 1476,
+      "sha256": "0d0c54a73cd9136ce9f31a839757a44fce42c8911a70b9c1d744f5a866807fb8"
+    },
+    {
+      "path": "cases/adapter/mu4-L4-J2-adapter-exhaustive-R4-exhaustive.json",
+      "bytes": 1480,
+      "sha256": "401a0c1f0e791c4460aa1f6a5ddcd9c25b21cf8fc8f6fc4a1414522458fa97c7"
+    },
+    {
+      "path": "cases/adapter/mu4-L4-J2-adapter-zero-R1-zeros.json",
+      "bytes": 1442,
+      "sha256": "4dcb0a9f05f279416fa2d9300456eb88f21e3c2adbc7f90505a974eb19b9d2c7"
+    },
+    {
+      "path": "cases/adapter-crosscheck/mu2-L2-J4-KV-R1-balanced.json",
+      "bytes": 1483,
+      "sha256": "4452e89845bf34922be3969a82397bbb89155b279d51a451729732148b0ac03b"
+    },
+    {
+      "path": "cases/adapter-crosscheck/mu2-L2-J4-KV-R4-balanced.json",
+      "bytes": 1490,
+      "sha256": "a0ebf2848a23384e6def6373f4a43a2221cbf77a1295965d9e27da0795fba005"
+    },
+    {
+      "path": "cases/adapter-crosscheck/mu2-L4-J4-KV-R1-balanced.json",
+      "bytes": 1484,
+      "sha256": "67aee8721e278db33d1f5347a4615f2f7412584d91ff50cd32b1f481cd040c13"
+    },
+    {
+      "path": "cases/adapter-crosscheck/mu2-L4-J4-KV-R4-balanced.json",
+      "bytes": 1491,
+      "sha256": "8b2d76f5fe781603171d6bc8b9e3761663709f1b3f493dda0057d8b7710e0779"
+    },
+    {
+      "path": "cases/projection/mu2-L4-J2-Down-R1-balanced.json",
+      "bytes": 1491,
+      "sha256": "c553300ab9428fe69c7c56a5de54247d6faad30e02af7acc906a8b0b5f6f83b2"
+    },
+    {
+      "path": "cases/projection/mu2-L4-J2-Down-R4-balanced.json",
+      "bytes": 1496,
+      "sha256": "e4fbab8f12f6128348e990a76eb32c323efc63c62c1c62faf50dfe93413f49ed"
+    },
+    {
+      "path": "cases/projection/mu2-L4-J2-GateUp-R1-balanced.json",
+      "bytes": 1493,
+      "sha256": "ee51bdba642f28d3c4f963e0ce65422b2a886a7d2eb12524e5339d8ef9547bbd"
+    },
+    {
+      "path": "cases/projection/mu2-L4-J2-GateUp-R4-balanced.json",
+      "bytes": 1498,
+      "sha256": "87ec27cd51ae7a967b19c09d44e2076b29cd15c891c5f208a3a5777cfbe9d028"
+    },
+    {
+      "path": "cases/projection/mu2-L4-J2-KV-R1-balanced.json",
+      "bytes": 1483,
+      "sha256": "5f026cda5e9a97fcab3f6c796ead24c2d22d33544f79492cbf4a4fa51b69bfac"
+    },
+    {
+      "path": "cases/projection/mu2-L4-J2-KV-R4-balanced.json",
+      "bytes": 1490,
+      "sha256": "9164d678f72f995223bb0d7065ba7b23a4b34aac419b8297ddf086b68337e674"
+    },
+    {
+      "path": "cases/projection/mu2-L4-J2-O-R1-balanced.json",
+      "bytes": 1487,
+      "sha256": "c634ba3ccbc05a19140d4ce6b609b61a00caee32e492bc69b596071200656f71"
+    },
+    {
+      "path": "cases/projection/mu2-L4-J2-O-R4-balanced.json",
+      "bytes": 1491,
+      "sha256": "76dd09797b0f4e5ec60f9c0991270ad527300f5b1a2dcc4ad3389ba0b8a931a4"
+    },
+    {
+      "path": "cases/projection/mu2-L4-J2-Q-R1-balanced.json",
+      "bytes": 1487,
+      "sha256": "25c6a39737b33a2ab014bfb35a8807cc8e73b56577c2c37e43cb387eb272b541"
+    },
+    {
+      "path": "cases/projection/mu2-L4-J2-Q-R4-balanced.json",
+      "bytes": 1490,
+      "sha256": "b823eda010ca8aa774e383b2de99264cafac28ce6c01a02088410cab0dff7e28"
+    },
+    {
+      "path": "cases/projection/mu4-L1-J4-Down-R1-balanced.json",
+      "bytes": 1490,
+      "sha256": "be8d448274e57737df6570603248248ebf9bb543bf0d9ab8cc068849a9e1f261"
+    },
+    {
+      "path": "cases/projection/mu4-L1-J4-Down-R4-balanced.json",
+      "bytes": 1496,
+      "sha256": "8e941a6631d9e1a22b3a0cb681d2197f6a1cdb1e952e0ff2c16113424a6562b3"
+    },
+    {
+      "path": "cases/projection/mu4-L1-J4-GateUp-R1-balanced.json",
+      "bytes": 1492,
+      "sha256": "ed82b1133b546e9eeffe7a4913214274ee39f14819acfc5b3f75730cb7c2e1d1"
+    },
+    {
+      "path": "cases/projection/mu4-L1-J4-GateUp-R4-balanced.json",
+      "bytes": 1498,
+      "sha256": "2bad8d16bc95577049d79f573872ac0407d12371c9a6d46c60a72130cbc12404"
+    },
+    {
+      "path": "cases/projection/mu4-L1-J4-KV-R1-balanced.json",
+      "bytes": 1483,
+      "sha256": "961eb9d6b25e4f1a04a351b2023d2708acfa1466d31604e6ed8e44eee831f064"
+    },
+    {
+      "path": "cases/projection/mu4-L1-J4-KV-R4-balanced.json",
+      "bytes": 1490,
+      "sha256": "6a4d84e953b7d2a91c5273f60ad2fd83f3e6cf65585e7debc57c2a15e77f91e1"
+    },
+    {
+      "path": "cases/projection/mu4-L1-J4-O-R1-balanced.json",
+      "bytes": 1487,
+      "sha256": "c5ab923f3c18c57c13c0c34d5eb19eb8216fcd8b646e4eaf71408cfbf51d0f2e"
+    },
+    {
+      "path": "cases/projection/mu4-L1-J4-O-R4-balanced.json",
+      "bytes": 1491,
+      "sha256": "dff16de7aa2ebe208c4ac06083ce5fd0dfb61561c4fb3d7e413c6c9e6757c40f"
+    },
+    {
+      "path": "cases/projection/mu4-L1-J4-Q-R1-balanced.json",
+      "bytes": 1487,
+      "sha256": "8898e3d17176223029a40094eec9e060515d6cfd33d252daa444c89bc28b45bb"
+    },
+    {
+      "path": "cases/projection/mu4-L1-J4-Q-R4-balanced.json",
+      "bytes": 1490,
+      "sha256": "d5ff59f0ebe6e6b2595849a3fce059e5a36c0b6767c95ff98084a55e09f1d9e0"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J2-Down-R1-balanced.json",
+      "bytes": 1491,
+      "sha256": "1434cf2b82857dfb0bf31ee7931b2f4fc8dba385e7943b8183095936969ea2b9"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J2-Down-R4-balanced.json",
+      "bytes": 1496,
+      "sha256": "ee7286f108865e91a1608ac19ecd3e19b7a7c6fb0077570fd75f4625a34771b1"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J2-GateUp-R1-balanced.json",
+      "bytes": 1493,
+      "sha256": "2bd1f2832163357895429a308cb2b21e9377262166eab838f30c26aa6092b15f"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J2-GateUp-R4-balanced.json",
+      "bytes": 1498,
+      "sha256": "c0e86f6de9d5843fccb02bc6848aa2654082baeac54100818d496085df8bb45e"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J2-KV-R1-balanced.json",
+      "bytes": 1483,
+      "sha256": "3b2c3681f118e65e6458d482cf9f3005dc4af84ab0c6a64688ffb9072f9229ae"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J2-KV-R4-balanced.json",
+      "bytes": 1490,
+      "sha256": "084b62062242565ec314d46f9822be3979266de95ac84755ae82a3bb5d4f916a"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J2-O-R1-balanced.json",
+      "bytes": 1487,
+      "sha256": "3f797608d9453f681a612152274a409285c975b4f2f71137d291bc3a0ecb0668"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J2-O-R4-balanced.json",
+      "bytes": 1491,
+      "sha256": "8c03b88c856785afc032c70d342728a0f8d14e6e0fbe4e7007c0450434e7ab87"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J2-Q-R1-balanced.json",
+      "bytes": 1487,
+      "sha256": "a47b008e715bf75c0fe1d423b0893f36c43ca0f1f0cc7edd1b8b7c5c5ff5a3b4"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J2-Q-R4-balanced.json",
+      "bytes": 1490,
+      "sha256": "bf23b4e2e709b24013edcd008e89197aa70817a526ad688621e61d95fa77a920"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J4-Down-R1-balanced.json",
+      "bytes": 1487,
+      "sha256": "cff5a17da6c4cbc4a20bb78848c1540d288e311dceaa4fa084a7adb810089827"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J4-Down-R4-balanced.json",
+      "bytes": 1496,
+      "sha256": "6c64978f329b3a3c7d0e75b0c5a73b77b7bda831d927df35f3683df1bcd93c59"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J4-GateUp-R1-balanced.json",
+      "bytes": 1491,
+      "sha256": "cda05b10ff92fb4214bb79cc6b8fb84c9baf9ab77a6f74c5dcbe12d556f5ecf4"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J4-GateUp-R4-balanced.json",
+      "bytes": 1499,
+      "sha256": "eef07739f604d94cbe6da4d33d382f527a8663050938caa6d56bc6f3a3bc2f54"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J4-KV-R1-balanced.json",
+      "bytes": 1484,
+      "sha256": "8a19dbb19fb110322467076c1c56a4f8cbf24bb1e30ff5ec15d62e8740e2c324"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J4-KV-R4-balanced.json",
+      "bytes": 1491,
+      "sha256": "87078d405e5a4f7fedbcf6f94a7cc96e7dde8a4fb0136112fe15c1fae61f9314"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J4-O-R1-balanced.json",
+      "bytes": 1482,
+      "sha256": "a210fb4c691a08a651414428a6c02f086e129f7cbfb9fec1ab050f376ac7910f"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J4-O-R4-balanced.json",
+      "bytes": 1490,
+      "sha256": "755156a35efee56a535abf18ecece49dda736a1f33e1ab5a6a59e983bd4873f9"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J4-Q-R1-balanced.json",
+      "bytes": 1484,
+      "sha256": "cd4514461145044306a554ae5aceacb5a3e8cb105575612d6216ddaef7be0068"
+    },
+    {
+      "path": "cases/projection/mu4-L2-J4-Q-R4-balanced.json",
+      "bytes": 1491,
+      "sha256": "f4a312e006ae0847ef56027fe14d3dbea393d7bbc7815b86bcd10525fa824685"
+    },
+    {
+      "path": "cases/projection/mu4-L4-J2-Down-R1-balanced.json",
+      "bytes": 1487,
+      "sha256": "600fffd8a8ce44d2bd48cce64197541fd88346135c3f4ae14dd89fc6c6ebab8a"
+    },
+    {
+      "path": "cases/projection/mu4-L4-J2-Down-R4-balanced.json",
+      "bytes": 1496,
+      "sha256": "5c378d9a251f9f3498e5c5e8cd5d78269617ca702ddbbec7f186f4ae0719442f"
+    },
+    {
+      "path": "cases/projection/mu4-L4-J2-GateUp-R1-balanced.json",
+      "bytes": 1491,
+      "sha256": "71cca738a46629ae60fa950c0ac500826e9940f73eb07b19491a81497beba414"
+    },
+    {
+      "path": "cases/projection/mu4-L4-J2-GateUp-R4-balanced.json",
+      "bytes": 1499,
+      "sha256": "a56b26d201d8b22674353008a8107b60d1e1cbce5b805004f846bd253ee03d5b"
+    },
+    {
+      "path": "cases/projection/mu4-L4-J2-KV-R1-balanced.json",
+      "bytes": 1484,
+      "sha256": "2f46a1005fc7ed6907ca9cd0a4a0d1a703d83affce0c79bc401789daedcc6fdd"
+    },
+    {
+      "path": "cases/projection/mu4-L4-J2-KV-R4-balanced.json",
+      "bytes": 1490,
+      "sha256": "a57622658c28463aaf9674de33b4acb504568f11894679a7ef5be32fd926eba8"
+    },
+    {
+      "path": "cases/projection/mu4-L4-J2-O-R1-balanced.json",
+      "bytes": 1483,
+      "sha256": "d9432c7adf923c577364e9dcbcf6caca500ff895cd8aea895a92dfa441b3b4e6"
+    },
+    {
+      "path": "cases/projection/mu4-L4-J2-O-R4-balanced.json",
+      "bytes": 1490,
+      "sha256": "bb82416255df597b05e153b5eacadb00cc0020a96ff89e89b2b224d938d1761c"
+    },
+    {
+      "path": "cases/projection/mu4-L4-J2-Q-R1-balanced.json",
+      "bytes": 1485,
+      "sha256": "9e99eed02bb6516a93be7e1603b45b22691766cde7f04e550ca57e115d026d36"
+    },
+    {
+      "path": "cases/projection/mu4-L4-J2-Q-R4-balanced.json",
+      "bytes": 1491,
+      "sha256": "7a5d8053748e5be9a8aae9137c2eefeb1b6aea48f14cb0cbd5ce3f196ed64bfd"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/expected",
+      "bytes": 4096,
+      "sha256": "8a0e16c39293c0140042fceb6161b442229ba6ea3cc981840e3fc5e5b303bc86"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/keys",
+      "bytes": 1572864,
+      "sha256": "0e6ccced48ee2a638c54384f5ad9a030ed5b1e98b029fde5423d9d693938a580"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/keys-mu2",
+      "bytes": 1572864,
+      "sha256": "0e6ccced48ee2a638c54384f5ad9a030ed5b1e98b029fde5423d9d693938a580"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/keys-mu4",
+      "bytes": 786432,
+      "sha256": "f5d1bc56e323f7bb618fe7ae41b2e0f53ac1f4bfa8ab8b8b89ebd9403a50c190"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu2-L4-J2.command.json",
+      "bytes": 440,
+      "sha256": "25601d45584a701f0290068997a7cd706d5e2f8aca2cca28dfd8562d0a5b20ce"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu2-L4-J2.log",
+      "bytes": 236,
+      "sha256": "de5618ddc49973339d8e1d2e8ad8256f1b037dad59dfbb1b60b21d07b2408d73"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu2-L4-J2.output",
+      "bytes": 4096,
+      "sha256": "8a0e16c39293c0140042fceb6161b442229ba6ea3cc981840e3fc5e5b303bc86"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu4-L1-J4.command.json",
+      "bytes": 440,
+      "sha256": "2d4cc4fdfad96a48a6f5fa7a70323c202450e587ac672cfd094d7de7e5ce749d"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu4-L1-J4.log",
+      "bytes": 235,
+      "sha256": "474da7f0e129bb322f64e429182e8103f0a878e7f18fbc24bb5ba529cd7da8e2"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu4-L1-J4.output",
+      "bytes": 4096,
+      "sha256": "8a0e16c39293c0140042fceb6161b442229ba6ea3cc981840e3fc5e5b303bc86"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu4-L2-J2.command.json",
+      "bytes": 440,
+      "sha256": "3faab6b20db6f69f6aebe9fee95a82a9f5dc800d339f4c56f9be6055878056ce"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu4-L2-J2.log",
+      "bytes": 236,
+      "sha256": "36ef03d40d97a94010d49c1bbf1fb0214a5cd76042785bc0b6b766972db99ed9"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu4-L2-J2.output",
+      "bytes": 4096,
+      "sha256": "8a0e16c39293c0140042fceb6161b442229ba6ea3cc981840e3fc5e5b303bc86"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu4-L2-J4.command.json",
+      "bytes": 440,
+      "sha256": "3a85c4f3f3643e1c7e40b5e3494ccd6940439193fb21f47c50c927013b4bdafc"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu4-L2-J4.log",
+      "bytes": 232,
+      "sha256": "6ac0f98dbda40d09e62e75d28fb23db3eecba55a5b220138fc54eda78cd4a248"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu4-L2-J4.output",
+      "bytes": 4096,
+      "sha256": "8a0e16c39293c0140042fceb6161b442229ba6ea3cc981840e3fc5e5b303bc86"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu4-L4-J2.command.json",
+      "bytes": 440,
+      "sha256": "513f13dec9ffbe14569325df78e50e2d8de1f39acc0ce5758a8069db41c381fc"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu4-L4-J2.log",
+      "bytes": 232,
+      "sha256": "a22d54a4f93b61d6b8810219092aaa489eb71b2bf80ce957096c6dc269b73a83"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/mu4-L4-J2.output",
+      "bytes": 4096,
+      "sha256": "8a0e16c39293c0140042fceb6161b442229ba6ea3cc981840e3fc5e5b303bc86"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/ternary",
+      "bytes": 3145728,
+      "sha256": "5f65dd81add6610fb3ab112adc8a15686ba5263fb884d3c206fc21c8edea971f"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/w2",
+      "bytes": 786432,
+      "sha256": "1f316e6370661099aa1a79837f069d48c7753e99dbfa5af9174acce3b2b45f24"
+    },
+    {
+      "path": "fixtures/Down-R1-K3072-N1024-balanced/x",
+      "bytes": 3072,
+      "sha256": "3d9aa635c1a583d5a2eabe948d5cd4e1389d82a59fa4911f7352eddf440bb55e"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/expected",
+      "bytes": 16384,
+      "sha256": "00cca5da7d7c56431e13d597d26b02c2ff8d989e7da1ba01c789b6f05ad3863d"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/keys",
+      "bytes": 1572864,
+      "sha256": "0e6ccced48ee2a638c54384f5ad9a030ed5b1e98b029fde5423d9d693938a580"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/keys-mu2",
+      "bytes": 1572864,
+      "sha256": "0e6ccced48ee2a638c54384f5ad9a030ed5b1e98b029fde5423d9d693938a580"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/keys-mu4",
+      "bytes": 786432,
+      "sha256": "f5d1bc56e323f7bb618fe7ae41b2e0f53ac1f4bfa8ab8b8b89ebd9403a50c190"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu2-L4-J2.command.json",
+      "bytes": 440,
+      "sha256": "a26c67cd9e1bd43ba964472fa5b04fa85159c19c6db68718492267f8df32d9ba"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu2-L4-J2.log",
+      "bytes": 240,
+      "sha256": "97d104bf8f22118066d386df142d90a42fdf7b76a2e4edc5d1258d061e0e782c"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu2-L4-J2.output",
+      "bytes": 16384,
+      "sha256": "00cca5da7d7c56431e13d597d26b02c2ff8d989e7da1ba01c789b6f05ad3863d"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu4-L1-J4.command.json",
+      "bytes": 440,
+      "sha256": "779209e0900c0c41abdb09ee7816251d22a7826efced7f8530837e1a33dbe724"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu4-L1-J4.log",
+      "bytes": 240,
+      "sha256": "090d6d25a9431a417dd640efdb4600066adad0fdb39a4efa9b9f66a114894d7f"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu4-L1-J4.output",
+      "bytes": 16384,
+      "sha256": "00cca5da7d7c56431e13d597d26b02c2ff8d989e7da1ba01c789b6f05ad3863d"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu4-L2-J2.command.json",
+      "bytes": 440,
+      "sha256": "e578a8042768faf5213dea1602858861fac7b80b1679edee0be3742cba6b576a"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu4-L2-J2.log",
+      "bytes": 240,
+      "sha256": "736d03edebf290d48acfaee78e7d6a77a6b119f05bc29058d17011e8105942d0"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu4-L2-J2.output",
+      "bytes": 16384,
+      "sha256": "00cca5da7d7c56431e13d597d26b02c2ff8d989e7da1ba01c789b6f05ad3863d"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu4-L2-J4.command.json",
+      "bytes": 440,
+      "sha256": "e3a833ac5c35535470185b5a7122b5ef472440d645bd83bf44bd81bb92c7f42d"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu4-L2-J4.log",
+      "bytes": 240,
+      "sha256": "c24884d6d78223aca0b3d79850f6f6ca1cf6b831200f6ce7f4f5cd3b77f9c3ac"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu4-L2-J4.output",
+      "bytes": 16384,
+      "sha256": "00cca5da7d7c56431e13d597d26b02c2ff8d989e7da1ba01c789b6f05ad3863d"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu4-L4-J2.command.json",
+      "bytes": 440,
+      "sha256": "39a6193a3ca17a9f3c212ab082c1f0b9abc6284bc04c9542321823289f1f0282"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu4-L4-J2.log",
+      "bytes": 240,
+      "sha256": "56f96a3a64b9d56e3039b04e70a384b95fa492830e9207112192542c83f9ac65"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/mu4-L4-J2.output",
+      "bytes": 16384,
+      "sha256": "00cca5da7d7c56431e13d597d26b02c2ff8d989e7da1ba01c789b6f05ad3863d"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/ternary",
+      "bytes": 3145728,
+      "sha256": "5f65dd81add6610fb3ab112adc8a15686ba5263fb884d3c206fc21c8edea971f"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/w2",
+      "bytes": 786432,
+      "sha256": "1f316e6370661099aa1a79837f069d48c7753e99dbfa5af9174acce3b2b45f24"
+    },
+    {
+      "path": "fixtures/Down-R4-K3072-N1024-balanced/x",
+      "bytes": 12288,
+      "sha256": "c1f419f9afab886dae18563e08a155cdd5082278a2c7559053dc616b9a5aa82d"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/expected",
+      "bytes": 12288,
+      "sha256": "bf4e7f9940eee3a04d21f2384d5d77e4779b5fd8e6746df176d96594491ec7f1"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/keys",
+      "bytes": 1572864,
+      "sha256": "68adcea249ae5f3786756536351a014545612f10a994f7835619cd85e325372b"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/keys-mu2",
+      "bytes": 1572864,
+      "sha256": "68adcea249ae5f3786756536351a014545612f10a994f7835619cd85e325372b"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/keys-mu4",
+      "bytes": 786432,
+      "sha256": "7e51a5dde3544beac4b5f1bae600dc142227064831aea3bc5107286a83e69156"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu2-L4-J2.command.json",
+      "bytes": 446,
+      "sha256": "b5a27578ad742179327244762fe7d77ac9bdc2ec777dbc5855a901907c936cec"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu2-L4-J2.log",
+      "bytes": 237,
+      "sha256": "2fd103fda0fa30fe02afc6b7e801941ffa83144d04758be140314a8d6965694a"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu2-L4-J2.output",
+      "bytes": 12288,
+      "sha256": "bf4e7f9940eee3a04d21f2384d5d77e4779b5fd8e6746df176d96594491ec7f1"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu4-L1-J4.command.json",
+      "bytes": 446,
+      "sha256": "58511c67497c66669229fbbc9f24da3c07b97e5ca3534f42665f49f2baef20d6"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu4-L1-J4.log",
+      "bytes": 236,
+      "sha256": "6c93ae8c559179b8dd88f75e0a181a6c9c7862c8e7a1ba693740638f78ce2f33"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu4-L1-J4.output",
+      "bytes": 12288,
+      "sha256": "bf4e7f9940eee3a04d21f2384d5d77e4779b5fd8e6746df176d96594491ec7f1"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu4-L2-J2.command.json",
+      "bytes": 446,
+      "sha256": "68d70f0c0eddabc131d8c0e5af334014449cd3960c01bc300546c92ff932725c"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu4-L2-J2.log",
+      "bytes": 237,
+      "sha256": "e2cb42c066c912b9b21cd34735b8d580ee1f0ae22991b17175f199075ff89895"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu4-L2-J2.output",
+      "bytes": 12288,
+      "sha256": "bf4e7f9940eee3a04d21f2384d5d77e4779b5fd8e6746df176d96594491ec7f1"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu4-L2-J4.command.json",
+      "bytes": 446,
+      "sha256": "824089fd543e5f1103f943a65759a2a789e674271f8b34d2f98cce7ce4e6f6b6"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu4-L2-J4.log",
+      "bytes": 234,
+      "sha256": "9e644fd3a2f804fd59468ff03bea725f5e9a5396125f1a7aeea495b1e61f37b1"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu4-L2-J4.output",
+      "bytes": 12288,
+      "sha256": "bf4e7f9940eee3a04d21f2384d5d77e4779b5fd8e6746df176d96594491ec7f1"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu4-L4-J2.command.json",
+      "bytes": 446,
+      "sha256": "58afd1d272e20265ab91e9903324a54364198f8ffee2c47032eb12f7e1e0cca0"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu4-L4-J2.log",
+      "bytes": 234,
+      "sha256": "edb457ba398b0bb1806c8cb4013372dfc49770f9640a94bdec91f04adf91d2a4"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/mu4-L4-J2.output",
+      "bytes": 12288,
+      "sha256": "bf4e7f9940eee3a04d21f2384d5d77e4779b5fd8e6746df176d96594491ec7f1"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/ternary",
+      "bytes": 3145728,
+      "sha256": "ebf83f8f154726c7d96ad230bfc2663640afc70fd7ebb68731b51c1e92e415d2"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/w2",
+      "bytes": 786432,
+      "sha256": "0a19d92f16bff6000ba06446e1dd6a329ec0aff2b57b70362d603b5e0325183c"
+    },
+    {
+      "path": "fixtures/GateUp-R1-K1024-N3072-balanced/x",
+      "bytes": 1024,
+      "sha256": "c9cf990a02a529640b9e1e5f57b232a0f468ec0c8a178308535c8b9e1d97c3b7"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/expected",
+      "bytes": 49152,
+      "sha256": "e1434780ae2cb6e6a89976a0d09db6fbe9f1eacef6a3ac00144f77383430d84d"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/keys",
+      "bytes": 1572864,
+      "sha256": "68adcea249ae5f3786756536351a014545612f10a994f7835619cd85e325372b"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/keys-mu2",
+      "bytes": 1572864,
+      "sha256": "68adcea249ae5f3786756536351a014545612f10a994f7835619cd85e325372b"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/keys-mu4",
+      "bytes": 786432,
+      "sha256": "7e51a5dde3544beac4b5f1bae600dc142227064831aea3bc5107286a83e69156"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu2-L4-J2.command.json",
+      "bytes": 446,
+      "sha256": "50705feb002928600511159f5f9ed45d4632e49d27a6e7a708b040b0d8273295"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu2-L4-J2.log",
+      "bytes": 241,
+      "sha256": "1294aae5cd95d292f7cda8f8b1f6709239f96c66572ec43d43974a06774e5dac"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu2-L4-J2.output",
+      "bytes": 49152,
+      "sha256": "e1434780ae2cb6e6a89976a0d09db6fbe9f1eacef6a3ac00144f77383430d84d"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu4-L1-J4.command.json",
+      "bytes": 446,
+      "sha256": "db2777b621c760e781d34e9157540724e151c60faf83987ed15820e04c203452"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu4-L1-J4.log",
+      "bytes": 241,
+      "sha256": "42a08f2d13466dcd9218dd6251eebe5a718e332187374b0a1a0432128774c0a6"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu4-L1-J4.output",
+      "bytes": 49152,
+      "sha256": "e1434780ae2cb6e6a89976a0d09db6fbe9f1eacef6a3ac00144f77383430d84d"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu4-L2-J2.command.json",
+      "bytes": 446,
+      "sha256": "85a036e7c5ec3148bd19f910372bb5d84f3211d0e158a93b2c712b27dc47066f"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu4-L2-J2.log",
+      "bytes": 241,
+      "sha256": "79be8f1c581528ea4e5bfc607352e9258dfa975e640cc03157a61c5237c82464"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu4-L2-J2.output",
+      "bytes": 49152,
+      "sha256": "e1434780ae2cb6e6a89976a0d09db6fbe9f1eacef6a3ac00144f77383430d84d"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu4-L2-J4.command.json",
+      "bytes": 446,
+      "sha256": "75e03d7ea38d050f8b98a098b59359143ceaead306472c9a0470d1424de9da98"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu4-L2-J4.log",
+      "bytes": 241,
+      "sha256": "5424b1ca07780f4b0b1d1e04627b4d7f3f9f0896ef09ad985d1f2f90983ae0cd"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu4-L2-J4.output",
+      "bytes": 49152,
+      "sha256": "e1434780ae2cb6e6a89976a0d09db6fbe9f1eacef6a3ac00144f77383430d84d"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu4-L4-J2.command.json",
+      "bytes": 446,
+      "sha256": "5bbaf222e5d51b96e94de8b3e053fd3e9b9eda95820cf4a6eff823c76783f8a1"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu4-L4-J2.log",
+      "bytes": 241,
+      "sha256": "b527fc56616479d30e92ecca32bfac2e675c07b23c28ef8020d515cff0241228"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/mu4-L4-J2.output",
+      "bytes": 49152,
+      "sha256": "e1434780ae2cb6e6a89976a0d09db6fbe9f1eacef6a3ac00144f77383430d84d"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/ternary",
+      "bytes": 3145728,
+      "sha256": "ebf83f8f154726c7d96ad230bfc2663640afc70fd7ebb68731b51c1e92e415d2"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/w2",
+      "bytes": 786432,
+      "sha256": "0a19d92f16bff6000ba06446e1dd6a329ec0aff2b57b70362d603b5e0325183c"
+    },
+    {
+      "path": "fixtures/GateUp-R4-K1024-N3072-balanced/x",
+      "bytes": 4096,
+      "sha256": "162090c325b941b874138f6b48fa82c478768794a48a04dee0ea741cc92a8028"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/expected",
+      "bytes": 4096,
+      "sha256": "ee33ab7d4c35fdfe18adfba6e7f40d0e28488050920e0892c415c1c57b716cff"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/keys",
+      "bytes": 524288,
+      "sha256": "a66b895c872cede87acd29aceb3321a7f3a250c09756a4df35bd4e1392dc8421"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/keys-mu2",
+      "bytes": 524288,
+      "sha256": "a66b895c872cede87acd29aceb3321a7f3a250c09756a4df35bd4e1392dc8421"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/keys-mu4",
+      "bytes": 262144,
+      "sha256": "ff5f963c1f971169c6a4dd775ce2c9f7b5f09b53d454b312f8aa78dc0adf5e44"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu2-L2-J4.command.json",
+      "bytes": 434,
+      "sha256": "3b877fedb777243c024735a4ede4d69ca0b9045271b7fceb441d654fb3b96568"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu2-L2-J4.log",
+      "bytes": 231,
+      "sha256": "b2b6b9d962c54ea4a0383ecc3fb6dba501cc6c6951a085fea91e940bb6528685"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu2-L2-J4.output",
+      "bytes": 4096,
+      "sha256": "ee33ab7d4c35fdfe18adfba6e7f40d0e28488050920e0892c415c1c57b716cff"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu2-L4-J2.command.json",
+      "bytes": 434,
+      "sha256": "176fdf1c8716ae6f8b5690a2c1402153c3580a3bb6d26fdace657fc760a69291"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu2-L4-J2.log",
+      "bytes": 231,
+      "sha256": "971060d470d10fea70feff80c742cd48694216b116aa78a37efad3647b283ea9"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu2-L4-J2.output",
+      "bytes": 4096,
+      "sha256": "ee33ab7d4c35fdfe18adfba6e7f40d0e28488050920e0892c415c1c57b716cff"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu2-L4-J4.command.json",
+      "bytes": 434,
+      "sha256": "b1bb8d8471649785e8a8d277e9e19a18a98f6524631a5280b32357cc786df322"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu2-L4-J4.log",
+      "bytes": 231,
+      "sha256": "37b6485d5f4a4ce14eaad638556c713243ff1a47275f8eb1448ba8e78976ca94"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu2-L4-J4.output",
+      "bytes": 4096,
+      "sha256": "ee33ab7d4c35fdfe18adfba6e7f40d0e28488050920e0892c415c1c57b716cff"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu4-L1-J4.command.json",
+      "bytes": 434,
+      "sha256": "2ccf2fbc97ca9816739661f49e971df8a141eb1484a03b2e72a6c82f85ceb99f"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu4-L1-J4.log",
+      "bytes": 231,
+      "sha256": "9af19b228d6d790c95e381aa86cb31057f1b62a28a2b862d39319e1f8508c033"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu4-L1-J4.output",
+      "bytes": 4096,
+      "sha256": "ee33ab7d4c35fdfe18adfba6e7f40d0e28488050920e0892c415c1c57b716cff"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu4-L2-J2.command.json",
+      "bytes": 434,
+      "sha256": "46f35f12cfc823c3d99763a8c75980e189d46465919b4d82d76405a7725ab1cc"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu4-L2-J2.log",
+      "bytes": 231,
+      "sha256": "c62160ac3275088cd15e7f7be6244f51138e65029476c022df77c366187fec50"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu4-L2-J2.output",
+      "bytes": 4096,
+      "sha256": "ee33ab7d4c35fdfe18adfba6e7f40d0e28488050920e0892c415c1c57b716cff"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu4-L2-J4.command.json",
+      "bytes": 434,
+      "sha256": "024338ec889f96677e17380d34d367aab6dbf6250e02fa845bf12657f797e989"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu4-L2-J4.log",
+      "bytes": 231,
+      "sha256": "bdf3b84eec8597c71451ff1838cd0af2ba7d133f9a988abb04e9849190e16289"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu4-L2-J4.output",
+      "bytes": 4096,
+      "sha256": "ee33ab7d4c35fdfe18adfba6e7f40d0e28488050920e0892c415c1c57b716cff"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu4-L4-J2.command.json",
+      "bytes": 434,
+      "sha256": "8170f3eba0659357ce71ecd5e585c414d8e660abf24a8f844218e724f2dbe2f1"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu4-L4-J2.log",
+      "bytes": 231,
+      "sha256": "32509b99bfa000bc60876b685e65ce738ccf58319f0de381a1fbdc516d7e3a4a"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/mu4-L4-J2.output",
+      "bytes": 4096,
+      "sha256": "ee33ab7d4c35fdfe18adfba6e7f40d0e28488050920e0892c415c1c57b716cff"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/ternary",
+      "bytes": 1048576,
+      "sha256": "bf39a7d80659f0b95a805a3848df5a4a7994763121ec410bba51c84bede70a93"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/w2",
+      "bytes": 262144,
+      "sha256": "15dd77df530d0c577497924e01578441b00eb1e860e676f95fb6689635270626"
+    },
+    {
+      "path": "fixtures/KV-R1-K1024-N1024-balanced/x",
+      "bytes": 1024,
+      "sha256": "8578beb6a701e152a4e791de29376ec32f1ee357730a845905db502b6d3da86b"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/expected",
+      "bytes": 16384,
+      "sha256": "2e8894cdaeec29ae50935b7dae993c32922b70e363b1463bc233ef1e65a9ab68"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/keys",
+      "bytes": 524288,
+      "sha256": "a66b895c872cede87acd29aceb3321a7f3a250c09756a4df35bd4e1392dc8421"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/keys-mu2",
+      "bytes": 524288,
+      "sha256": "a66b895c872cede87acd29aceb3321a7f3a250c09756a4df35bd4e1392dc8421"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/keys-mu4",
+      "bytes": 262144,
+      "sha256": "ff5f963c1f971169c6a4dd775ce2c9f7b5f09b53d454b312f8aa78dc0adf5e44"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu2-L2-J4.command.json",
+      "bytes": 434,
+      "sha256": "cfb09d22a1d0bf9d8c19be88cd7bc61d6335e4e2075a9223e6a3642c9fcdbfde"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu2-L2-J4.log",
+      "bytes": 238,
+      "sha256": "aef98e089040863f2fe23feeec1c2144012a40d55049315811af21be583e4656"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu2-L2-J4.output",
+      "bytes": 16384,
+      "sha256": "2e8894cdaeec29ae50935b7dae993c32922b70e363b1463bc233ef1e65a9ab68"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu2-L4-J2.command.json",
+      "bytes": 434,
+      "sha256": "9eb1c8e051552ccb5866552be8368ec6a9c70183cc05f00df2800007e4caed9e"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu2-L4-J2.log",
+      "bytes": 238,
+      "sha256": "c13daad2da3bbafa46584a03cc9775a95dc0c6921c1a0c47aae10b33da1a8b4f"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu2-L4-J2.output",
+      "bytes": 16384,
+      "sha256": "2e8894cdaeec29ae50935b7dae993c32922b70e363b1463bc233ef1e65a9ab68"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu2-L4-J4.command.json",
+      "bytes": 434,
+      "sha256": "edf7cfe763c575ac9fd098337b04ac91280d8dd4c306d3a12c2cd3b62ccd7bca"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu2-L4-J4.log",
+      "bytes": 238,
+      "sha256": "737d4695475671946194ca97c2e5c767b697a6069382ef7f760db61b3b6c015c"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu2-L4-J4.output",
+      "bytes": 16384,
+      "sha256": "2e8894cdaeec29ae50935b7dae993c32922b70e363b1463bc233ef1e65a9ab68"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu4-L1-J4.command.json",
+      "bytes": 434,
+      "sha256": "423a98ced56915b538ca3bfc804fde11e4885dfdc1265ace41c265f6e5df591a"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu4-L1-J4.log",
+      "bytes": 238,
+      "sha256": "af188df214eb20365182073be74767f1ffcd4970cd34067262eaff70de561845"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu4-L1-J4.output",
+      "bytes": 16384,
+      "sha256": "2e8894cdaeec29ae50935b7dae993c32922b70e363b1463bc233ef1e65a9ab68"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu4-L2-J2.command.json",
+      "bytes": 434,
+      "sha256": "dfc53f94db1384f7eb12fd0ee2a7bcd7402015f950b9a252db738f60505856ed"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu4-L2-J2.log",
+      "bytes": 238,
+      "sha256": "7ae997d73222cc95eb4b9edd105449ec482f3f8cad723feb8e6597a2c6d9c24a"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu4-L2-J2.output",
+      "bytes": 16384,
+      "sha256": "2e8894cdaeec29ae50935b7dae993c32922b70e363b1463bc233ef1e65a9ab68"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu4-L2-J4.command.json",
+      "bytes": 434,
+      "sha256": "a4cfc63fb78e303c69ff2d1cb9ceac8bbcf5cde18bc9f70c96358d230d43ff90"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu4-L2-J4.log",
+      "bytes": 238,
+      "sha256": "29e962cf8dc9af1af43463af08c40d88aa457231302e29d5f02e0ebc957a739b"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu4-L2-J4.output",
+      "bytes": 16384,
+      "sha256": "2e8894cdaeec29ae50935b7dae993c32922b70e363b1463bc233ef1e65a9ab68"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu4-L4-J2.command.json",
+      "bytes": 434,
+      "sha256": "24ff7fea2ffd9fcc19a64502f2d3cc060ebc07b426f2a4231c275bd3a13f9c77"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu4-L4-J2.log",
+      "bytes": 237,
+      "sha256": "650f9177c4ab7ee0fd3597c126fae8953771a61f4653335b909166818870ca80"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/mu4-L4-J2.output",
+      "bytes": 16384,
+      "sha256": "2e8894cdaeec29ae50935b7dae993c32922b70e363b1463bc233ef1e65a9ab68"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/ternary",
+      "bytes": 1048576,
+      "sha256": "bf39a7d80659f0b95a805a3848df5a4a7994763121ec410bba51c84bede70a93"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/w2",
+      "bytes": 262144,
+      "sha256": "15dd77df530d0c577497924e01578441b00eb1e860e676f95fb6689635270626"
+    },
+    {
+      "path": "fixtures/KV-R4-K1024-N1024-balanced/x",
+      "bytes": 4096,
+      "sha256": "403c89621bdbcccf24fc7d0ea39fef5d987a00d6a9205cbe739e7407b9937923"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/expected",
+      "bytes": 4096,
+      "sha256": "8ffa74cb4e23b20cc8aef9991a9d85fbe67141d51ad4403ce09b0e5c3e0d6ff1"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/keys",
+      "bytes": 1048576,
+      "sha256": "d86d7c10cf054f390fee1ac79fdd8b77f89e9b8896fca645a6cd016173900ddd"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/keys-mu2",
+      "bytes": 1048576,
+      "sha256": "d86d7c10cf054f390fee1ac79fdd8b77f89e9b8896fca645a6cd016173900ddd"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/keys-mu4",
+      "bytes": 524288,
+      "sha256": "a4114e9383b473818c185bcf0335d780f6d459f0894729cdf1fff10808a4b367"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu2-L4-J2.command.json",
+      "bytes": 431,
+      "sha256": "6e49c518b34e93c2efbe742d3abf84419d1e7a6f41f3f9963bd5aecee438a3e1"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu2-L4-J2.log",
+      "bytes": 235,
+      "sha256": "33ea69ac24569bc942bf9133c40bbf9369ade2405a2e9870d55a42e97dcc0bcc"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu2-L4-J2.output",
+      "bytes": 4096,
+      "sha256": "8ffa74cb4e23b20cc8aef9991a9d85fbe67141d51ad4403ce09b0e5c3e0d6ff1"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu4-L1-J4.command.json",
+      "bytes": 431,
+      "sha256": "c1ff8e14766146052bc2a25300a03c7e9651876f07729fb2f0759c5146f918af"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu4-L1-J4.log",
+      "bytes": 235,
+      "sha256": "22e650e4c3b76dbe65218dfd469531e6788d390a3c42026fceefd8133dd48fc9"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu4-L1-J4.output",
+      "bytes": 4096,
+      "sha256": "8ffa74cb4e23b20cc8aef9991a9d85fbe67141d51ad4403ce09b0e5c3e0d6ff1"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu4-L2-J2.command.json",
+      "bytes": 431,
+      "sha256": "ae0e09233b3462455f16f10ba8ab833303e0cb0556a536f6a7a068ec78b95762"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu4-L2-J2.log",
+      "bytes": 235,
+      "sha256": "872f6f5dbebc55b156f78c5be9fb22992d982abb8a1eaf89baa240ca5762da2c"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu4-L2-J2.output",
+      "bytes": 4096,
+      "sha256": "8ffa74cb4e23b20cc8aef9991a9d85fbe67141d51ad4403ce09b0e5c3e0d6ff1"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu4-L2-J4.command.json",
+      "bytes": 431,
+      "sha256": "0081623178594a22cfad5104887810e625b090c1793c364a6cf02b81f1c9b1ef"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu4-L2-J4.log",
+      "bytes": 231,
+      "sha256": "3fe05b05cc0496eb8025f16a2f3875f67c19e758cc6537e75cbf4de999264f88"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu4-L2-J4.output",
+      "bytes": 4096,
+      "sha256": "8ffa74cb4e23b20cc8aef9991a9d85fbe67141d51ad4403ce09b0e5c3e0d6ff1"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu4-L4-J2.command.json",
+      "bytes": 431,
+      "sha256": "e0bee3c8a7fee1b7aad92341085e71d7a18f5b304c9d4d528202217ac70210d0"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu4-L4-J2.log",
+      "bytes": 232,
+      "sha256": "78e3999c53398ecfb7a1563b36aecad73c93dc675bac74212c396060a70cee93"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/mu4-L4-J2.output",
+      "bytes": 4096,
+      "sha256": "8ffa74cb4e23b20cc8aef9991a9d85fbe67141d51ad4403ce09b0e5c3e0d6ff1"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/ternary",
+      "bytes": 2097152,
+      "sha256": "ed1af7856b7148bf98d7f7667c13ad5d4a58cf33f47a5dfaa588c7374ebd6feb"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/w2",
+      "bytes": 524288,
+      "sha256": "9b89a0d272664c0f63301ae929c614577914a71d02a467fe57cad9f9ae4ca243"
+    },
+    {
+      "path": "fixtures/O-R1-K2048-N1024-balanced/x",
+      "bytes": 2048,
+      "sha256": "6177b0384886cf05a52cbdb5e64c47b023ac72a51dea13539006dad54d5df545"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/expected",
+      "bytes": 16384,
+      "sha256": "eea38864590a9c1af45d8f4a6af72d344cd33972552f8cd5562acee1a67c41d4"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/keys",
+      "bytes": 1048576,
+      "sha256": "d86d7c10cf054f390fee1ac79fdd8b77f89e9b8896fca645a6cd016173900ddd"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/keys-mu2",
+      "bytes": 1048576,
+      "sha256": "d86d7c10cf054f390fee1ac79fdd8b77f89e9b8896fca645a6cd016173900ddd"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/keys-mu4",
+      "bytes": 524288,
+      "sha256": "a4114e9383b473818c185bcf0335d780f6d459f0894729cdf1fff10808a4b367"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu2-L4-J2.command.json",
+      "bytes": 431,
+      "sha256": "1a5d866d71401611457da0ff203e4dae083b7f8320207e95af37a2badb150feb"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu2-L4-J2.log",
+      "bytes": 239,
+      "sha256": "2714681cf3fa577df38dd17af797d5873cf6511f1bb747bc49067ee2fe4043af"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu2-L4-J2.output",
+      "bytes": 16384,
+      "sha256": "eea38864590a9c1af45d8f4a6af72d344cd33972552f8cd5562acee1a67c41d4"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu4-L1-J4.command.json",
+      "bytes": 431,
+      "sha256": "068484e5dcb827e1ff74410b406a87e69434acaa538e4c3dfd51e952198d719d"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu4-L1-J4.log",
+      "bytes": 239,
+      "sha256": "8855648d38f67867c6b495828ba49b362ccc969bac956aa3c1158454640944e8"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu4-L1-J4.output",
+      "bytes": 16384,
+      "sha256": "eea38864590a9c1af45d8f4a6af72d344cd33972552f8cd5562acee1a67c41d4"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu4-L2-J2.command.json",
+      "bytes": 431,
+      "sha256": "b2ef916ed8c2a865162e02f375674ed88bc6fb32a99bda36f9f6c67574699b22"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu4-L2-J2.log",
+      "bytes": 239,
+      "sha256": "c65a56ed35dcb4ead9dbae59d9a974964662c2a996a3f701304a449cbd530fc5"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu4-L2-J2.output",
+      "bytes": 16384,
+      "sha256": "eea38864590a9c1af45d8f4a6af72d344cd33972552f8cd5562acee1a67c41d4"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu4-L2-J4.command.json",
+      "bytes": 431,
+      "sha256": "71c441766b4934ea661d55549b0c6d40f1b0a0141f16554bb4ae23be6a58d396"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu4-L2-J4.log",
+      "bytes": 239,
+      "sha256": "03f444d2ce524f3fcf78c731a6bc43fc532aaf8b996ac4e956f02197eca441d7"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu4-L2-J4.output",
+      "bytes": 16384,
+      "sha256": "eea38864590a9c1af45d8f4a6af72d344cd33972552f8cd5562acee1a67c41d4"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu4-L4-J2.command.json",
+      "bytes": 431,
+      "sha256": "136cf2eb33e9d3289f62770b12ee9303549b6e60d408852311795cf668e8b105"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu4-L4-J2.log",
+      "bytes": 239,
+      "sha256": "7fa461480a8bd6320d6d9bb1511f10e08fe2d0ae4a303b07303c97c8d0734259"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/mu4-L4-J2.output",
+      "bytes": 16384,
+      "sha256": "eea38864590a9c1af45d8f4a6af72d344cd33972552f8cd5562acee1a67c41d4"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/ternary",
+      "bytes": 2097152,
+      "sha256": "ed1af7856b7148bf98d7f7667c13ad5d4a58cf33f47a5dfaa588c7374ebd6feb"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/w2",
+      "bytes": 524288,
+      "sha256": "9b89a0d272664c0f63301ae929c614577914a71d02a467fe57cad9f9ae4ca243"
+    },
+    {
+      "path": "fixtures/O-R4-K2048-N1024-balanced/x",
+      "bytes": 8192,
+      "sha256": "5b632d75a203fe42bcf0391f7ace3eacc70914a976d9bc3a4e1f17c44b71bfa5"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/expected",
+      "bytes": 8192,
+      "sha256": "42b60ee509752f1fcf81246556b3ff24feed0117360c0a1a465d787bc83b14b1"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/keys",
+      "bytes": 1048576,
+      "sha256": "83740fef8a2c3762cb32a4bbe623b014fd44bc3c5b90b90a387f3d44c9ec0329"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/keys-mu2",
+      "bytes": 1048576,
+      "sha256": "83740fef8a2c3762cb32a4bbe623b014fd44bc3c5b90b90a387f3d44c9ec0329"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/keys-mu4",
+      "bytes": 524288,
+      "sha256": "550eb9006c7a7cc883fb96d355eecb1db64e3dd891e47a2a213365e43df0ed8a"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu2-L4-J2.command.json",
+      "bytes": 431,
+      "sha256": "d816147940c1ffd8885aea8a53be103ead8fca544f068f562d8cd0a631035dac"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu2-L4-J2.log",
+      "bytes": 236,
+      "sha256": "1f21e9f3d27bf4e404e5c8acb02eda528fd16ae74f3d63d9ff6286e98216c12f"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu2-L4-J2.output",
+      "bytes": 8192,
+      "sha256": "42b60ee509752f1fcf81246556b3ff24feed0117360c0a1a465d787bc83b14b1"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu4-L1-J4.command.json",
+      "bytes": 431,
+      "sha256": "38e531d1522f66362b119402d43d894274bbf9ac2508672fcc69b947b0888181"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu4-L1-J4.log",
+      "bytes": 236,
+      "sha256": "71d119b4fbe99b4fb14322b94487acb0500b4464d28f4b176c57df353222dd87"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu4-L1-J4.output",
+      "bytes": 8192,
+      "sha256": "42b60ee509752f1fcf81246556b3ff24feed0117360c0a1a465d787bc83b14b1"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu4-L2-J2.command.json",
+      "bytes": 431,
+      "sha256": "bd4b095a334b6ca2ad8f07fd5820fbc0df0d8ab59545041369cf836055ea7f25"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu4-L2-J2.log",
+      "bytes": 236,
+      "sha256": "49135c405f44ffd2b53d766a6bf6feaf1e094a33c41ca97e132b5eca11bf9991"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu4-L2-J2.output",
+      "bytes": 8192,
+      "sha256": "42b60ee509752f1fcf81246556b3ff24feed0117360c0a1a465d787bc83b14b1"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu4-L2-J4.command.json",
+      "bytes": 431,
+      "sha256": "cfba3e8b3f3b946598d2f57bd08c82da4db9326aaa96c54d6cc808c19c74cdcb"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu4-L2-J4.log",
+      "bytes": 232,
+      "sha256": "3db768aa7ce6dafe540e66b70ba476e586771b0744ee3747146fcf0637e2f3f7"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu4-L2-J4.output",
+      "bytes": 8192,
+      "sha256": "42b60ee509752f1fcf81246556b3ff24feed0117360c0a1a465d787bc83b14b1"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu4-L4-J2.command.json",
+      "bytes": 431,
+      "sha256": "6e881c219214ebe04dac5a51e6d55b6339ee97fb0bc548ec016b3b3476c3d51a"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu4-L4-J2.log",
+      "bytes": 233,
+      "sha256": "c250929c72012ec1cd6e4fb9900909b688eb91f97e954ef6e8961d9b8762b524"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/mu4-L4-J2.output",
+      "bytes": 8192,
+      "sha256": "42b60ee509752f1fcf81246556b3ff24feed0117360c0a1a465d787bc83b14b1"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/ternary",
+      "bytes": 2097152,
+      "sha256": "07805ed44f130671f104c34f5002d1cf0721b0b6162d8b3be6fc308f50dc6e4e"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/w2",
+      "bytes": 524288,
+      "sha256": "63c2c0b7956981fc491977f0774bc713939ca578377ca723aba3779e9184e501"
+    },
+    {
+      "path": "fixtures/Q-R1-K1024-N2048-balanced/x",
+      "bytes": 1024,
+      "sha256": "5f7f2d8764d03acda3316acecd45d8eb83e6f8d829338a59c1616e12a2f75c57"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/expected",
+      "bytes": 32768,
+      "sha256": "3d03d009623b5cbc87444fc6ff5977800bbafd9597a143ddea805689a84fff31"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/keys",
+      "bytes": 1048576,
+      "sha256": "83740fef8a2c3762cb32a4bbe623b014fd44bc3c5b90b90a387f3d44c9ec0329"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/keys-mu2",
+      "bytes": 1048576,
+      "sha256": "83740fef8a2c3762cb32a4bbe623b014fd44bc3c5b90b90a387f3d44c9ec0329"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/keys-mu4",
+      "bytes": 524288,
+      "sha256": "550eb9006c7a7cc883fb96d355eecb1db64e3dd891e47a2a213365e43df0ed8a"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu2-L4-J2.command.json",
+      "bytes": 431,
+      "sha256": "d3037dcefc10b01fd0a170f3bb691c34dcccb15b26466294d011367fbe408318"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu2-L4-J2.log",
+      "bytes": 239,
+      "sha256": "e541e3e0561226aed02931ca5ba43ca2730024a2942de6a6b96d902e82352742"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu2-L4-J2.output",
+      "bytes": 32768,
+      "sha256": "3d03d009623b5cbc87444fc6ff5977800bbafd9597a143ddea805689a84fff31"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu4-L1-J4.command.json",
+      "bytes": 431,
+      "sha256": "37d1142cb33ec5591614bfbd5d57210df16321c863ab7299bcda97727d4b631f"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu4-L1-J4.log",
+      "bytes": 239,
+      "sha256": "509e11571c1a3172e533ff0f95c5b462af8c0eefdcbc48ba0710e9518d5417c0"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu4-L1-J4.output",
+      "bytes": 32768,
+      "sha256": "3d03d009623b5cbc87444fc6ff5977800bbafd9597a143ddea805689a84fff31"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu4-L2-J2.command.json",
+      "bytes": 431,
+      "sha256": "7a7447f3b3d17417cf34b8c9076b3606f87b951c61f60a5035ace881c9522cfd"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu4-L2-J2.log",
+      "bytes": 239,
+      "sha256": "ecab81079d238e1e0a722c42b7ffdfa34b283f539c47b8edf072dceaabf3ce2b"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu4-L2-J2.output",
+      "bytes": 32768,
+      "sha256": "3d03d009623b5cbc87444fc6ff5977800bbafd9597a143ddea805689a84fff31"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu4-L2-J4.command.json",
+      "bytes": 431,
+      "sha256": "e9fd2d2221e8fb1e55aa5b4507712659f7c421a96e132b824d57468e7ca8e928"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu4-L2-J4.log",
+      "bytes": 239,
+      "sha256": "be338926cd75a9e13b390125818613b6ee305476ee4bde0c1d4df688d75563c7"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu4-L2-J4.output",
+      "bytes": 32768,
+      "sha256": "3d03d009623b5cbc87444fc6ff5977800bbafd9597a143ddea805689a84fff31"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu4-L4-J2.command.json",
+      "bytes": 431,
+      "sha256": "1a251a9b73a276313d1bcd56b7a3ddffec0e0ee4228db6dcc00abc4e010c024b"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu4-L4-J2.log",
+      "bytes": 239,
+      "sha256": "2395709db216e3607b7f7ce9f3a878abc8c3c17d68a279a3d73577efa6d8f5ed"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/mu4-L4-J2.output",
+      "bytes": 32768,
+      "sha256": "3d03d009623b5cbc87444fc6ff5977800bbafd9597a143ddea805689a84fff31"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/ternary",
+      "bytes": 2097152,
+      "sha256": "07805ed44f130671f104c34f5002d1cf0721b0b6162d8b3be6fc308f50dc6e4e"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/w2",
+      "bytes": 524288,
+      "sha256": "63c2c0b7956981fc491977f0774bc713939ca578377ca723aba3779e9184e501"
+    },
+    {
+      "path": "fixtures/Q-R4-K1024-N2048-balanced/x",
+      "bytes": 4096,
+      "sha256": "134c2b347cc0b49010ed8976c166a2e3e2ae13f9a084a907e8c601e1a3fb6864"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/expected",
+      "bytes": 144,
+      "sha256": "ccee370dcbcf7a53788338a9283750bd77b0edb6039dd3c2526c11e46fff151c"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/keys",
+      "bytes": 81,
+      "sha256": "fbd3231eea9f7fc471a915b1ccc9078d1e1a19e569df41f8302b34a8df354d06"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/keys-mu2",
+      "bytes": 81,
+      "sha256": "fbd3231eea9f7fc471a915b1ccc9078d1e1a19e569df41f8302b34a8df354d06"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/keys-mu4",
+      "bytes": 45,
+      "sha256": "b3259f6109d14b9ce1ed49a94bab2be61e950701cc183eb24d5a7617644982ed"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu2-L4-J2.command.json",
+      "bytes": 452,
+      "sha256": "39f6810e0dbfd59b9f96011f2007a5a09648fc425f5a504e743a4087c263e36d"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu2-L4-J2.log",
+      "bytes": 210,
+      "sha256": "833b74f07fc83cab5f505a1c47593588a36eb8955827b9208b66e9d23b1e98b1"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu2-L4-J2.output",
+      "bytes": 144,
+      "sha256": "ccee370dcbcf7a53788338a9283750bd77b0edb6039dd3c2526c11e46fff151c"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu4-L1-J4.command.json",
+      "bytes": 452,
+      "sha256": "1e1bf0c6cbc4b209feef3bf628c37058242547243760d6d666eddcabcc3d8adb"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu4-L1-J4.log",
+      "bytes": 209,
+      "sha256": "843977e35daa01f510f0e59513772eb68fdd4b09a4f50b5c27a21eb05dccb41f"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu4-L1-J4.output",
+      "bytes": 144,
+      "sha256": "ccee370dcbcf7a53788338a9283750bd77b0edb6039dd3c2526c11e46fff151c"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu4-L2-J2.command.json",
+      "bytes": 452,
+      "sha256": "be8d769d81d50173979ac46cb703636246cd342c86b2d7b8b8825e12951a9128"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu4-L2-J2.log",
+      "bytes": 210,
+      "sha256": "749d7611338098592e04d0f5dabfdf2375fce8b8f752cec38a8436d198c10752"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu4-L2-J2.output",
+      "bytes": 144,
+      "sha256": "ccee370dcbcf7a53788338a9283750bd77b0edb6039dd3c2526c11e46fff151c"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu4-L2-J4.command.json",
+      "bytes": 452,
+      "sha256": "dffc755d0f4e18ad66e0cf7ced0ecd4e839e4f8f63a201f0f357b82b8796aa87"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu4-L2-J4.log",
+      "bytes": 209,
+      "sha256": "30d76047e8df6c77305da765aab1e50b64b3e9fe0c831c3915ee926430fb12a2"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu4-L2-J4.output",
+      "bytes": 144,
+      "sha256": "ccee370dcbcf7a53788338a9283750bd77b0edb6039dd3c2526c11e46fff151c"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu4-L4-J2.command.json",
+      "bytes": 452,
+      "sha256": "108109976b6bd4200e01fa58818f501479727ec587cc6e2e362a9e0639ae3673"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu4-L4-J2.log",
+      "bytes": 210,
+      "sha256": "76d0d267beebc8a26e1246963665a427d5ca4d3f0c1fe18caebcaca6a22a5c98"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/mu4-L4-J2.output",
+      "bytes": 144,
+      "sha256": "ccee370dcbcf7a53788338a9283750bd77b0edb6039dd3c2526c11e46fff151c"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/ternary",
+      "bytes": 153,
+      "sha256": "543cba7f970154e0fe00bec7bb269f805c094df5e01643601b305da2cc235b61"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/w2",
+      "bytes": 39,
+      "sha256": "9ef61be63c88a4fd221c52a60dc0efe8ab0b42bf0140bca601d54e9dec5df8ab"
+    },
+    {
+      "path": "fixtures/adapter-balanced-R4-K17-N9-balanced/x",
+      "bytes": 68,
+      "sha256": "4f0d5ecac2ea8d0fd01260cdeb2f0849423526b72883b3e4210fe58e3f8982ce"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/expected",
+      "bytes": 324,
+      "sha256": "808c0b4ac912a9d3c864cca0f2723ad6999464b1ee36d4eeff870b5f3fb8aecf"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/keys",
+      "bytes": 729,
+      "sha256": "6e581658c87e08b5b05eba441e673783d3321aa1cb6fa21f434967087b4b08c6"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/keys-mu4",
+      "bytes": 405,
+      "sha256": "9d0ff7067c3da868b4face452d2c488411493b2f0af6532d4cf97d76c1653b03"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/mu4-L1-J4.command.json",
+      "bytes": 468,
+      "sha256": "ed96a436973d76b1b40e74ea205a20f7aaf8b6c3e272b2848a08c7fcb984a993"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/mu4-L1-J4.log",
+      "bytes": 212,
+      "sha256": "b150a50e22351b7393efb7d834a824d93645e7c7ef5f90327dd674082e3df15f"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/mu4-L1-J4.output",
+      "bytes": 324,
+      "sha256": "808c0b4ac912a9d3c864cca0f2723ad6999464b1ee36d4eeff870b5f3fb8aecf"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/mu4-L2-J2.command.json",
+      "bytes": 468,
+      "sha256": "90940af176ebd7d2913822c3c78c2e60c9e85323196ee89682da25436353c1b8"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/mu4-L2-J2.log",
+      "bytes": 213,
+      "sha256": "3da1f59466e8613c3efa9b1fc3132d4d5c3bcf66f8b335baa0193a410e506beb"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/mu4-L2-J2.output",
+      "bytes": 324,
+      "sha256": "808c0b4ac912a9d3c864cca0f2723ad6999464b1ee36d4eeff870b5f3fb8aecf"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/mu4-L2-J4.command.json",
+      "bytes": 468,
+      "sha256": "d313cbc30dde052a4caa8272c35dad1a2ebf02f9c0cbbbc34ca26296e85d5fdc"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/mu4-L2-J4.log",
+      "bytes": 210,
+      "sha256": "20301375475c47810c94f08c56e7ce49ec1b5fa9397ea6991376af2c6fbf6d1a"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/mu4-L2-J4.output",
+      "bytes": 324,
+      "sha256": "808c0b4ac912a9d3c864cca0f2723ad6999464b1ee36d4eeff870b5f3fb8aecf"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/mu4-L4-J2.command.json",
+      "bytes": 468,
+      "sha256": "e7534ac60796fc478a0fb2575608b369ed5471cae39e9986389af68a3d9ae53d"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/mu4-L4-J2.log",
+      "bytes": 212,
+      "sha256": "62e489b894373e0d54edd446bc0a2601a40e8846b4c5036b7d8525d092e5a652"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/mu4-L4-J2.output",
+      "bytes": 324,
+      "sha256": "808c0b4ac912a9d3c864cca0f2723ad6999464b1ee36d4eeff870b5f3fb8aecf"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/ternary",
+      "bytes": 1377,
+      "sha256": "d6541a9893390b46803073837c6a112404b62ed221679e3b13d57f8ffcd336eb"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/w2",
+      "bytes": 345,
+      "sha256": "ddf0a2da1adfae9b1dbc509302fa1dd0c5823fc7dff44862f7fcee2ea94a3259"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N81-exhaustive/x",
+      "bytes": 17,
+      "sha256": "3d3be36cf54f84dc914d09c4f4e8ad3b939a4e19d51693f6c4d95bb7b9767d43"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N9-exhaustive/expected",
+      "bytes": 36,
+      "sha256": "f7daf8a34fcf9dd2eabc375dbe4ac29ef20ad917a08cae57333102d84bcfa82e"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N9-exhaustive/keys",
+      "bytes": 81,
+      "sha256": "fbd3231eea9f7fc471a915b1ccc9078d1e1a19e569df41f8302b34a8df354d06"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N9-exhaustive/keys-mu2",
+      "bytes": 81,
+      "sha256": "dee206745b705419b7baee1986845f5f0319517bd7ec79017684ee4bc7cf6a79"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N9-exhaustive/mu2-L4-J2.command.json",
+      "bytes": 464,
+      "sha256": "63fd3460153757b51440423073e1de04c1d8d4485f6edb4ff7582680d4396c44"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N9-exhaustive/mu2-L4-J2.log",
+      "bytes": 203,
+      "sha256": "883a7bb53b4fa50c06ba10bf37986359dc48afd3ed301348eeefaf05abc14108"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N9-exhaustive/mu2-L4-J2.output",
+      "bytes": 36,
+      "sha256": "f7daf8a34fcf9dd2eabc375dbe4ac29ef20ad917a08cae57333102d84bcfa82e"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N9-exhaustive/ternary",
+      "bytes": 153,
+      "sha256": "fc2f2cbd4ce595de60992718da5957d14d3a714f3f723e47b68d9782310867c3"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N9-exhaustive/w2",
+      "bytes": 39,
+      "sha256": "9ef61be63c88a4fd221c52a60dc0efe8ab0b42bf0140bca601d54e9dec5df8ab"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R1-K17-N9-exhaustive/x",
+      "bytes": 17,
+      "sha256": "3d3be36cf54f84dc914d09c4f4e8ad3b939a4e19d51693f6c4d95bb7b9767d43"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/expected",
+      "bytes": 1296,
+      "sha256": "fe125c34f93d775c17dc0be65663c8f9005de4375593b06643ada55f5dd9417b"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/keys",
+      "bytes": 729,
+      "sha256": "6e581658c87e08b5b05eba441e673783d3321aa1cb6fa21f434967087b4b08c6"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/keys-mu4",
+      "bytes": 405,
+      "sha256": "9d0ff7067c3da868b4face452d2c488411493b2f0af6532d4cf97d76c1653b03"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/mu4-L1-J4.command.json",
+      "bytes": 468,
+      "sha256": "8cd66b6a03b9803ecfd426bbe9ee8b8a225ddb9ba90d4ce6cb66c083f1a6ecf6"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/mu4-L1-J4.log",
+      "bytes": 216,
+      "sha256": "8f4b0ce86672fada66775036e4d36995a4e322890d8b35708e4434d5b4375249"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/mu4-L1-J4.output",
+      "bytes": 1296,
+      "sha256": "fe125c34f93d775c17dc0be65663c8f9005de4375593b06643ada55f5dd9417b"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/mu4-L2-J2.command.json",
+      "bytes": 468,
+      "sha256": "afb8dc69b4cb327a8022497f669dc00af16c1b8119bdce343cb280543f39e5ec"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/mu4-L2-J2.log",
+      "bytes": 217,
+      "sha256": "63184d6e1df5bc90e58e53bf26577eee8caf7cc0115f14e4592df3176f67689b"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/mu4-L2-J2.output",
+      "bytes": 1296,
+      "sha256": "fe125c34f93d775c17dc0be65663c8f9005de4375593b06643ada55f5dd9417b"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/mu4-L2-J4.command.json",
+      "bytes": 468,
+      "sha256": "3c0747e3b1beb51bf7f49b3b978f3330474ca3827c62cbfbdb1f43666e4372c1"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/mu4-L2-J4.log",
+      "bytes": 216,
+      "sha256": "529d745904eae2de2f76e0e01656a7c435625dea5f6d13be58be94e4e3496256"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/mu4-L2-J4.output",
+      "bytes": 1296,
+      "sha256": "fe125c34f93d775c17dc0be65663c8f9005de4375593b06643ada55f5dd9417b"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/mu4-L4-J2.command.json",
+      "bytes": 468,
+      "sha256": "8d8fcd415c3685c22abb35e016d9db9bbfe9c4b6d8e3a6050c6dcfcff044d40e"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/mu4-L4-J2.log",
+      "bytes": 216,
+      "sha256": "d5d0111c79a0262350c05762cf6a0894ac7475c66e9c5134e9deabe9784d5d46"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/mu4-L4-J2.output",
+      "bytes": 1296,
+      "sha256": "fe125c34f93d775c17dc0be65663c8f9005de4375593b06643ada55f5dd9417b"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/ternary",
+      "bytes": 1377,
+      "sha256": "d6541a9893390b46803073837c6a112404b62ed221679e3b13d57f8ffcd336eb"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/w2",
+      "bytes": 345,
+      "sha256": "ddf0a2da1adfae9b1dbc509302fa1dd0c5823fc7dff44862f7fcee2ea94a3259"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N81-exhaustive/x",
+      "bytes": 68,
+      "sha256": "3284fcdde0454b8760e2e7b8a7deb80d2b551cc062822c39df623053f2921983"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N9-exhaustive/expected",
+      "bytes": 144,
+      "sha256": "e92839c58a8be3fe4edbd41adc04d4a8a86d37d2b4e190475fd9ea5d209bd567"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N9-exhaustive/keys",
+      "bytes": 81,
+      "sha256": "fbd3231eea9f7fc471a915b1ccc9078d1e1a19e569df41f8302b34a8df354d06"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N9-exhaustive/keys-mu2",
+      "bytes": 81,
+      "sha256": "dee206745b705419b7baee1986845f5f0319517bd7ec79017684ee4bc7cf6a79"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N9-exhaustive/mu2-L4-J2.command.json",
+      "bytes": 464,
+      "sha256": "e2673cb5109d9d88ae7f5b6945e951e714253f009bf82391ba902a8209c4eaaa"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N9-exhaustive/mu2-L4-J2.log",
+      "bytes": 210,
+      "sha256": "833b74f07fc83cab5f505a1c47593588a36eb8955827b9208b66e9d23b1e98b1"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N9-exhaustive/mu2-L4-J2.output",
+      "bytes": 144,
+      "sha256": "e92839c58a8be3fe4edbd41adc04d4a8a86d37d2b4e190475fd9ea5d209bd567"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N9-exhaustive/ternary",
+      "bytes": 153,
+      "sha256": "fc2f2cbd4ce595de60992718da5957d14d3a714f3f723e47b68d9782310867c3"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N9-exhaustive/w2",
+      "bytes": 39,
+      "sha256": "9ef61be63c88a4fd221c52a60dc0efe8ab0b42bf0140bca601d54e9dec5df8ab"
+    },
+    {
+      "path": "fixtures/adapter-exhaustive-R4-K17-N9-exhaustive/x",
+      "bytes": 68,
+      "sha256": "3284fcdde0454b8760e2e7b8a7deb80d2b551cc062822c39df623053f2921983"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/expected",
+      "bytes": 28,
+      "sha256": "3addfb141cd7c9c4c6543a82191a3707ac29c7a041217782e61d4d91c691aee8"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/keys",
+      "bytes": 63,
+      "sha256": "09b267e15dcfe530eb4f83ac9d6ad5f81e9c020f67d563bbd7f2bf4494b73513"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/keys-mu2",
+      "bytes": 63,
+      "sha256": "09b267e15dcfe530eb4f83ac9d6ad5f81e9c020f67d563bbd7f2bf4494b73513"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/keys-mu4",
+      "bytes": 35,
+      "sha256": "af3a699838474f7ed5fe533dbf32e487a1b0ed3888337e26dbf5c6ba5f8c90ff"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu2-L4-J2.command.json",
+      "bytes": 431,
+      "sha256": "5492115b936d9eb4b3f44dde5df8e94a8e5bc7b3b3bc693ce2e823b60938b0ed"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu2-L4-J2.log",
+      "bytes": 203,
+      "sha256": "431af42cde60e405db887ba1f80c6e4370fde1d57f313e92eb2a9063a24a1bad"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu2-L4-J2.output",
+      "bytes": 28,
+      "sha256": "3addfb141cd7c9c4c6543a82191a3707ac29c7a041217782e61d4d91c691aee8"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu4-L1-J4.command.json",
+      "bytes": 431,
+      "sha256": "a984058165303a88a14ce3df9a93eedc22b1dddd5418374f5b5e61041ec1bb74"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu4-L1-J4.log",
+      "bytes": 202,
+      "sha256": "16acf2e64bc5fcfd5adfb0ea2d41169b18db08441fbe83e29702a340a4355afa"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu4-L1-J4.output",
+      "bytes": 28,
+      "sha256": "3addfb141cd7c9c4c6543a82191a3707ac29c7a041217782e61d4d91c691aee8"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu4-L2-J2.command.json",
+      "bytes": 431,
+      "sha256": "c5127efe00478c78407e90378a8c2418847354a7cf1c91403e36f45067a61e2e"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu4-L2-J2.log",
+      "bytes": 203,
+      "sha256": "030b4276a6ee79211df42fdd78778f73aaeceaae8da37352be030c186dfc80a9"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu4-L2-J2.output",
+      "bytes": 28,
+      "sha256": "3addfb141cd7c9c4c6543a82191a3707ac29c7a041217782e61d4d91c691aee8"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu4-L2-J4.command.json",
+      "bytes": 431,
+      "sha256": "727b0c4dd9491ec447c1419fa01301c452dbfce8c2a1ec65e4e4e5c7594b6e1f"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu4-L2-J4.log",
+      "bytes": 200,
+      "sha256": "c5f2d247c89e76c125d97f8207f6394c3ae2e4de0260df5181e5248ad6f316aa"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu4-L2-J4.output",
+      "bytes": 28,
+      "sha256": "3addfb141cd7c9c4c6543a82191a3707ac29c7a041217782e61d4d91c691aee8"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu4-L4-J2.command.json",
+      "bytes": 431,
+      "sha256": "3de7ae2eab60d98f54c4a15cf567c5ccf18571f7f06d7a28e71b0e6a5e7c6bfc"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu4-L4-J2.log",
+      "bytes": 202,
+      "sha256": "9c4e472eded1603f9456d341a0c485d04ed8d9785cdede2ab0151a3753bfa67f"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/mu4-L4-J2.output",
+      "bytes": 28,
+      "sha256": "3addfb141cd7c9c4c6543a82191a3707ac29c7a041217782e61d4d91c691aee8"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/ternary",
+      "bytes": 119,
+      "sha256": "f616b0d54e78571a9611f343c9f8e022e859e920381ab0e4d3da01e193a7bd7e"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/w2",
+      "bytes": 30,
+      "sha256": "0679246d6c4216de0daa08e5523fb2674db2b6599c3b72ff946b488a15290b62"
+    },
+    {
+      "path": "fixtures/adapter-zero-R1-K17-N7-zeros/x",
+      "bytes": 17,
+      "sha256": "6972138e654f321d97304635d566ad0326a04490d32ca94e433af1c30eb5f8fb"
+    },
+    {
+      "path": "rtl/1024-32-2-2-4/KUSweep.sv",
+      "bytes": 96513,
+      "sha256": "8e831fb4f24a3f9033e186bc1e5bb02b74929ce5fd1b4bd064cb5df640f04ca1"
+    },
+    {
+      "path": "rtl/1024-32-2-4-2/KUSweep.sv",
+      "bytes": 123451,
+      "sha256": "21da56ace0ea6a5d87ea153bf01d2612b2512dfb539647a1f43a690d1dd1ff52"
+    },
+    {
+      "path": "rtl/1024-32-2-4-4/KUSweep.sv",
+      "bytes": 125064,
+      "sha256": "bf3ab144111e1e399c2b45b6a9236667cc92b840039b21ad1cbe60708a324a0a"
+    },
+    {
+      "path": "rtl/1024-32-4-1-4/KUSweep.sv",
+      "bytes": 146336,
+      "sha256": "9cdad94df905e54d8610ea6d32b1c5e55bbfcd0372ced8463881dca39b82b056"
+    },
+    {
+      "path": "rtl/1024-32-4-2-2/KUSweep.sv",
+      "bytes": 171256,
+      "sha256": "061d223be8f9b5bdb09aae7768c5f32cabaf3bb9b06a002e18b870835db7f36b"
+    },
+    {
+      "path": "rtl/1024-32-4-2-4/KUSweep.sv",
+      "bytes": 180829,
+      "sha256": "9ac2c9ec651eeeaf5d9bfb5197506d386711ba9c12e8a591e481a50ef1e22b1e"
+    },
+    {
+      "path": "rtl/1024-32-4-4-2/KUSweep.sv",
+      "bytes": 219803,
+      "sha256": "dcc7065efd65d673952b6c23099bfd2d99d2384db963e95b7110bb25973027b3"
+    },
+    {
+      "path": "rtl/17-8-2-4-2/KUSweep.sv",
+      "bytes": 67748,
+      "sha256": "ce52ded68ce3a7a2f4e2a72d75555fb3e46a070f1187728808233d1b147a748a"
+    },
+    {
+      "path": "rtl/17-8-4-1-4/KUSweep.sv",
+      "bytes": 109146,
+      "sha256": "9bdcf64e659fd0d3d8056e27e1435cd2f6b8c9b8ddee3ac661193f72f096b98a"
+    },
+    {
+      "path": "rtl/17-8-4-2-2/KUSweep.sv",
+      "bytes": 121662,
+      "sha256": "05e87f8973e90c803cb06a6751ba91a30ce45fecec3a771f9bcf7b47d9bc1a6a"
+    },
+    {
+      "path": "rtl/17-8-4-2-4/KUSweep.sv",
+      "bytes": 142328,
+      "sha256": "9c62e681cb696d97c9aa595235e1a7ed08287ba086bb2da02ab9e38f064f03c3"
+    },
+    {
+      "path": "rtl/17-8-4-4-2/KUSweep.sv",
+      "bytes": 164133,
+      "sha256": "a43e2cb5f51e1add4a4c115c2bbfa15e4e88be170964f048880d4622b67a4fa5"
+    },
+    {
+      "path": "rtl/2048-32-2-4-2/KUSweep.sv",
+      "bytes": 123510,
+      "sha256": "7c4d649d020f0c3844ceed7158ff4932a3c34a05969e117ec600c2159bb87b2e"
+    },
+    {
+      "path": "rtl/2048-32-4-1-4/KUSweep.sv",
+      "bytes": 146362,
+      "sha256": "ce6fcc936edb65944633265a008bfb33a61de289e3e44f611cbec9048bebd360"
+    },
+    {
+      "path": "rtl/2048-32-4-2-2/KUSweep.sv",
+      "bytes": 171306,
+      "sha256": "ae3689f9d3ce7e6b2b1852b5d5046a82d2d1c6d584f176931686bd81715afe6e"
+    },
+    {
+      "path": "rtl/2048-32-4-2-4/KUSweep.sv",
+      "bytes": 180855,
+      "sha256": "5a0906dc2c55e8a9a31b38e1a8145dcc182981a6f763f18b3a996ffa8c229dde"
+    },
+    {
+      "path": "rtl/2048-32-4-4-2/KUSweep.sv",
+      "bytes": 219853,
+      "sha256": "1142cfc7fab165c3b5f4818db85497e9ef94c2fe63cb993680a2bf6b8d95374e"
+    },
+    {
+      "path": "rtl/3072-32-2-4-2/KUSweep.sv",
+      "bytes": 123629,
+      "sha256": "bbb91fd85cbe45496659ee277e6068153b6c16ba517e30a0fced5c7e651d62df"
+    },
+    {
+      "path": "rtl/3072-32-4-1-4/KUSweep.sv",
+      "bytes": 146522,
+      "sha256": "f9d67d6650b318ec4194f363184b4fdb617e6d05531d0386558a3dc1d2745c6f"
+    },
+    {
+      "path": "rtl/3072-32-4-2-2/KUSweep.sv",
+      "bytes": 171466,
+      "sha256": "20f233b4ab49cfb6a60db9590193f565b1b1264b9808acbdaac9b47e38d03976"
+    },
+    {
+      "path": "rtl/3072-32-4-2-4/KUSweep.sv",
+      "bytes": 181015,
+      "sha256": "06e3465f0f655cbdccbb953756c205b8984fc2d1617d5057de80e56070902764"
+    },
+    {
+      "path": "rtl/3072-32-4-4-2/KUSweep.sv",
+      "bytes": 220013,
+      "sha256": "09ea8b560085efcec3bdf3c5ada800c9fb10972efbfe9988352f2c9219492a37"
+    },
+    {
+      "path": "logs/elaborate-2-2-4.command.json",
+      "bytes": 752,
+      "sha256": "49579a9099dcbe9175e62ce713206990fe5f8af8185b48ed63f0b133856e82f4"
+    },
+    {
+      "path": "logs/elaborate-2-2-4.log",
+      "bytes": 1749,
+      "sha256": "b3f4e426af55e8b85754bc971f6bebcbe893faf24107dbfa854150bcf65132c5"
+    },
+    {
+      "path": "logs/elaborate-2-4-2.command.json",
+      "bytes": 780,
+      "sha256": "1dc50971ae577b68866f988e042435b7c2935f7fd0e824c82e4aa41e74795a2b"
+    },
+    {
+      "path": "logs/elaborate-2-4-2.log",
+      "bytes": 2977,
+      "sha256": "c46e52231e5858bd603f833fc09dc9d147e29c853b99e40e09532d66ee1301ce"
+    },
+    {
+      "path": "logs/elaborate-2-4-4.command.json",
+      "bytes": 752,
+      "sha256": "a2ecc08c062d16e3111629df46449852601c167fb1f76a7ab3308f12509584e8"
+    },
+    {
+      "path": "logs/elaborate-2-4-4.log",
+      "bytes": 1748,
+      "sha256": "e5f30e0bdbc86e2abd69d44b5120c4948e063fe56ad777c303f8046119183ced"
+    },
+    {
+      "path": "logs/elaborate-4-1-4.command.json",
+      "bytes": 780,
+      "sha256": "5c236d0ecdef551117d3dfbdc887a7446ae525a18a68c54050e8fa900309c0c8"
+    },
+    {
+      "path": "logs/elaborate-4-1-4.log",
+      "bytes": 2970,
+      "sha256": "68a778bef0db376672f5c5f39124143fa0d5550e0a5d29b0e18b9ac9a3667727"
+    },
+    {
+      "path": "logs/elaborate-4-2-2.command.json",
+      "bytes": 780,
+      "sha256": "74a0698fb6013ccc9be1165b4deb0119e0dc8d52c32561a7eb219dee46e05b92"
+    },
+    {
+      "path": "logs/elaborate-4-2-2.log",
+      "bytes": 2976,
+      "sha256": "4d32fac5fa5153496ed3af038394b1a46daf8c3c7615a5ce911b1515e39343c0"
+    },
+    {
+      "path": "logs/elaborate-4-2-4.command.json",
+      "bytes": 780,
+      "sha256": "0e4b8539c87b590d37c6e84cc96bfb73f54c7b3c63ebbf12c13d7c533b182f81"
+    },
+    {
+      "path": "logs/elaborate-4-2-4.log",
+      "bytes": 2971,
+      "sha256": "5c9213068b643e3b11c20bc078627308194e8b8acbb0accc19b23ef30e0610c7"
+    },
+    {
+      "path": "logs/elaborate-4-4-2.command.json",
+      "bytes": 780,
+      "sha256": "2ed09b9eba5918d3fe389c39352e11c27b099c620943aef723042f4cbfe7e64d"
+    },
+    {
+      "path": "logs/elaborate-4-4-2.log",
+      "bytes": 2976,
+      "sha256": "a4f675b39ac08b037321cc1542d9f6e758e1f957a3a0f55b936ff026e66154c0"
+    },
+    {
+      "path": "attempts/1796210638095423146-elaborate-2-4-2.log",
+      "bytes": 2201,
+      "sha256": "2e42b9e6d44b41d6045104d0ec2c479e5c48a646309899a5f815b21d50ae68ee"
+    },
+    {
+      "path": "attempts/1796210710212996603-elaborate-4-2-2.log",
+      "bytes": 1745,
+      "sha256": "7d039d8575240345b6baef7eed6fba5de6f53df0ee30fcde94fa20582b07b3e0"
+    },
+    {
+      "path": "attempts/1796210770062583440-elaborate-4-1-4.log",
+      "bytes": 1745,
+      "sha256": "0f6bcdaa2c16abb5f82f014e45809eb845bdb5c2b9bf1e9c096cf535db812a3e"
+    },
+    {
+      "path": "attempts/1796210829922950530-elaborate-4-4-2.log",
+      "bytes": 1745,
+      "sha256": "dc8d564fd052100444a5457a4d0c42833339d0a4e55604d439d3c2a444b57cea"
+    },
+    {
+      "path": "attempts/1796210894890801273-elaborate-4-2-4.log",
+      "bytes": 1745,
+      "sha256": "29475d16bf3b104d1e9461b90e31dc6ff6cba88a4c84c16634aaa8ec850688ac"
+    }
+  ],
+  "compiled_objects_published": false
+}

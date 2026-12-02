@@ -1,0 +1,7 @@
+{
+  "expected_cases": 50,
+  "completed_cases": 50,
+  "failures": [],
+  "bit_mismatches": 0,
+  "acceptance": "zero full-output bit mismatches; exact int64 reference; immutable logical input/weight hashes"
+}

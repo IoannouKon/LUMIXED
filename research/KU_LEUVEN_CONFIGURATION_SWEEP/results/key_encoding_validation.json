@@ -1,0 +1,16 @@
+[
+  {
+    "mu": 2,
+    "key_bits": 4,
+    "patterns": 9,
+    "activation_patterns": 4,
+    "status": "PASS"
+  },
+  {
+    "mu": 4,
+    "key_bits": 7,
+    "patterns": 81,
+    "activation_patterns": 4,
+    "status": "PASS"
+  }
+]
