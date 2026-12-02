@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec env CHIPYARD_ROOT=/home/kioannou/Projects/chipyard-workspace/chipyard ACCURACY_ROOT=/home/kioannou/Projects/chipyard-workspace/chipyard/generators/LUMIXED/verification/ROUNDED_NUMERICAL_ACCURACY ID8_ROOT=/home/kioannou/Projects/LUMIXED-publication-cycle-validation/verification/PUBLICATION_CYCLE_VALIDATION /home/kioannou/Projects/chipyard-workspace/chipyard/.conda-env/bin/python3 /home/kioannou/Projects/LUMIXED-group-scale-lane-evaluation/verification/GROUP_SCALE_LANE_EVALUATION/sweep.py --detach

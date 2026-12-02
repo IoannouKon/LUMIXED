@@ -1,0 +1,21 @@
+{
+  "simulator_sha256": "cda63e9eb1fad6eddaad5d258f0b9dd7b063b268fb4719a01bd20b64c7b5934f",
+  "build": {
+    "key": {
+      "config": [
+        8,
+        4,
+        4,
+        8
+      ],
+      "mode": "scaled",
+      "generator": "73224bca5324a354c2bb85d805de4834548569abc757ac57f32c40780538efee",
+      "monitor": "aa7827eb0238c8dbac84a1ee1b363cd6ed489aa46a1660f7ea5dd61434c55f59",
+      "build_script": "f7a0816969371fbbecdebdf7046ca1129df4c6da04462c13823f079b0ec52db2"
+    },
+    "simulator_sha256": "cda63e9eb1fad6eddaad5d258f0b9dd7b063b268fb4719a01bd20b64c7b5934f"
+  },
+  "folder": "/home/kioannou/Projects/LUMIXED-group-scale-lane-evaluation/verification/GROUP_SCALE_LANE_EVALUATION/build/GS2/build/B8_RF4_YS4_scaled",
+  "observer_cpp_sha256": "d355f1103ba6c3085adada6c09a8ecb818ca6362cf0568411b0216f6cc8eaf0c",
+  "observer_sv_sha256": "825f36d4364652ccceb6bcac8299952ecdf9b9fab9487fa8229bddd394862f18"
+}

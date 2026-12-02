@@ -1,0 +1,46 @@
+[
+  {
+    "GROUP_SCALE_YS": 1,
+    "memory_sources_identical": true,
+    "files": [
+      {
+        "name": "mm.cc",
+        "sha256": "5abafdde46ef993d0abdb04b90c2240743325f039b4d144312034b9abbde4313"
+      },
+      {
+        "name": "mm.h",
+        "sha256": "63a7145da9fde9f6e8d5749ae2dc1a0602ef3dcd4343bc9ded8970dc168e733d"
+      },
+      {
+        "name": "SimDRAM.cc",
+        "sha256": "27cf1f5b5f0fc368779f393286ee425dc272060fe1dbb458ab8cf074c6df0d35"
+      },
+      {
+        "name": "mm_dramsim2.cc",
+        "sha256": "7a3f4d492dc9c5ae2c7b17df9c58d1fc78f668b54c2bae6bb456740b39af7492"
+      }
+    ]
+  },
+  {
+    "GROUP_SCALE_YS": 2,
+    "memory_sources_identical": true,
+    "files": [
+      {
+        "name": "mm.cc",
+        "sha256": "5abafdde46ef993d0abdb04b90c2240743325f039b4d144312034b9abbde4313"
+      },
+      {
+        "name": "mm.h",
+        "sha256": "63a7145da9fde9f6e8d5749ae2dc1a0602ef3dcd4343bc9ded8970dc168e733d"
+      },
+      {
+        "name": "SimDRAM.cc",
+        "sha256": "27cf1f5b5f0fc368779f393286ee425dc272060fe1dbb458ab8cf074c6df0d35"
+      },
+      {
+        "name": "mm_dramsim2.cc",
+        "sha256": "7a3f4d492dc9c5ae2c7b17df9c58d1fc78f668b54c2bae6bb456740b39af7492"
+      }
+    ]
+  }
+]

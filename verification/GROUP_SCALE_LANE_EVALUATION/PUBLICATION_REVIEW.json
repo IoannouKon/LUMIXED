@@ -1,0 +1,18 @@
+{
+  "new_cases": 30,
+  "reused_baselines": 15,
+  "weighted_comparisons": 9,
+  "raw_archive_verified": true,
+  "raw_bytes": 313046413,
+  "raw_members_verified": 605,
+  "baseline_outputs_unchanged": 15,
+  "id8_archive_unchanged": true,
+  "original_numerical_archives_unchanged": 45,
+  "original_numerical_archive_bytes": 1540549115,
+  "production_sources_unchanged": 13,
+  "confidential_pattern_findings": [],
+  "public_bytes_excluding_self_manifests": 1210096,
+  "public_files_excluding_self_manifests": 47,
+  "all_new_files_below_50_MiB": true,
+  "Vivado_executed": false
+}

@@ -1,0 +1,512 @@
+[
+  {
+    "case": "GS1_W2_DOWN",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W2_DOWN/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W2_DOWN/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W2_GATE_UP",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W2_GATE_UP/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W2_GATE_UP/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W2_K_V",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W2_K_V/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W2_K_V/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W2_O",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W2_O/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W2_O/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W2_Q",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W2_Q/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W2_Q/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W4_DOWN",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W4_DOWN/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W4_DOWN/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W4_GATE_UP",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W4_GATE_UP/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W4_GATE_UP/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W4_K_V",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W4_K_V/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W4_K_V/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W4_O",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W4_O/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W4_O/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W4_Q",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W4_Q/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W4_Q/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W8_DOWN",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W8_DOWN/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W8_DOWN/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W8_GATE_UP",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W8_GATE_UP/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W8_GATE_UP/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W8_K_V",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W8_K_V/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W8_K_V/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W8_O",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W8_O/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W8_O/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS1_W8_Q",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS1/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane1",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS1_W8_Q/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS1_W8_Q/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W2_DOWN",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W2_DOWN/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W2_DOWN/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W2_GATE_UP",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W2_GATE_UP/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W2_GATE_UP/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W2_K_V",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W2_K_V/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W2_K_V/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W2_O",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W2_O/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W2_O/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W2_Q",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W2_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W2_Q/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W2_Q/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W4_DOWN",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W4_DOWN/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W4_DOWN/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W4_GATE_UP",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W4_GATE_UP/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W4_GATE_UP/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W4_K_V",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W4_K_V/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W4_K_V/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W4_O",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W4_O/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W4_O/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W4_Q",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W4_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W4_Q/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W4_Q/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W8_DOWN",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_DOWN/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_DOWN/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W8_DOWN/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W8_DOWN/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W8_GATE_UP",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_GATE_UP/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_GATE_UP/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W8_GATE_UP/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W8_GATE_UP/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W8_K_V",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_K_V/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_K_V/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W8_K_V/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W8_K_V/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W8_O",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_O/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_O/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W8_O/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W8_O/bottlenecks.json"
+      }
+    }
+  },
+  {
+    "case": "GS2_W8_Q",
+    "command": {
+      "arguments": [
+        "$LANE_ROOT/build/GS2/build/B8_RF4_YS4_scaled/sim/simulator-chipyard.harness-GroupLane2",
+        "+permissive",
+        "+max-cycles=1000000000",
+        "+loadmem=$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_Q/test.riscv",
+        "+permissive-off",
+        "$ACCURACY_ROOT/runs/main/B8_RF4_YS4_ID8_scaled_W8_Q/test.riscv"
+      ],
+      "environment": {
+        "LUMIXED_TRACE_PATH": "$LANE_ROOT/raw/GS2_W8_Q/retirement.bin",
+        "LUMIXED_LANE_STATS": "$LANE_ROOT/raw/GS2_W8_Q/bottlenecks.json"
+      }
+    }
+  }
+]

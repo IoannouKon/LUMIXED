@@ -1,0 +1,12 @@
+{
+  "new_cases": 30,
+  "reused_lane4_cases": 15,
+  "arithmetic_mismatches": 0,
+  "operand_multiset_mismatches": 0,
+  "outputs_identical_to_lane4": 30,
+  "order_sensitive_outputs_cases": 0,
+  "unexpected_nan": 0,
+  "unexpected_inf": 0,
+  "production_RTL_modified": false,
+  "Vivado_executed": false
+}
