@@ -1,0 +1,49 @@
+{
+  "unchanged_embedded": {
+    "n": 240,
+    "predicted": 240,
+    "unsupported": 0,
+    "coverage_pct": 100.0,
+    "MAPE_pct": 0.9750187696133535,
+    "median_APE_pct": 0.22531267476195715,
+    "P95_APE_pct": 4.902591967106017,
+    "maximum_APE_pct": 9.301800225902856,
+    "signed_bias_pct": 0.1334694292530552
+  },
+  "original_protocols": {
+    "v81_original_conditional_configuration": {
+      "n": 240,
+      "predicted": 240,
+      "unsupported": 0,
+      "coverage_pct": 100.0,
+      "MAPE_pct": 5.361100246393982,
+      "median_APE_pct": 1.6941748393737632,
+      "P95_APE_pct": 24.261693824779908,
+      "maximum_APE_pct": 33.89296358526943,
+      "signed_bias_pct": 0.5696639402187982
+    },
+    "v81_original_conditional_geometry": {
+      "n": 240,
+      "predicted": 240,
+      "unsupported": 0,
+      "coverage_pct": 100.0,
+      "MAPE_pct": 8.05113185057475,
+      "median_APE_pct": 4.4554236504064875,
+      "P95_APE_pct": 30.85925177006703,
+      "maximum_APE_pct": 42.776992266748984,
+      "signed_bias_pct": 4.056273312527724
+    },
+    "v81_original_conditional_shape": {
+      "n": 240,
+      "predicted": 240,
+      "unsupported": 0,
+      "coverage_pct": 100.0,
+      "MAPE_pct": 2.829595519230271,
+      "median_APE_pct": 0.621860983221223,
+      "P95_APE_pct": 14.350107037939619,
+      "maximum_APE_pct": 32.554101736253415,
+      "signed_bias_pct": 1.1431632473444362
+    }
+  },
+  "limitation": "Historical embedded coefficients already saw all 240 old targets, including later locked components. In-sample comparator only; original CV protocols reported separately. Other profiles and INT8/R1/shared modes are outside v8.1 applicability."
+}

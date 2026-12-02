@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "checks": [
+    "unchanged legacy int16",
+    "unchanged legacy fp16",
+    "finite source credit returns on next edge",
+    "partial windows, row groups, R<YS and new banking geometries",
+    "full-width shared-scaler service work, physical row batching",
+    "active activation rows versus physical generation lanes",
+    "unsupported arithmetic and scaler counts rejected"
+  ],
+  "no_hardware_simulation": true
+}

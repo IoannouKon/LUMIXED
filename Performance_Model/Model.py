@@ -3075,9 +3075,217 @@ def _prediction_cli():
                              allow_extrapolation=a.allow_extrapolation),indent=2))
 
 
-if __name__ == '__main__':
+# --- Frozen V1 architectural estimator. Legacy implementation above is retained. ---
+from functools import lru_cache as _v1_cache
+_predict_v81 = predict
+_compute_cycles_before_v1 = compute_cycles
+MODEL_VERSION = 'lumixed-v1-architectural-estimator-v9'
+
+# V1_CALIBRATION_BEGIN
+V1_CALIBRATION = {'schema': 'lumixed-v1-global-work-v1', 'models': {'rocket_mm_magic|historical_v81': {'load_x': [-215.39200774003777, 1.4128830400153993, 8.854356195185659, 1.0333296558712883, 3.419248919748517, 6.319784203496878, 25.628208868990324], 'load_w_and_select': [-24499.387151434014, 0.8106668886988099, 0.7537692202948821, -0.6303640352833172, 17.68555555211035, -21.166993292924495, -797.2741462179193, -0.44836421292198414, 0.030676864098005904, -1.464164647666321, 0.12461853345638461], 'store_o': [-439.77093136717417, 0.942196689504789, 0.4710983447524747, 99.5262092873489, 0.9682598171859138], 'boundary_residue': [0.0, 0.0, 0.0]}, 'rocket_mm_magic|frozen_v1': {'load_x': [-117.97581511624497, 1.3504350925469208, 9.382201008546977, 1.0452087426040115, 3.8142892424647363, 6.188747997068943, 20.321464651315203], 'load_w_and_select': [-19274.362115633794, 0.8095250766868826, 0.6529180604212033, 0.2377351842579644, 18.95618645850916, -24.14036973331534, -787.9477898390098, -1.6786992746896183, 0.051865077227054836, -1.674092948738994, 0.06971725478169943], 'store_o': [-442.3656366258986, 0.9318899205973368, 0.4659449602987879, 78.77679444765195, 1.2627985724116175], 'boundary_residue': [0.0, 0.0, 0.0]}, 'tilelink_latency6|frozen_v1': {'load_x': [-0.002996588514242749, 0.499980957064772, 6.992872056598777, 0.5002799285820614, 3.9998476564872067, 4.002239428716372, 1.0221916464212153], 'load_w_and_select': [-10750.83858806166, 1.0152451110057734, 0.19340847198633096, 1.5472677758907085, 1.9522303644992653, 15.617842915962978, 74.51530635168396, 0.40111216725164556, 0.03628243745097841, -3.5859321862428857, -0.14698043106290248], 'store_o': [0.029805431943307065, 0.33329188201801896, 0.16664594100876634, 9.127912028891032, 2.6663350561502086], 'boundary_residue': [0.014481239269766738, -0.0012570280088832716, -0.00013469902626545978]}, 'tilelink_latency1|frozen_v1': {'load_x': [0.002167156568342679, 0.49997567998627646, 1.9997691573790368, 0.0, 3.999805439909093, 0.0, 0.9984143782563898], 'load_w_and_select': [-0.1192482583571959, 0.7344241432976876, 0.0059307182890915066, 0.04744574631584875, -0.1462742100232984, -1.1701936801933506, 3.0633274893049345, 0.0, 0.0, 8.288869386947225, 0.10692414221567885], 'store_o': [-0.09338244953913304, 0.43994910298558476, 0.06016792064939288, 4.159397271795209, 3.5195928239078995], 'boundary_residue': [8.996837753838218, 0.0006599140293653493, 0.0006599140293659986]}}, 'coverage': [{'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 16, 4, 2, 16, 8, True, 2, 32, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 16, 4, 2, 16, 4, True, 2, 32, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 16, 4, 2, 16, 2, True, 2, 64, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 16, 4, 2, 8, 8, True, 2, 32, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 16, 4, 2, 8, 4, True, 2, 32, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 16, 4, 2, 8, 2, True, 2, 64, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 4, 4, 4, 16, 8, True, 4, 32, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 4, 4, 4, 16, 4, True, 4, 32, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 4, 4, 4, 16, 2, True, 4, 64, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 4, 4, 4, 8, 8, True, 4, 32, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 4, 4, 4, 8, 4, True, 4, 32, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 4, 4, 4, 8, 2, True, 4, 64, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 4, 4, 16, 8, True, 4, 32, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 4, 4, 16, 4, True, 4, 32, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 4, 4, 16, 2, True, 4, 64, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 4, 4, 8, 8, True, 4, 32, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 4, 4, 8, 4, True, 4, 32, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 4, 4, 8, 2, True, 4, 64, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 8, 2, 16, 8, True, 2, 32, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 8, 2, 16, 4, True, 2, 32, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 8, 2, 16, 2, True, 2, 64, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 8, 2, 8, 8, True, 2, 32, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 8, 2, 8, 4, True, 2, 32, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 8, 2, 8, 2, True, 2, 64, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 16, 4, 2, 16, 8, False, 2, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 16, 4, 2, 16, 4, False, 2, 0, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 16, 4, 2, 16, 2, False, 2, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 16, 4, 2, 8, 8, False, 2, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 16, 4, 2, 8, 4, False, 2, 0, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 16, 4, 2, 8, 2, False, 2, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 4, 4, 4, 16, 8, False, 4, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 4, 4, 4, 16, 4, False, 4, 0, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 4, 4, 4, 16, 2, False, 4, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 4, 4, 4, 8, 8, False, 4, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 4, 4, 4, 8, 4, False, 4, 0, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 4, 4, 4, 8, 2, False, 4, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 4, 4, 16, 8, False, 4, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 4, 4, 16, 4, False, 4, 0, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 4, 4, 16, 2, False, 4, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 4, 4, 8, 8, False, 4, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 4, 4, 8, 4, False, 4, 0, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 4, 4, 8, 2, False, 4, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 8, 2, 16, 8, False, 2, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 8, 2, 16, 4, False, 2, 0, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 8, 2, 16, 2, False, 2, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 8, 2, 8, 8, False, 2, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 8, 2, 8, 4, False, 2, 0, False, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'historical_v81', 'fp32', 8, 8, 2, 8, 2, False, 2, 0, False, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 4, 4, 4, 8, 8, False, 4, 0, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 4, 4, 4, 8, 4, False, 4, 0, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 4, 4, 4, 8, 2, False, 4, 0, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 4, 4, 4, 8, 8, True, 4, 32, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 4, 4, 4, 8, 4, True, 4, 32, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 4, 4, 4, 8, 2, True, 4, 64, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 8, 8, False, 4, 0, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 8, 4, False, 4, 0, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 8, 2, False, 4, 0, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 8, 8, True, 4, 32, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 8, 4, True, 4, 32, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 8, 2, True, 4, 64, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 8, 2, 8, 8, False, 2, 0, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 8, 2, 8, 4, False, 2, 0, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 8, 2, 8, 2, False, 2, 0, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 8, 2, 8, 8, True, 2, 32, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 8, 2, 8, 4, True, 2, 32, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 8, 2, 8, 2, True, 2, 64, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 16, 4, 2, 8, 8, False, 2, 0, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 16, 4, 2, 8, 4, False, 2, 0, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 16, 4, 2, 8, 2, False, 2, 0, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 16, 4, 2, 8, 8, True, 2, 32, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 16, 4, 2, 8, 4, True, 2, 32, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 16, 4, 2, 8, 2, True, 2, 64, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 4, 4, 4, 8, 8, False, 4, 0, True, 4], 'shapes': [[1024, 2048], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 4, 4, 4, 8, 4, False, 4, 0, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 4, 4, 4, 8, 2, False, 4, 0, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 4, 4, 4, 8, 8, True, 4, 32, True, 4], 'shapes': [[1024, 2048], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 4, 4, 4, 8, 4, True, 4, 32, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 4, 4, 4, 8, 2, True, 4, 64, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 8, 4, 4, 8, 8, False, 4, 0, True, 4], 'shapes': [[1024, 2048], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 8, 4, 4, 8, 4, False, 4, 0, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 8, 4, 4, 8, 2, False, 4, 0, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 8, 4, 4, 8, 8, True, 4, 32, True, 4], 'shapes': [[1024, 2048], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 8, 4, 4, 8, 4, True, 4, 32, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 8, 4, 4, 8, 2, True, 4, 64, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 8, 8, 2, 8, 8, False, 2, 0, True, 4], 'shapes': [[1024, 2048], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 8, 8, 2, 8, 4, False, 2, 0, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 8, 8, 2, 8, 2, False, 2, 0, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 8, 8, 2, 8, 8, True, 2, 32, True, 4], 'shapes': [[1024, 2048], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 8, 8, 2, 8, 4, True, 2, 32, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 8, 8, 2, 8, 2, True, 2, 64, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 16, 4, 2, 8, 8, False, 2, 0, True, 4], 'shapes': [[1024, 2048], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 16, 4, 2, 8, 4, False, 2, 0, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 16, 4, 2, 8, 2, False, 2, 0, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 16, 4, 2, 8, 8, True, 2, 32, True, 4], 'shapes': [[1024, 2048], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 16, 4, 2, 8, 4, True, 2, 32, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'fp32', 16, 4, 2, 8, 2, True, 2, 64, True, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [1024, 3072], [3072, 1024]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 16, 8, False, 4, 0, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 16, 4, False, 4, 0, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 16, 2, False, 4, 0, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 16, 8, True, 4, 32, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 16, 4, True, 4, 32, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 16, 2, True, 4, 64, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 8, 2, 16, 8, False, 2, 0, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 8, 2, 16, 4, False, 2, 0, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 8, 2, 16, 2, False, 2, 0, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 8, 2, 16, 8, True, 2, 32, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 8, 2, 16, 4, True, 2, 32, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 8, 2, 16, 2, True, 2, 64, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 8, 8, True, 1, 32, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 8, 4, True, 1, 32, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 8, 2, True, 1, 64, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 8, 8, True, 2, 32, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 8, 4, True, 2, 32, True, 4], 'shapes': [[1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['rocket_mm_magic', 'frozen_v1', 'fp32', 8, 4, 4, 8, 2, True, 2, 64, True, 4], 'shapes': [[3072, 1024], [1024, 3072], [1024, 1024], [2048, 1024], [1024, 2048]]}, {'family': ['tilelink_latency1', 'frozen_v1', 'int8', 8, 8, 2, 8, 2, False, 2, 0, False, 1], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [17, 7]]}, {'family': ['tilelink_latency1', 'frozen_v1', 'int8', 8, 4, 4, 8, 2, False, 4, 0, False, 1], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [17, 7]]}, {'family': ['tilelink_latency1', 'frozen_v1', 'int8', 8, 8, 2, 8, 2, False, 2, 0, False, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [17, 9]]}, {'family': ['tilelink_latency1', 'frozen_v1', 'int8', 8, 4, 4, 8, 2, False, 4, 0, False, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [17, 9]]}, {'family': ['tilelink_latency1', 'frozen_v1', 'fp32', 8, 8, 2, 8, 2, False, 2, 0, False, 1], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [17, 7]]}, {'family': ['tilelink_latency1', 'frozen_v1', 'fp32', 8, 8, 2, 8, 2, False, 2, 0, False, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024], [17, 9]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'int8', 8, 8, 2, 8, 2, False, 2, 0, False, 1], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency6', 'frozen_v1', 'int8', 8, 8, 2, 8, 2, False, 2, 0, False, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency1', 'frozen_v1', 'int8', 16, 8, 1, 8, 2, False, 1, 0, False, 1], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency1', 'frozen_v1', 'int8', 16, 8, 1, 8, 2, False, 1, 0, False, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency1', 'frozen_v1', 'int8', 32, 4, 1, 8, 2, False, 1, 0, False, 1], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency1', 'frozen_v1', 'int8', 32, 4, 1, 8, 2, False, 1, 0, False, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency1', 'frozen_v1', 'fp32', 16, 8, 1, 8, 2, False, 1, 0, False, 1], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}, {'family': ['tilelink_latency1', 'frozen_v1', 'fp32', 16, 8, 1, 8, 2, False, 1, 0, False, 4], 'shapes': [[1024, 2048], [1024, 1024], [2048, 1024]]}], 'fit_protocol': {'ridge': 0.0001, 'locked_component_fraction': 0.2, 'locked_selection': 'lexicographic SHA256 of transitive operand component; first ceil(20%); independent of cycles/errors', 'cross_validation': 'purge every input/weight-related component overlapping test; never share locked groups with development', 'combined_cv': 'test shape x geometry intersection, remove both shape and geometry from training, then purge operands', 'model_selection': 'one fixed global work basis per memory/source cohort; no hyperparameter search, per-workload constants or measured cycle lookup', 'sharing_calibration': 'reduced-lane combined-stage targets never used to fit base memory/selection coefficients; concurrency roof derived from fragment work', 'acceptance': 'structural/data/unit/publication checks; numerical accuracy objectives are not pass thresholds; unfavorable errors and unsupported holdouts retained'}, 'training_measurements': 520}
+# V1_CALIBRATION_END
+
+V1_STAGES = ('load_x', 'generate_brams', 'load_w_and_select', 'store_o')
+V1_FEATURES = {
+    'load_x': ('constant','x_beats','active_window_rows','scale_beats','x_credit_work','scale_credit_work','windows'),
+    'load_w_and_select': ('constant','dense','weight_beats','weight_credit_work','column_windows','column_credit_work','windows','scaled_columns','scaled_weight_beats','bank_weight_work','table_weight_work'),
+    'store_o': ('constant','store_beats','output_words','row_groups','store_credit_work'),
+    'boundary_residue': ('constant','row_groups','windows'),
+}
+
+@_v1_cache(maxsize=16384)
+def v1_work(r,k,n,b,rf,ys,ids,w,activation='fp32',scaled=False,group_size=32,
+            group_scale_ys=None,rounded_accumulation=False,max_activation_bits=None):
+    """RTL-derived work counts, not measured cycle constants or waveform replay.
+
+    Generation uses one flush/write cycle per table input. Selection uses one
+    token per bank position; all elaborated row lanes participate, even R<YS.
+    Counts include partial windows, misaligned row/column packing and row tails.
+    """
+    for key,value in dict(R=r,K=k,N=n,B=b,RF=rf,YS=ys,ID=ids,W=w).items():
+        positive_int(key,value)
+    if w not in (2,4,8): raise ValueError('W must be 2, 4 or 8')
+    bits={'int8':8,'int16':16,'fp16':16,'fp32':32}.get(activation)
+    if bits is None: raise ValueError('activation must be int8/int16/fp16/fp32')
+    if type(scaled) is not bool or type(rounded_accumulation) is not bool:
+        raise ValueError('scaled and rounded_accumulation must be bool')
+    if scaled and activation not in ('fp16','fp32'):
+        raise ValueError('Group scaling requires floating-point activations')
+    if rounded_accumulation and activation!='fp32':
+        raise ValueError('Rounded accumulation requires FP32 activations')
+    if scaled and group_size not in (32,64,128): raise ValueError('G must be 32/64/128')
+    lanes=ys if group_scale_ys is None else positive_int('GROUP_SCALE_YS',group_scale_ys)
+    if lanes>ys: raise ValueError('GROUP_SCALE_YS must be <= YS')
+    maximum=bits if max_activation_bits is None else positive_int('max_activation_bits',max_activation_bits)
+    if activation.startswith('fp') and maximum!=bits: raise ValueError('FP hardware width must equal activation width')
+    if maximum not in (8,16,32) or maximum<bits or maximum%bits:
+        raise ValueError('Invalid maximum activation precision')
+    residency=maximum//bits
+    per_bank=rf*(1<<(8-w))*residency
+    capacity=b*per_bank
+    groups=(r+ys-1)//ys
+    dense=generation=x_beats=weight_beats=fragments=windows=active_window_rows=0
+    for row in range(0,r,ys):
+        active=min(ys,r-row)
+        for start in range(0,k,capacity):
+            size=min(capacity,k-start);span=min(per_bank,(size+b-1)//b)
+            windows+=1;active_window_rows+=active
+            generation+=span*((1<<(w-2))+1)
+            dense+=n*span
+            for rr in range(row,row+active):
+                x_beats+=sum(1 for _ in _read_packets(size,rr*k+start,span,bits,64,0))
+            period=(64//w)//math.gcd(k,64//w)
+            counts=[sum(1 for _ in _read_packets(size,col*k+start,span,w,64,0)) for col in range(min(n,period))]
+            weight_beats+=(n//period)*sum(counts)+sum(counts[:n%period]) if n>=period else sum(counts)
+            if scaled:
+                for bank in range(b):
+                    offset=start+bank*span;valid=min(span,max(0,size-bank*span))
+                    if valid: fragments+=n*((offset%group_size+valid+group_size-1)//group_size)
+    scale_beats=(n*((k+group_size-1)//group_size)*2+7)//8 if scaled else 0
+    store_beats=sum((rr*n%2+n+1)//2 for rr in range(r))
+    batch=(ys+lanes-1)//lanes
+    service=(fragments*batch+groups*n) if scaled else 0
+    return dict(constant=1.0,dense=dense,generation=generation,x_beats=x_beats,
+        weight_beats=weight_beats,scale_beats=scale_beats,store_beats=store_beats,
+        windows=windows,row_groups=groups,active_window_rows=active_window_rows,
+        output_words=r*n,column_windows=n*windows,fragments=fragments,
+        scaler_service=service,scaler_floor=(service+3*windows) if scaled else 0,
+        rounded_drain=windows if rounded_accumulation and not scaled else 0,
+        x_credit_work=x_beats/ids,scale_credit_work=scale_beats/ids,
+        weight_credit_work=weight_beats/ids,column_credit_work=n*windows/ids,
+        scaled_columns=n*windows if scaled else 0,
+        scaled_weight_beats=weight_beats if scaled else 0,
+        bank_weight_work=weight_beats/b,table_weight_work=weight_beats/rf,
+        store_credit_work=store_beats/ids,activation_bits=bits,residency_factor=residency,
+        group_scale_ys=lanes,scaling_batches=batch,group_size=group_size if scaled else 0)
+
+
+def v1_feature_vector(stage, work):
+    return [float(work[name]) for name in V1_FEATURES[stage]]
+
+
+def v1_family(r,k,n,b,rf,ys,ids,w,activation,scaled,lanes,g,rounded,profile,cohort):
+    # Coverage metadata contains no measured cycles and is never a cycle lookup.
+    return [profile,cohort,activation,b,rf,ys,ids,w,bool(scaled),lanes if scaled else ys,
+            g if scaled else 0,bool(rounded),r]
+
+
+def predict(r,k,n,b,rf,ys,ids,w,scaled=False,calibration=None,group_size=None,
+            allow_extrapolation=False,group_scale_ys=None,*,activation='fp32',
+            rounded_accumulation=False,memory_profile='rocket_mm_magic',
+            rtl_cohort='frozen_v1',memory_latency=None,beat_time=1,
+            max_activation_bits=None,buffers_w=2,DMA_WIDTH=64):
+    """Self-contained V1 cycle estimator, with explicit memory/source cohorts.
+
+    total_cycles is the sum of four exclusive PC stages. boundary_total_cycles
+    adds estimated native setup/residue, where applicable. Other overlapping
+    counters are not added. Calibrated means fitted; it does not mean cycle exact.
+    """
+    if calibration is not None and not isinstance(calibration,dict):
+        calibration=json.loads(Path(calibration).read_text())
+    if isinstance(calibration,dict) and 'groups' in calibration:
+        if activation!='fp32' or memory_profile!='rocket_mm_magic':
+            raise ValueError('v8 calibration is specific to historical FP32 Rocket')
+        return _predict_v81(r,k,n,b,rf,ys,ids,w,scaled,calibration,group_size,
+                            allow_extrapolation,group_scale_ys)
+    if buffers_w!=2 or DMA_WIDTH!=64:
+        raise ValueError('V1 estimator supports two buffers and 64-bit DMA only')
+    allowed=('rocket_mm_magic','tilelink_latency1','tilelink_latency6')
+    if memory_profile not in allowed: raise ValueError('Unsupported memory profile: '+memory_profile)
+    nominal_latency=1 if memory_profile=='tilelink_latency1' else 6
+    latency=nominal_latency if memory_latency is None else _integer('memory_latency',memory_latency,0)
+    beat_time=_integer('beat_time',beat_time)
+    g=(64 if w==2 else 32) if group_size is None else group_size
+    work=v1_work(r,k,n,b,rf,ys,ids,w,activation,scaled,g,group_scale_ys,
+                 rounded_accumulation,max_activation_bits)
+    cal=V1_CALIBRATION if calibration is None else calibration
+    if cal.get('schema')!='lumixed-v1-global-work-v1': raise ValueError('Invalid V1 calibration schema')
+    key=memory_profile+'|'+rtl_cohort
+    coeff=cal.get('models',{}).get(key)
+    if coeff is None:
+        raise ValueError('Unsupported memory/source cohort '+key+'; no compatible calibration')
+    family=v1_family(r,k,n,b,rf,ys,ids,w,activation,scaled,work['group_scale_ys'],g,
+                      rounded_accumulation,memory_profile,rtl_cohort)
+    entry=next((x for x in cal.get('coverage',[]) if x['family']==family),None)
+    measured_shape=entry is not None and [k,n] in entry['shapes']
+    memory_override=latency!=nominal_latency or beat_time!=1
+    extrap=not measured_shape or memory_override or work['residency_factor']!=1
+    if extrap and not allow_extrapolation:
+        raise ValueError('Unmeasured parameter/shape combination; pass allow_extrapolation=True')
+    stages={}
+    for stage in ('load_x','load_w_and_select','store_o'):
+        stages[stage]=max(0,int(round(_dot(v1_feature_vector(stage,work),coeff[stage]))))
+    stages['load_w_and_select']+=int(work['rounded_drain'])
+    stages['generate_brams']=int(work['generation'])
+    # The producer and selector overlap. Group service is a concurrent resource
+    # roof, not added serial work. FIFO/credit/RR effects remain estimator error.
+    stages['load_w_and_select']=max(stages['load_w_and_select'],int(work['dense']+work['rounded_drain']),int(work['scaler_floor']))
+    if memory_override:
+        old=max(1,(nominal_latency+1)/ids)
+        new=max(beat_time,(latency+1)/ids)
+        stages['load_x']+=max(0,int(math.ceil((work['x_beats']+work['scale_beats'])*(new-old))))
+        stages['store_o']+=max(0,int(math.ceil(work['store_beats']*(new-old))))
+        stages['load_w_and_select']=max(stages['load_w_and_select'],int(math.ceil(work['weight_beats']*new)))
+    residue=max(0,int(round(_dot(v1_feature_vector('boundary_residue',work),coeff['boundary_residue']))))
+    total=sum(stages.values())
+    return dict(model_version=MODEL_VERSION,prediction_status='EXTRAPOLATED' if extrap else 'MEASURED_PARAMETER_DOMAIN',
+        validation_scope='Cycle estimator; see grouped holdout coverage/errors, not a cycle-exact claim',
+        R=r,K=k,N=n,B=b,RF=rf,YS=ys,DMA_ID=ids,weight_bits=w,activation=activation,
+        group_scaled=bool(scaled),group_size=work['group_size'],group_scale_ys=work['group_scale_ys'],
+        rounded_accumulation=rounded_accumulation,memory_profile=memory_profile,rtl_cohort=rtl_cohort,
+        total_cycles=total,controller_cycles=total,boundary_residue_cycles=residue,
+        boundary_total_cycles=total+residue,predicted_stages=stages,
+        cycles_load_X=stages['load_x'],cycles_generate_Products=stages['generate_brams'],
+        cycles_loadW_select=stages['load_w_and_select'],cycles_store_output=stages['store_o'],
+        dense_selection_lower_bound=work['dense'],scaler_service_floor=work['scaler_floor'],
+        intrinsic_rounded_drain_cycles=work['rounded_drain'],work_counts=work,
+        overlap_model='max(selection, effective DMA/weight-buffer prediction, fragment service); no sum of overlapping PC counters')
+
+
+def compute_cycles_fp32(Rin,Cin,Cout,in_bits,w_bits,XS,YS,ID,*,factor=4,buffers_w=2,
+                        DMA_WIDTH=64,group_scale_mode='off',group_size=None,group_scale_ys=None,
+                        calibration=None,allow_extrapolation=False,activation='fp32',**kwargs):
+    if in_bits!=32 or activation!='fp32': raise ValueError('FP32 adapter requires in_bits=32 and activation=fp32')
+    if group_scale_mode not in ('off','on'): raise ValueError('group_scale_mode must be off/on')
+    return predict(Rin,Cin,Cout,XS,factor,YS,ID,w_bits,scaled=group_scale_mode=='on',
+        group_size=group_size,group_scale_ys=group_scale_ys,calibration=calibration,
+        allow_extrapolation=allow_extrapolation,activation=activation,buffers_w=buffers_w,DMA_WIDTH=DMA_WIDTH,**kwargs)
+
+@_wraps(_compute_cycles_legacy)
+def compute_cycles(*args,**kwargs):
+    bits=args[3] if len(args)>3 else kwargs.get('in_bits')
+    if bits==32:return compute_cycles_fp32(*args,**kwargs)
+    if bits==8:
+        names=('Rin','Cin','Cout','in_bits','w_bits','XS','YS','ID')
+        vals=dict(zip(names,args));vals.update(kwargs)
+        required=[vals.pop(x) for x in names]
+        rr,kk,nn,_,ww,bb,yy,ii=required
+        rf=vals.pop('factor',4);activation=vals.pop('activation','int8')
+        mode=vals.pop('group_scale_mode','off')
+        if mode!='off':raise ValueError('INT8 group scaling is unsupported')
+        return predict(rr,kk,nn,bb,rf,yy,ii,ww,activation=activation,**vals)
+    # Keep the original INT16/FP16 event simulator and its established options.
+    return _compute_cycles_legacy(*args,**kwargs)
+
+
+def _v1_cli():
+    p=argparse.ArgumentParser(description='LUMIXED V1 architectural cycle estimator (not cycle exact)')
+    for name in ('r','k','n','b','rf','ys','id','w'):p.add_argument('--'+name,type=int,required=True)
+    p.add_argument('--activation',choices=['int8','int16','fp16','fp32'],default='fp32')
+    p.add_argument('--scale',choices=['on','off'],default='off')
+    p.add_argument('--rounded',action='store_true')
+    p.add_argument('--group-size',type=int,choices=[32,64,128])
+    p.add_argument('--group-scale-ys',type=int)
+    p.add_argument('--memory-profile',choices=['rocket_mm_magic','tilelink_latency1','tilelink_latency6'],default='rocket_mm_magic')
+    p.add_argument('--rtl-cohort',choices=['frozen_v1','historical_v81'],default='frozen_v1')
+    p.add_argument('--allow-extrapolation',action='store_true')
+    a=p.parse_args()
+    print(json.dumps(predict(a.r,a.k,a.n,a.b,a.rf,a.ys,a.id,a.w,activation=a.activation,
+        scaled=a.scale=='on',rounded_accumulation=a.rounded,group_size=a.group_size,
+        group_scale_ys=a.group_scale_ys,memory_profile=a.memory_profile,rtl_cohort=a.rtl_cohort,
+        allow_extrapolation=a.allow_extrapolation),indent=2))
+
+if __name__=='__main__':
     if '--validate' in sys.argv:
-        sys.argv.remove('--validate')
-        _calibration_cli()
-    else:
-        _prediction_cli()
+        sys.argv.remove('--validate');_calibration_cli()
+    else:_v1_cli()

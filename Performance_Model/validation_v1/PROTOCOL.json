@@ -1,0 +1,10 @@
+{
+  "ridge": 0.0001,
+  "locked_component_fraction": 0.2,
+  "locked_selection": "lexicographic SHA256 of transitive operand component; first ceil(20%); independent of cycles/errors",
+  "cross_validation": "purge every input/weight-related component overlapping test; never share locked groups with development",
+  "combined_cv": "test shape x geometry intersection, remove both shape and geometry from training, then purge operands",
+  "model_selection": "one fixed global work basis per memory/source cohort; no hyperparameter search, per-workload constants or measured cycle lookup",
+  "sharing_calibration": "reduced-lane combined-stage targets never used to fit base memory/selection coefficients; concurrency roof derived from fragment work",
+  "acceptance": "structural/data/unit/publication checks; numerical accuracy objectives are not pass thresholds; unfavorable errors and unsupported holdouts retained"
+}

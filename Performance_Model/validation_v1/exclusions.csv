@@ -1,0 +1,96 @@
+source,reason,engine,branch,path
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku4,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku4,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku4,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku4,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku4,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku4,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku4,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku4,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku4,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv,KU engine; not a LUMIXED calibration target,ku4,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-qwen.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-smoke.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-smoke.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-smoke.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-smoke.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-smoke.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-smoke.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-smoke.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-smoke.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-smoke.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-smoke.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-smoke.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-smoke.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-sensitivity.csv,KU engine; not a LUMIXED calibration target,ku2,,
+sources/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-sensitivity.csv,KU engine; not a LUMIXED calibration target,ku2,,
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,publication-cycle-validation,rounded_output_identity.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,publication-cycle-validation,cycle_ppa_compatibility.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,publication-cycle-validation,weighted_projection_cycles.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,publication-cycle-validation,rocket_timing_trace_by_window.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,publication-cycle-validation,weighted_tilelink_cycles.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,publication-cycle-validation,raw_evidence_index.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,publication-cycle-validation,operand_identity.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,publication-cycle-validation,historical_rocket_cycle_comparison.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,publication-cycle-validation,waveform_window_events.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,publication-cycle-validation,cross_boundary_numerical_comparison.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,id16-publication-evaluation,id8_vs_id16_projection_cycles.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,id16-publication-evaluation,raw_evidence_index.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,id16-publication-evaluation,weighted_196_projection_cycles.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,id16-publication-evaluation,numerical_accuracy.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,id16-publication-evaluation,bottleneck_summary.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,id16-publication-evaluation,baselines/weighted_projection_cycles.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,id16-publication-evaluation,baselines/rounded_publication_cycles.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,group-scale-lane-evaluation,cycle_comparison.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,group-scale-lane-evaluation,all_lane_projection_cycles.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,group-scale-lane-evaluation,raw_evidence_index.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,group-scale-lane-evaluation,weighted_196_projection_cycles.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,group-scale-lane-evaluation,numerical_accuracy.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,group-scale-lane-evaluation,bottleneck_summary.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,group-scale-lane-evaluation,baselines/lane4_projection_cycles.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,ku-leuven-matched-benchmark,results/paired.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,ku-leuven-matched-benchmark,results/weighted.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,ku-leuven-r1-optimization,results/comparison.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,ku-leuven-r1-optimization,results/weighted_196_projection_cycles.csv
+,"KU-only configuration sweep, never a calibration target",,ku-leuven-configuration-sweep,results/comparisons.csv
+,"KU-only configuration sweep, never a calibration target",,ku-leuven-configuration-sweep,results/weighted_196_projection_cycles.csv
+,"KU-only configuration sweep, never a calibration target",,ku-leuven-configuration-sweep,results/baseline_projection_cycles.csv
+,"KU-only configuration sweep, never a calibration target",,ku-leuven-configuration-sweep,results/bottleneck_summary.csv
+,"KU-only configuration sweep, never a calibration target",,ku-leuven-configuration-sweep,results/adapter_validation.csv
+,"KU-only configuration sweep, never a calibration target",,ku-leuven-configuration-sweep,results/matched_parallelism.csv
+,"KU-only configuration sweep, never a calibration target",,ku-leuven-configuration-sweep,results/projection_cycles.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,partial_checks.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,by_gemm.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,summary.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,nonfinite_outputs.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,full_soc_comparison.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,by_hardware.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,by_precision_scaling.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,archives/excluded_files.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,stress_root_cause/first_nan_per_output.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,stress_root_cause/input_ranges.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,stress_root_cause/arithmetic_traces.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,stress_root_cause/case_metrics.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,stress_root_cause/conventional_comparison.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,stress_root_cause/subtotal_overflows.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,archive_audit/exact_reference_provenance.csv
+,"Numerical-only, aggregate/weighted, duplicate baseline or diagnostic/comparison table; canonical timing tables selected explicitly",,rounded-accuracy-publication,archive_audit/elaboration_evidence.csv

@@ -1,0 +1,11 @@
+{
+  "unit_tests": "PASS",
+  "production_RTL_unchanged": true,
+  "compiled_binaries_published": false,
+  "compact_bytes_before_review": 3331436,
+  "accuracy_objectives_are_not_acceptance_thresholds": true,
+  "unfavorable_and_unsupported_cases_preserved": true,
+  "only_LUMIXED_targets": true,
+  "new_Verilator_runs": 0,
+  "Vivado_runs": 0
+}

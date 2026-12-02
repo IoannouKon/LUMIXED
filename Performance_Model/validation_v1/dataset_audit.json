@@ -1,0 +1,21 @@
+{
+  "raw_canonical_rows": 732,
+  "unique_rows": 732,
+  "deduplicated_rows": 0,
+  "original_v81_rows": 240,
+  "non_LUMIXED_targets": 0,
+  "input_weight_components": 94,
+  "unknown_operand_controls": 70,
+  "boundary_accounting": "total=sum four exclusive PC stages; native setup/residue retained separately",
+  "historical_cohort_not_merged_with_frozen": true,
+  "branches_retrieved": [
+    "publication-cycle-validation",
+    "id16-publication-evaluation",
+    "group-scale-lane-evaluation",
+    "ku-leuven-matched-benchmark",
+    "ku-leuven-r1-optimization",
+    "ku-leuven-configuration-sweep",
+    "rounded-accuracy-publication"
+  ],
+  "numerical_stress_results_preserved": "280 NaNs and cancellation failures remain in rounded-accuracy-publication; no cycle labels in summary; excluded for lack of timing target, not numerical favorability"
+}

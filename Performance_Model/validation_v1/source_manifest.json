@@ -1,0 +1,33 @@
+{
+  "production_revision": "13c701bce0dc2e45fd0dba9877b65ab35b2beae8",
+  "unchanged_v81_sha256": "d2658fd847b4bbdd5de623ea58e05e1a3ac3af018570e46dcaa9a7c75d901625",
+  "updated_model_sha256": "7f6161713ef39672086647a679a3183f04f49e75e99825662d77f66f575f1f0f",
+  "production_worktree_sha256": {
+    "ActivationAddressCounter.scala": "eb29f55bb0ac867b99f918372f96edb914638a804358dc8e15913629a8b84712",
+    "ChunkInfoModules.scala": "c3852632caa0134eae791366db4587ab260b9c2c3212fc432c6390d8fbff1c0b",
+    "Config.scala": "4b1b716b95671a864c2e142a566d141dbc025236498b1b55edbcd2d70fa2d755",
+    "DMA.scala": "0e869e24d3e25b43f105846cf896ffd9b59997012f692ee1441856a30e721a60",
+    "ExactScaleMultiplier.scala": "2fe1f0674a21ddc5ecffe790f190e390778411d2a317e721dc22698ec2eb7122",
+    "FP16.scala": "dc012ce0ec9c74fa44b73428228d8af91925e7cf1eb8bb2ea0a032be3098d0e3",
+    "GroupScaleEngine.scala": "8ce199ac06931cdad4f4d24f464fe2b01f87a5adcfbe6886731945d46655b2de",
+    "LUMIXEDTopHelpers.scala": "c61c3e500754182b556ddbd4eadb145270e3c3a06d5bb33d44e009c446f90634",
+    "LUMIXED_Top.scala": "edffd2977349764c2a521e9eacffe4e6f60b6e940fee3c61fc536c70c9d8c002",
+    "OutputAccumulator.scala": "570e429ddc85d123d06507eecf3af489d3ca664327d384afef1b6577d89035cb",
+    "Product_Generator.scala": "3608d89c8f15b09e21cbf0485f07d3ac5f8432fe26a6344bffa074bda07f6931",
+    "SignExtractor.scala": "f5da3a43b182829927758cfad335fc218a74989953ae9d60c05deb4217a2e8e6",
+    "ZeroWeightSelector.scala": "d3f8be9d5a92193654a46ec60623d0eb1686ba5b88f905ce225e08ed5f5cccd8"
+  },
+  "dataset_sha256": "976be7729c3b692438b4d06637b192f4edf7c46f7a1b42d49084ca620e8683f7",
+  "protocol": {
+    "ridge": 0.0001,
+    "locked_component_fraction": 0.2,
+    "locked_selection": "lexicographic SHA256 of transitive operand component; first ceil(20%); independent of cycles/errors",
+    "cross_validation": "purge every input/weight-related component overlapping test; never share locked groups with development",
+    "combined_cv": "test shape x geometry intersection, remove both shape and geometry from training, then purge operands",
+    "model_selection": "one fixed global work basis per memory/source cohort; no hyperparameter search, per-workload constants or measured cycle lookup",
+    "sharing_calibration": "reduced-lane combined-stage targets never used to fit base memory/selection coefficients; concurrency roof derived from fragment work",
+    "acceptance": "structural/data/unit/publication checks; numerical accuracy objectives are not pass thresholds; unfavorable errors and unsupported holdouts retained"
+  },
+  "raw_artifact_location": "/home/kioannou/lumixed-model-v1-build",
+  "no_new_simulation_or_synthesis": true
+}
