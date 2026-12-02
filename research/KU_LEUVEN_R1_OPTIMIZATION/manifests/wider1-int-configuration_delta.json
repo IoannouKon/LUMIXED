@@ -1,0 +1,14 @@
+{
+  "banks_per_row": [
+    "8",
+    "32"
+  ],
+  "parallel_rows": [
+    "4",
+    "1"
+  ],
+  "GROUP_SCALE_YS": [
+    "4",
+    "1"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "expected_cases": 30,
+  "completed_cases": 30,
+  "failures": [],
+  "bit_mismatches": 0,
+  "baseline_output_hash_matches": 30,
+  "complete_weighted_comparisons": 6,
+  "acceptance": "Every output bit equals independent exact integer/dyadic reference; no tolerance",
+  "realistic_fp32_limitation": "Identical existing dyadic FP32 operands, not a general FP32 accuracy campaign"
+}

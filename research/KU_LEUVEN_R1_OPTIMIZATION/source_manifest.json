@@ -1,0 +1,59 @@
+{
+  "base_research_commit": "2b59d00abfb51576396cd8d90342f7f7d4d521ea",
+  "production_revision": "13c701bce0dc2e45fd0dba9877b65ab35b2beae8",
+  "production_source_sha256": {
+    "ActivationAddressCounter.scala": "eb29f55bb0ac867b99f918372f96edb914638a804358dc8e15913629a8b84712",
+    "ChunkInfoModules.scala": "c3852632caa0134eae791366db4587ab260b9c2c3212fc432c6390d8fbff1c0b",
+    "Config.scala": "4b1b716b95671a864c2e142a566d141dbc025236498b1b55edbcd2d70fa2d755",
+    "DMA.scala": "0e869e24d3e25b43f105846cf896ffd9b59997012f692ee1441856a30e721a60",
+    "ExactScaleMultiplier.scala": "2fe1f0674a21ddc5ecffe790f190e390778411d2a317e721dc22698ec2eb7122",
+    "FP16.scala": "dc012ce0ec9c74fa44b73428228d8af91925e7cf1eb8bb2ea0a032be3098d0e3",
+    "GroupScaleEngine.scala": "8ce199ac06931cdad4f4d24f464fe2b01f87a5adcfbe6886731945d46655b2de",
+    "LUMIXEDTopHelpers.scala": "c61c3e500754182b556ddbd4eadb145270e3c3a06d5bb33d44e009c446f90634",
+    "LUMIXED_Top.scala": "edffd2977349764c2a521e9eacffe4e6f60b6e940fee3c61fc536c70c9d8c002",
+    "OutputAccumulator.scala": "570e429ddc85d123d06507eecf3af489d3ca664327d384afef1b6577d89035cb",
+    "Product_Generator.scala": "3608d89c8f15b09e21cbf0485f07d3ac5f8432fe26a6344bffa074bda07f6931",
+    "SignExtractor.scala": "f5da3a43b182829927758cfad335fc218a74989953ae9d60c05deb4217a2e8e6",
+    "ZeroWeightSelector.scala": "d3f8be9d5a92193654a46ec60623d0eb1686ba5b88f905ce225e08ed5f5cccd8"
+  },
+  "baseline_provenance_sha256": "4abc989b6be5ec3968028e43c571cf372903fd18b7b23df3848d399a15062adb",
+  "driver_sha256": "cd1b0c675f281374fb110f55c68279cf29ec79307b2d026629f2f67aa427873b",
+  "io_sha256": "5d44a2256b3b96bd24b51fcbc3d5e037ec6c768dbfe4a6ec95038e2a53eb4c3e",
+  "benchmark_sha256": "dd87ca3e5d4cf2dd8dea0577b975f84584e006ff34faf0b9d37b02dda3a09a37",
+  "elaborator_sha256": "079767f21faa101460e11148909ecea278a53ef79005e54c836c5bcd09a93110",
+  "sweep_sha256": "1006edfa8bdec4ad05cd7d153fc0a487841309063ac419310cb53b20b26a6c37",
+  "verilator": "Verilator 5.022 2024-02-24 rev conda-forge build 1",
+  "java": "Picked up JAVA_TOOL_OPTIONS: -Xmx768m -Xss8M -XX:ActiveProcessorCount=2\nopenjdk version \"20.0.2-internal\" 2023-07-18\nOpenJDK Runtime Environment (build 20.0.2-internal-adhoc..src)\nOpenJDK 64-Bit Server VM (build 20.0.2-internal-adhoc..src, mixed mode, sharing)",
+  "firtool": "LLVM (http://llvm.org/):\n  LLVM version 19.0.0git\n  Optimized build.\nCIRCT firtool-1.75.0",
+  "chipyard_jar_sha256": "7338b34b55d2e99cc5c53e60e2c3d02203ea5227a6556ce49c576851460888e8",
+  "tapeout_jar_sha256": "97267ac5652e9a12c85dfc92136147df366958196046f1d7cad3f5cb87bab9d5",
+  "baseline_csv_sha256": {
+    "int-qwen.csv": "6db4c57813b41b1569edf775ff5546327481668157e57b5f070061341b2f8680",
+    "fp32-qwen.csv": "2d24c5f9e5248c9c252632c77ccf05169f1f5a531a85fa355e70236b9d4f40ee"
+  },
+  "parameters": {
+    "DMA_ID": 8,
+    "DMA_Bytes": 8,
+    "W_BUFFS": 2,
+    "Rin": 4,
+    "Cin": 3072,
+    "Cout": 3072,
+    "ROUNDED_ACCUMULATION": false,
+    "GROUP_SCALE_ALIGNED": false,
+    "GROUP_SCALE_DEFERRED": false,
+    "runtime_weight_bits": 2,
+    "ternary_values": [
+      -1,
+      0,
+      1
+    ],
+    "R": [
+      1,
+      4
+    ],
+    "service_latency": 1
+  },
+  "measurement": "Unchanged native-interface driver; reset/configuration through final DMA response; not Rocket system cycles",
+  "no_Vivado": true,
+  "no_production_RTL_changes": true
+}

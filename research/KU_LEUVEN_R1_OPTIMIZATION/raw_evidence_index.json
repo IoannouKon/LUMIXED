@@ -1,0 +1,1018 @@
+{
+  "lumixed-wider1-int/scala.log": {
+    "bytes": 291,
+    "sha256": "d5a2ad42cbbd2979ddd9f0970ae5055e161340a472923f3cda208040696c462b"
+  },
+  "lumixed-wider1-int/elaboration.json": {
+    "bytes": 14741,
+    "sha256": "752d34dbdad8aef40b677d30d561e9055ce1264ee06f09140704f042fe707c03"
+  },
+  "lumixed-wider1-int/generate.command.json": {
+    "bytes": 966,
+    "sha256": "89bad2517094f3b6090b24b22873c939c384adaa33b290fdd2a35f56a59a4a93"
+  },
+  "lumixed-wider1-int/BenchmarkConfig.scala": {
+    "bytes": 792,
+    "sha256": "64b055f1354d4f83ce49d1b998e8e0a89b6e988c85e386edac7cb557444b2bba"
+  },
+  "lumixed-wider1-int/generate.log": {
+    "bytes": 67291,
+    "sha256": "b1743304b37ee30aaf8e7a03d59a6e5c66bc6cdff3968d0489433b3395fbe73b"
+  },
+  "lumixed-wider1-int/scala.command.json": {
+    "bytes": 2152,
+    "sha256": "5f83de1358dd7bb17a9306ef2a276d724515a51043bdc831061b1c2bbdb76547"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x10020000.0.regmap.json": {
+    "bytes": 4476,
+    "sha256": "a563d795e095f9f83df2647e5e0fc3602e4f007278ac9fb8cfe690f13a1ce60c"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.firtool.log": {
+    "bytes": 46248,
+    "sha256": "fced58ef38171051ffc4b86c8bacf15e62566963d61ee2d0fbb9a278504d7178"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x100000.0.regmap.json": {
+    "bytes": 251,
+    "sha256": "e40fd9c81cb9a2a224fd4d94c9c067c3ac890b45fe53824356e8ffdeac4ac926"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.l2.json": {
+    "bytes": 932,
+    "sha256": "0f483f394b5748918cca967417aba8dadddc076fd06242de81bc21c5e19d6c05"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/top_module_hierarchy.json": {
+    "bytes": 302121,
+    "sha256": "1274a5926f8b1a9ffac6a36019f1358fd9573d5cc1f44d49e908c5e4df51d219"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/model_module_hierarchy.json": {
+    "bytes": 436991,
+    "sha256": "5c80a780150baeb023d5a3f35f55e92cf2077c8ec66762b2e17e905ac657c801"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0xc000000.0.regmap.json": {
+    "bytes": 4283,
+    "sha256": "a029305455e4128dc88cc47166ee23ad11c90b9212452720d974815ac99e5811"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x2000000.0.regmap.json": {
+    "bytes": 4524,
+    "sha256": "4a51b6ac335b42a2d0ec678ed0319959655c67c4b0ef90f4267a669832888287"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/model_module_hierarchy.uniquified.json": {
+    "bytes": 446903,
+    "sha256": "160db4f419a7a42c839cddc55dcba3048fb611bde95e80d5216da692b71e6fa3"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.memmap.json": {
+    "bytes": 1470,
+    "sha256": "b5601c3b8d29c684acc96c5d4686f750954965c210015ecbbaaae25a3460d61a"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.json": {
+    "bytes": 4336,
+    "sha256": "6f98209c55c2a8030b99783e8ad0e8659e0eae5e74da836b2b84e909923b6dec"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x0.1.regmap.json": {
+    "bytes": 302221,
+    "sha256": "c2d96e74f1be583a7ddf1408207498933fe5f6439b4a729fea221940fcf8eb0d"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x40.0.regmap.json": {
+    "bytes": 4953,
+    "sha256": "cc0470068cdc681f227e4a3e64039db8bdbd622da261b94ad83f7b9ff827e501"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x0.0.regmap.json": {
+    "bytes": 50656,
+    "sha256": "12bab4658b7053f1e22b6ac938ade87c7665e91599f73c286f08af0f1dde46c2"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.anno.json": {
+    "bytes": 448649,
+    "sha256": "a45406f1270be8ed2848cbf636a6bdc0f45d5def8185cc7a21368e541bcca796"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x110000.0.regmap.json": {
+    "bytes": 257,
+    "sha256": "02fff981d66db8a1ef19c9c9042a90f201c7d4238cf7aa85e6c8729e32a31586"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.appended.anno.json": {
+    "bytes": 454756,
+    "sha256": "0fd006346614f895c30949896fd013eee5a2d7d8509aeb767aa9cafadcec1844"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x1000.0.regmap.json": {
+    "bytes": 1146,
+    "sha256": "ae9def49605a8c92bf4dd10f3ceb54a9a0ec95443db94b37c9df7092510edb95"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.extrafirtool.anno.json": {
+    "bytes": 567,
+    "sha256": "81098e287abf706b3d9c61a7ac48075932bdc8a413e4a48956884f8ceab016dd"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x2010000.0.regmap.json": {
+    "bytes": 2489,
+    "sha256": "123935fa0dcd31b8dd19ed28b51f72ff5cd37b72ae10c7574773160d31b1df68"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.chisel.log": {
+    "bytes": 7339,
+    "sha256": "0a14a1c56837fdbd96e86129f30df2342464e23d1553f8b8b2f05e871074cad4"
+  },
+  "lumixed-wider1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/gen-collateral/metadata/seq_mems.json": {
+    "bytes": 19341,
+    "sha256": "497b2e36830e5023f7bd1fc885fe3135536447b0a79e3d124c2daf595892401a"
+  },
+  "fixtures/GateUp-1-1024-3072-int-balanced/lumixed-compactr1-1.log": {
+    "bytes": 330,
+    "sha256": "c480432e007e568165a15e6bed11414307c613963f50f70e6f1a82a3f2fb6f85"
+  },
+  "fixtures/GateUp-1-1024-3072-int-balanced/w2": {
+    "bytes": 786432,
+    "sha256": "0a19d92f16bff6000ba06446e1dd6a329ec0aff2b57b70362d603b5e0325183c"
+  },
+  "fixtures/GateUp-1-1024-3072-int-balanced/keys": {
+    "bytes": 1572864,
+    "sha256": "68adcea249ae5f3786756536351a014545612f10a994f7835619cd85e325372b"
+  },
+  "fixtures/GateUp-1-1024-3072-int-balanced/x": {
+    "bytes": 1024,
+    "sha256": "c9cf990a02a529640b9e1e5f57b232a0f468ec0c8a178308535c8b9e1d97c3b7"
+  },
+  "fixtures/GateUp-1-1024-3072-int-balanced/expected": {
+    "bytes": 12288,
+    "sha256": "bf4e7f9940eee3a04d21f2384d5d77e4779b5fd8e6746df176d96594491ec7f1"
+  },
+  "fixtures/GateUp-1-1024-3072-int-balanced/lumixed-wider1-1.log": {
+    "bytes": 328,
+    "sha256": "223b5a04453b575948f5789f4411537d9175f099c4c66d358d2fc6765e08064d"
+  },
+  "fixtures/GateUp-1-1024-3072-int-balanced/lumixed-wider1-1.output": {
+    "bytes": 12288,
+    "sha256": "bf4e7f9940eee3a04d21f2384d5d77e4779b5fd8e6746df176d96594491ec7f1"
+  },
+  "fixtures/GateUp-1-1024-3072-int-balanced/lumixed-compactr1-1.output": {
+    "bytes": 12288,
+    "sha256": "bf4e7f9940eee3a04d21f2384d5d77e4779b5fd8e6746df176d96594491ec7f1"
+  },
+  "fixtures/Q-4-1024-2048-int-balanced/lumixed-compactr1-1.log": {
+    "bytes": 331,
+    "sha256": "65229abb96153161c4301cf723845e2bf4ac13b8b7f174523b32a30c8f35723e"
+  },
+  "fixtures/Q-4-1024-2048-int-balanced/w2": {
+    "bytes": 524288,
+    "sha256": "63c2c0b7956981fc491977f0774bc713939ca578377ca723aba3779e9184e501"
+  },
+  "fixtures/Q-4-1024-2048-int-balanced/keys": {
+    "bytes": 1048576,
+    "sha256": "83740fef8a2c3762cb32a4bbe623b014fd44bc3c5b90b90a387f3d44c9ec0329"
+  },
+  "fixtures/Q-4-1024-2048-int-balanced/x": {
+    "bytes": 4096,
+    "sha256": "134c2b347cc0b49010ed8976c166a2e3e2ae13f9a084a907e8c601e1a3fb6864"
+  },
+  "fixtures/Q-4-1024-2048-int-balanced/expected": {
+    "bytes": 32768,
+    "sha256": "3d03d009623b5cbc87444fc6ff5977800bbafd9597a143ddea805689a84fff31"
+  },
+  "fixtures/Q-4-1024-2048-int-balanced/lumixed-wider1-1.log": {
+    "bytes": 331,
+    "sha256": "0639c0727b817f1ac2dda9134d654f081a4df86a13054da8857d6375dc1a8313"
+  },
+  "fixtures/Q-4-1024-2048-int-balanced/lumixed-wider1-1.output": {
+    "bytes": 32768,
+    "sha256": "3d03d009623b5cbc87444fc6ff5977800bbafd9597a143ddea805689a84fff31"
+  },
+  "fixtures/Q-4-1024-2048-int-balanced/lumixed-compactr1-1.output": {
+    "bytes": 32768,
+    "sha256": "3d03d009623b5cbc87444fc6ff5977800bbafd9597a143ddea805689a84fff31"
+  },
+  "fixtures/KV-1-1024-1024-int-balanced/lumixed-compactr1-1.log": {
+    "bytes": 323,
+    "sha256": "8c5d17dfdfcc144f12c91408d40358ec1190898b0f2083d7f855b7f6e165f311"
+  },
+  "fixtures/KV-1-1024-1024-int-balanced/w2": {
+    "bytes": 262144,
+    "sha256": "15dd77df530d0c577497924e01578441b00eb1e860e676f95fb6689635270626"
+  },
+  "fixtures/KV-1-1024-1024-int-balanced/keys": {
+    "bytes": 524288,
+    "sha256": "a66b895c872cede87acd29aceb3321a7f3a250c09756a4df35bd4e1392dc8421"
+  },
+  "fixtures/KV-1-1024-1024-int-balanced/x": {
+    "bytes": 1024,
+    "sha256": "8578beb6a701e152a4e791de29376ec32f1ee357730a845905db502b6d3da86b"
+  },
+  "fixtures/KV-1-1024-1024-int-balanced/expected": {
+    "bytes": 4096,
+    "sha256": "ee33ab7d4c35fdfe18adfba6e7f40d0e28488050920e0892c415c1c57b716cff"
+  },
+  "fixtures/KV-1-1024-1024-int-balanced/lumixed-wider1-1.log": {
+    "bytes": 322,
+    "sha256": "03fc0145b3a4dfdefbabcf66193c0eafdfa406c2f2e3989607c2341af5b97682"
+  },
+  "fixtures/KV-1-1024-1024-int-balanced/lumixed-wider1-1.output": {
+    "bytes": 4096,
+    "sha256": "ee33ab7d4c35fdfe18adfba6e7f40d0e28488050920e0892c415c1c57b716cff"
+  },
+  "fixtures/KV-1-1024-1024-int-balanced/lumixed-compactr1-1.output": {
+    "bytes": 4096,
+    "sha256": "ee33ab7d4c35fdfe18adfba6e7f40d0e28488050920e0892c415c1c57b716cff"
+  },
+  "fixtures/O-1-2048-1024-int-balanced/lumixed-compactr1-1.log": {
+    "bytes": 327,
+    "sha256": "2972cc7bdc113e925e11fae5add161288e66aacdde779974010521349d383917"
+  },
+  "fixtures/O-1-2048-1024-int-balanced/w2": {
+    "bytes": 524288,
+    "sha256": "9b89a0d272664c0f63301ae929c614577914a71d02a467fe57cad9f9ae4ca243"
+  },
+  "fixtures/O-1-2048-1024-int-balanced/keys": {
+    "bytes": 1048576,
+    "sha256": "d86d7c10cf054f390fee1ac79fdd8b77f89e9b8896fca645a6cd016173900ddd"
+  },
+  "fixtures/O-1-2048-1024-int-balanced/x": {
+    "bytes": 2048,
+    "sha256": "6177b0384886cf05a52cbdb5e64c47b023ac72a51dea13539006dad54d5df545"
+  },
+  "fixtures/O-1-2048-1024-int-balanced/expected": {
+    "bytes": 4096,
+    "sha256": "8ffa74cb4e23b20cc8aef9991a9d85fbe67141d51ad4403ce09b0e5c3e0d6ff1"
+  },
+  "fixtures/O-1-2048-1024-int-balanced/lumixed-wider1-1.log": {
+    "bytes": 323,
+    "sha256": "55ce2090e21c16675ed9a868a2baa625ac80778f83a2b51960eef3970a68d326"
+  },
+  "fixtures/O-1-2048-1024-int-balanced/lumixed-wider1-1.output": {
+    "bytes": 4096,
+    "sha256": "8ffa74cb4e23b20cc8aef9991a9d85fbe67141d51ad4403ce09b0e5c3e0d6ff1"
+  },
+  "fixtures/O-1-2048-1024-int-balanced/lumixed-compactr1-1.output": {
+    "bytes": 4096,
+    "sha256": "8ffa74cb4e23b20cc8aef9991a9d85fbe67141d51ad4403ce09b0e5c3e0d6ff1"
+  },
+  "fixtures/Q-1-1024-2048-fp32-balanced/lumixed-compactr1-1.log": {
+    "bytes": 329,
+    "sha256": "c1d4da7cb999fe37354917b958eb2190898249c55a757b8468b84bea72292ec9"
+  },
+  "fixtures/Q-1-1024-2048-fp32-balanced/w2": {
+    "bytes": 524288,
+    "sha256": "63c2c0b7956981fc491977f0774bc713939ca578377ca723aba3779e9184e501"
+  },
+  "fixtures/Q-1-1024-2048-fp32-balanced/keys": {
+    "bytes": 1048576,
+    "sha256": "83740fef8a2c3762cb32a4bbe623b014fd44bc3c5b90b90a387f3d44c9ec0329"
+  },
+  "fixtures/Q-1-1024-2048-fp32-balanced/x": {
+    "bytes": 4096,
+    "sha256": "c0712f528d04eee2e01228870750d3c94f9f47c420aa89c76ea0826579a33195"
+  },
+  "fixtures/Q-1-1024-2048-fp32-balanced/expected": {
+    "bytes": 8192,
+    "sha256": "80b78013f79c1ba7e43eddb7acd6226a41baad8fff9fdd9e2d38a839983258cd"
+  },
+  "fixtures/Q-1-1024-2048-fp32-balanced/lumixed-compactr1-1.output": {
+    "bytes": 8192,
+    "sha256": "80b78013f79c1ba7e43eddb7acd6226a41baad8fff9fdd9e2d38a839983258cd"
+  },
+  "fixtures/Down-1-3072-1024-fp32-balanced/lumixed-compactr1-1.log": {
+    "bytes": 329,
+    "sha256": "cf2c588aa67c427806fb5ba56ed1d9ddf3453f1d34e0eb2ce7a5e0f1aa0ed8e0"
+  },
+  "fixtures/Down-1-3072-1024-fp32-balanced/w2": {
+    "bytes": 786432,
+    "sha256": "1f316e6370661099aa1a79837f069d48c7753e99dbfa5af9174acce3b2b45f24"
+  },
+  "fixtures/Down-1-3072-1024-fp32-balanced/keys": {
+    "bytes": 1572864,
+    "sha256": "0e6ccced48ee2a638c54384f5ad9a030ed5b1e98b029fde5423d9d693938a580"
+  },
+  "fixtures/Down-1-3072-1024-fp32-balanced/x": {
+    "bytes": 12288,
+    "sha256": "ac9cfbe3c88e18e567bfcf894722db3b4889d3c22df123dd95ea738c39e001be"
+  },
+  "fixtures/Down-1-3072-1024-fp32-balanced/expected": {
+    "bytes": 4096,
+    "sha256": "f989f1fcece6e67122e75e228c7154478e7c8cadbb616c634778c9406928ac02"
+  },
+  "fixtures/Down-1-3072-1024-fp32-balanced/lumixed-compactr1-1.output": {
+    "bytes": 4096,
+    "sha256": "f989f1fcece6e67122e75e228c7154478e7c8cadbb616c634778c9406928ac02"
+  },
+  "fixtures/GateUp-4-1024-3072-fp32-balanced/lumixed-compactr1-1.log": {
+    "bytes": 333,
+    "sha256": "82f0cb2b64583f25c054ef3e6345065d7224de809b19bedcb9c0a119b818e98b"
+  },
+  "fixtures/GateUp-4-1024-3072-fp32-balanced/w2": {
+    "bytes": 786432,
+    "sha256": "0a19d92f16bff6000ba06446e1dd6a329ec0aff2b57b70362d603b5e0325183c"
+  },
+  "fixtures/GateUp-4-1024-3072-fp32-balanced/keys": {
+    "bytes": 1572864,
+    "sha256": "68adcea249ae5f3786756536351a014545612f10a994f7835619cd85e325372b"
+  },
+  "fixtures/GateUp-4-1024-3072-fp32-balanced/x": {
+    "bytes": 16384,
+    "sha256": "34781f83cffe6a5ea71daf8ca9dccd044803291c4c968cbe26bee2c3375b4c08"
+  },
+  "fixtures/GateUp-4-1024-3072-fp32-balanced/expected": {
+    "bytes": 49152,
+    "sha256": "c9621ad5bc93f475be482c8733c68014ff784d8d0cdf338541143824d26861a7"
+  },
+  "fixtures/GateUp-4-1024-3072-fp32-balanced/lumixed-compactr1-1.output": {
+    "bytes": 49152,
+    "sha256": "c9621ad5bc93f475be482c8733c68014ff784d8d0cdf338541143824d26861a7"
+  },
+  "fixtures/Down-4-3072-1024-fp32-balanced/lumixed-compactr1-1.log": {
+    "bytes": 334,
+    "sha256": "4d8e50a6eb84a11146067b4bf645c130fde25db49f148e7cf8cb35fe73039915"
+  },
+  "fixtures/Down-4-3072-1024-fp32-balanced/w2": {
+    "bytes": 786432,
+    "sha256": "1f316e6370661099aa1a79837f069d48c7753e99dbfa5af9174acce3b2b45f24"
+  },
+  "fixtures/Down-4-3072-1024-fp32-balanced/keys": {
+    "bytes": 1572864,
+    "sha256": "0e6ccced48ee2a638c54384f5ad9a030ed5b1e98b029fde5423d9d693938a580"
+  },
+  "fixtures/Down-4-3072-1024-fp32-balanced/x": {
+    "bytes": 49152,
+    "sha256": "2d7b2e9132701a17ed0d48babf039af6d97b0037ab24d83abf118f50c47b57d3"
+  },
+  "fixtures/Down-4-3072-1024-fp32-balanced/expected": {
+    "bytes": 16384,
+    "sha256": "994607a842009e3f12c8825a2a45a21f1dfb8783b541fc8ba6ca9d15bcc8f45c"
+  },
+  "fixtures/Down-4-3072-1024-fp32-balanced/lumixed-compactr1-1.output": {
+    "bytes": 16384,
+    "sha256": "994607a842009e3f12c8825a2a45a21f1dfb8783b541fc8ba6ca9d15bcc8f45c"
+  },
+  "fixtures/Q-1-1024-2048-int-balanced/lumixed-compactr1-1.log": {
+    "bytes": 329,
+    "sha256": "ee099b7e2bb81cba57b81732303bca279f78b29ced4af08cb9162595656da8ea"
+  },
+  "fixtures/Q-1-1024-2048-int-balanced/w2": {
+    "bytes": 524288,
+    "sha256": "63c2c0b7956981fc491977f0774bc713939ca578377ca723aba3779e9184e501"
+  },
+  "fixtures/Q-1-1024-2048-int-balanced/keys": {
+    "bytes": 1048576,
+    "sha256": "83740fef8a2c3762cb32a4bbe623b014fd44bc3c5b90b90a387f3d44c9ec0329"
+  },
+  "fixtures/Q-1-1024-2048-int-balanced/x": {
+    "bytes": 1024,
+    "sha256": "5f7f2d8764d03acda3316acecd45d8eb83e6f8d829338a59c1616e12a2f75c57"
+  },
+  "fixtures/Q-1-1024-2048-int-balanced/expected": {
+    "bytes": 8192,
+    "sha256": "42b60ee509752f1fcf81246556b3ff24feed0117360c0a1a465d787bc83b14b1"
+  },
+  "fixtures/Q-1-1024-2048-int-balanced/lumixed-wider1-1.log": {
+    "bytes": 324,
+    "sha256": "a17f9979c84414ba8c693091301d91bb888f73ffbb0d7012bb978773f6f5f098"
+  },
+  "fixtures/Q-1-1024-2048-int-balanced/lumixed-wider1-1.output": {
+    "bytes": 8192,
+    "sha256": "42b60ee509752f1fcf81246556b3ff24feed0117360c0a1a465d787bc83b14b1"
+  },
+  "fixtures/Q-1-1024-2048-int-balanced/lumixed-compactr1-1.output": {
+    "bytes": 8192,
+    "sha256": "42b60ee509752f1fcf81246556b3ff24feed0117360c0a1a465d787bc83b14b1"
+  },
+  "fixtures/KV-4-1024-1024-fp32-balanced/lumixed-compactr1-1.log": {
+    "bytes": 333,
+    "sha256": "ee85e5d7c1e4d1c30e4976f78c728ec0d1b8e8643102027c04cfbfbc2c2019e9"
+  },
+  "fixtures/KV-4-1024-1024-fp32-balanced/w2": {
+    "bytes": 262144,
+    "sha256": "15dd77df530d0c577497924e01578441b00eb1e860e676f95fb6689635270626"
+  },
+  "fixtures/KV-4-1024-1024-fp32-balanced/keys": {
+    "bytes": 524288,
+    "sha256": "a66b895c872cede87acd29aceb3321a7f3a250c09756a4df35bd4e1392dc8421"
+  },
+  "fixtures/KV-4-1024-1024-fp32-balanced/x": {
+    "bytes": 16384,
+    "sha256": "52f1da94657419e08bace360b841056899a5e8676a3ab46a8015cc09f9a1d32e"
+  },
+  "fixtures/KV-4-1024-1024-fp32-balanced/expected": {
+    "bytes": 16384,
+    "sha256": "40aed7ed64ca2d8ce5aefd6e4ebfbaa95941b2664e00894fe5877576814fb8a3"
+  },
+  "fixtures/KV-4-1024-1024-fp32-balanced/lumixed-compactr1-1.output": {
+    "bytes": 16384,
+    "sha256": "40aed7ed64ca2d8ce5aefd6e4ebfbaa95941b2664e00894fe5877576814fb8a3"
+  },
+  "fixtures/GateUp-4-1024-3072-int-balanced/lumixed-compactr1-1.log": {
+    "bytes": 331,
+    "sha256": "79f2bec7b573b9a4b672b1a36b136efbcee581906c8b1e016b97658bc6146284"
+  },
+  "fixtures/GateUp-4-1024-3072-int-balanced/w2": {
+    "bytes": 786432,
+    "sha256": "0a19d92f16bff6000ba06446e1dd6a329ec0aff2b57b70362d603b5e0325183c"
+  },
+  "fixtures/GateUp-4-1024-3072-int-balanced/keys": {
+    "bytes": 1572864,
+    "sha256": "68adcea249ae5f3786756536351a014545612f10a994f7835619cd85e325372b"
+  },
+  "fixtures/GateUp-4-1024-3072-int-balanced/x": {
+    "bytes": 4096,
+    "sha256": "162090c325b941b874138f6b48fa82c478768794a48a04dee0ea741cc92a8028"
+  },
+  "fixtures/GateUp-4-1024-3072-int-balanced/expected": {
+    "bytes": 49152,
+    "sha256": "e1434780ae2cb6e6a89976a0d09db6fbe9f1eacef6a3ac00144f77383430d84d"
+  },
+  "fixtures/GateUp-4-1024-3072-int-balanced/lumixed-wider1-1.log": {
+    "bytes": 331,
+    "sha256": "a263810f6f0a90e96fa6a6e934cb6daea23d567b2e8db15562332d25896ecbe7"
+  },
+  "fixtures/GateUp-4-1024-3072-int-balanced/lumixed-wider1-1.output": {
+    "bytes": 49152,
+    "sha256": "e1434780ae2cb6e6a89976a0d09db6fbe9f1eacef6a3ac00144f77383430d84d"
+  },
+  "fixtures/GateUp-4-1024-3072-int-balanced/lumixed-compactr1-1.output": {
+    "bytes": 49152,
+    "sha256": "e1434780ae2cb6e6a89976a0d09db6fbe9f1eacef6a3ac00144f77383430d84d"
+  },
+  "fixtures/O-1-2048-1024-fp32-balanced/lumixed-compactr1-1.log": {
+    "bytes": 329,
+    "sha256": "23e0ae2c145acc205a3e204fd183b99e86e20743831df739cda2fe274532c3ee"
+  },
+  "fixtures/O-1-2048-1024-fp32-balanced/w2": {
+    "bytes": 524288,
+    "sha256": "9b89a0d272664c0f63301ae929c614577914a71d02a467fe57cad9f9ae4ca243"
+  },
+  "fixtures/O-1-2048-1024-fp32-balanced/keys": {
+    "bytes": 1048576,
+    "sha256": "d86d7c10cf054f390fee1ac79fdd8b77f89e9b8896fca645a6cd016173900ddd"
+  },
+  "fixtures/O-1-2048-1024-fp32-balanced/x": {
+    "bytes": 8192,
+    "sha256": "bc0157ac6e93a7fc54462807a01b440ad0209752901e7abadef6fa824f74abae"
+  },
+  "fixtures/O-1-2048-1024-fp32-balanced/expected": {
+    "bytes": 4096,
+    "sha256": "72e049e7d68bef7b8139f27040c29f7ba31c1b227c38d932714b5089ec8d045d"
+  },
+  "fixtures/O-1-2048-1024-fp32-balanced/lumixed-compactr1-1.output": {
+    "bytes": 4096,
+    "sha256": "72e049e7d68bef7b8139f27040c29f7ba31c1b227c38d932714b5089ec8d045d"
+  },
+  "fixtures/Q-4-1024-2048-fp32-balanced/lumixed-compactr1-1.log": {
+    "bytes": 333,
+    "sha256": "d82085aaa1603903a5d26a4ea8d4baf5c8f44f608e11ef00f8bcc78c809b2712"
+  },
+  "fixtures/Q-4-1024-2048-fp32-balanced/w2": {
+    "bytes": 524288,
+    "sha256": "63c2c0b7956981fc491977f0774bc713939ca578377ca723aba3779e9184e501"
+  },
+  "fixtures/Q-4-1024-2048-fp32-balanced/keys": {
+    "bytes": 1048576,
+    "sha256": "83740fef8a2c3762cb32a4bbe623b014fd44bc3c5b90b90a387f3d44c9ec0329"
+  },
+  "fixtures/Q-4-1024-2048-fp32-balanced/x": {
+    "bytes": 16384,
+    "sha256": "ed95ca5c3b05548fc51362e281273ea776dfec08a2a56eac9e56d1272105658f"
+  },
+  "fixtures/Q-4-1024-2048-fp32-balanced/expected": {
+    "bytes": 32768,
+    "sha256": "962cf80db8148cc94a089efdd19ef72c8f540e3caa4303286be78d5a8092dc48"
+  },
+  "fixtures/Q-4-1024-2048-fp32-balanced/lumixed-compactr1-1.output": {
+    "bytes": 32768,
+    "sha256": "962cf80db8148cc94a089efdd19ef72c8f540e3caa4303286be78d5a8092dc48"
+  },
+  "fixtures/GateUp-1-1024-3072-fp32-balanced/lumixed-compactr1-1.log": {
+    "bytes": 330,
+    "sha256": "c0275613e576471f7f19ac8d9023eb6432f072c6c733375ec0399649a0ce46e9"
+  },
+  "fixtures/GateUp-1-1024-3072-fp32-balanced/w2": {
+    "bytes": 786432,
+    "sha256": "0a19d92f16bff6000ba06446e1dd6a329ec0aff2b57b70362d603b5e0325183c"
+  },
+  "fixtures/GateUp-1-1024-3072-fp32-balanced/keys": {
+    "bytes": 1572864,
+    "sha256": "68adcea249ae5f3786756536351a014545612f10a994f7835619cd85e325372b"
+  },
+  "fixtures/GateUp-1-1024-3072-fp32-balanced/x": {
+    "bytes": 4096,
+    "sha256": "ad89eb84a82d83bdd288271910a4b8d3e65e2cd099da5387e77be1cf7b01c698"
+  },
+  "fixtures/GateUp-1-1024-3072-fp32-balanced/expected": {
+    "bytes": 12288,
+    "sha256": "0d6dfe64e4941bed0e0f346d0deb5e168b5d35cac133d70050e29e2b6d985321"
+  },
+  "fixtures/GateUp-1-1024-3072-fp32-balanced/lumixed-compactr1-1.output": {
+    "bytes": 12288,
+    "sha256": "0d6dfe64e4941bed0e0f346d0deb5e168b5d35cac133d70050e29e2b6d985321"
+  },
+  "fixtures/O-4-2048-1024-fp32-balanced/lumixed-compactr1-1.log": {
+    "bytes": 334,
+    "sha256": "dae27235ea8633673406468ac940ba92de89f5cb7d5a680431aa6b04cedd3766"
+  },
+  "fixtures/O-4-2048-1024-fp32-balanced/w2": {
+    "bytes": 524288,
+    "sha256": "9b89a0d272664c0f63301ae929c614577914a71d02a467fe57cad9f9ae4ca243"
+  },
+  "fixtures/O-4-2048-1024-fp32-balanced/keys": {
+    "bytes": 1048576,
+    "sha256": "d86d7c10cf054f390fee1ac79fdd8b77f89e9b8896fca645a6cd016173900ddd"
+  },
+  "fixtures/O-4-2048-1024-fp32-balanced/x": {
+    "bytes": 32768,
+    "sha256": "81d924b31bef81a9922b3b3f8eadaf685cda68328b0b9caeaad3c049d5ec0f39"
+  },
+  "fixtures/O-4-2048-1024-fp32-balanced/expected": {
+    "bytes": 16384,
+    "sha256": "618d9c5d77c35cd0321279a0ff425a89c38f4ce78e8d371f2297c8234ca98b2e"
+  },
+  "fixtures/O-4-2048-1024-fp32-balanced/lumixed-compactr1-1.output": {
+    "bytes": 16384,
+    "sha256": "618d9c5d77c35cd0321279a0ff425a89c38f4ce78e8d371f2297c8234ca98b2e"
+  },
+  "fixtures/Down-1-3072-1024-int-balanced/lumixed-compactr1-1.log": {
+    "bytes": 327,
+    "sha256": "e6e4e99ffe218d9af02cb3aae5560d5923f21f48ec6d94ecb95f52f3cc5470f7"
+  },
+  "fixtures/Down-1-3072-1024-int-balanced/w2": {
+    "bytes": 786432,
+    "sha256": "1f316e6370661099aa1a79837f069d48c7753e99dbfa5af9174acce3b2b45f24"
+  },
+  "fixtures/Down-1-3072-1024-int-balanced/keys": {
+    "bytes": 1572864,
+    "sha256": "0e6ccced48ee2a638c54384f5ad9a030ed5b1e98b029fde5423d9d693938a580"
+  },
+  "fixtures/Down-1-3072-1024-int-balanced/x": {
+    "bytes": 3072,
+    "sha256": "3d9aa635c1a583d5a2eabe948d5cd4e1389d82a59fa4911f7352eddf440bb55e"
+  },
+  "fixtures/Down-1-3072-1024-int-balanced/expected": {
+    "bytes": 4096,
+    "sha256": "8a0e16c39293c0140042fceb6161b442229ba6ea3cc981840e3fc5e5b303bc86"
+  },
+  "fixtures/Down-1-3072-1024-int-balanced/lumixed-wider1-1.log": {
+    "bytes": 325,
+    "sha256": "18242b1c17174a365d8604a65907622208f51828da22cae3fcda103fff8f9367"
+  },
+  "fixtures/Down-1-3072-1024-int-balanced/lumixed-wider1-1.output": {
+    "bytes": 4096,
+    "sha256": "8a0e16c39293c0140042fceb6161b442229ba6ea3cc981840e3fc5e5b303bc86"
+  },
+  "fixtures/Down-1-3072-1024-int-balanced/lumixed-compactr1-1.output": {
+    "bytes": 4096,
+    "sha256": "8a0e16c39293c0140042fceb6161b442229ba6ea3cc981840e3fc5e5b303bc86"
+  },
+  "fixtures/KV-1-1024-1024-fp32-balanced/lumixed-compactr1-1.log": {
+    "bytes": 323,
+    "sha256": "148e8c310beb6dc880959d2001a3905b651d120913676241fd09fd9b2eeb8062"
+  },
+  "fixtures/KV-1-1024-1024-fp32-balanced/w2": {
+    "bytes": 262144,
+    "sha256": "15dd77df530d0c577497924e01578441b00eb1e860e676f95fb6689635270626"
+  },
+  "fixtures/KV-1-1024-1024-fp32-balanced/keys": {
+    "bytes": 524288,
+    "sha256": "a66b895c872cede87acd29aceb3321a7f3a250c09756a4df35bd4e1392dc8421"
+  },
+  "fixtures/KV-1-1024-1024-fp32-balanced/x": {
+    "bytes": 4096,
+    "sha256": "2695bab9442f585b118e70c771ab309a3cc5503bd49dc174bbdeb973ca65328f"
+  },
+  "fixtures/KV-1-1024-1024-fp32-balanced/expected": {
+    "bytes": 4096,
+    "sha256": "b23c400f31c5a8f8f55dc172b2fcc18844ef7d349b2f3ad7c0166927bfc1a4d1"
+  },
+  "fixtures/KV-1-1024-1024-fp32-balanced/lumixed-compactr1-1.output": {
+    "bytes": 4096,
+    "sha256": "b23c400f31c5a8f8f55dc172b2fcc18844ef7d349b2f3ad7c0166927bfc1a4d1"
+  },
+  "fixtures/Down-4-3072-1024-int-balanced/lumixed-compactr1-1.log": {
+    "bytes": 334,
+    "sha256": "cc2b8078cfb96f86a91d554d1ed4fc1250ec2436f059e72a1fb25fc51632d979"
+  },
+  "fixtures/Down-4-3072-1024-int-balanced/w2": {
+    "bytes": 786432,
+    "sha256": "1f316e6370661099aa1a79837f069d48c7753e99dbfa5af9174acce3b2b45f24"
+  },
+  "fixtures/Down-4-3072-1024-int-balanced/keys": {
+    "bytes": 1572864,
+    "sha256": "0e6ccced48ee2a638c54384f5ad9a030ed5b1e98b029fde5423d9d693938a580"
+  },
+  "fixtures/Down-4-3072-1024-int-balanced/x": {
+    "bytes": 12288,
+    "sha256": "c1f419f9afab886dae18563e08a155cdd5082278a2c7559053dc616b9a5aa82d"
+  },
+  "fixtures/Down-4-3072-1024-int-balanced/expected": {
+    "bytes": 16384,
+    "sha256": "00cca5da7d7c56431e13d597d26b02c2ff8d989e7da1ba01c789b6f05ad3863d"
+  },
+  "fixtures/Down-4-3072-1024-int-balanced/lumixed-wider1-1.log": {
+    "bytes": 333,
+    "sha256": "449f1e538311054b16c4a8e0a3143e7d433ee050763789345de6f4095b640143"
+  },
+  "fixtures/Down-4-3072-1024-int-balanced/lumixed-wider1-1.output": {
+    "bytes": 16384,
+    "sha256": "00cca5da7d7c56431e13d597d26b02c2ff8d989e7da1ba01c789b6f05ad3863d"
+  },
+  "fixtures/Down-4-3072-1024-int-balanced/lumixed-compactr1-1.output": {
+    "bytes": 16384,
+    "sha256": "00cca5da7d7c56431e13d597d26b02c2ff8d989e7da1ba01c789b6f05ad3863d"
+  },
+  "fixtures/KV-4-1024-1024-int-balanced/lumixed-compactr1-1.log": {
+    "bytes": 331,
+    "sha256": "2169a3ecc5d038a66ea5eb782d1417aa11faa5ec7c18a5687d7451688195dd43"
+  },
+  "fixtures/KV-4-1024-1024-int-balanced/w2": {
+    "bytes": 262144,
+    "sha256": "15dd77df530d0c577497924e01578441b00eb1e860e676f95fb6689635270626"
+  },
+  "fixtures/KV-4-1024-1024-int-balanced/keys": {
+    "bytes": 524288,
+    "sha256": "a66b895c872cede87acd29aceb3321a7f3a250c09756a4df35bd4e1392dc8421"
+  },
+  "fixtures/KV-4-1024-1024-int-balanced/x": {
+    "bytes": 4096,
+    "sha256": "403c89621bdbcccf24fc7d0ea39fef5d987a00d6a9205cbe739e7407b9937923"
+  },
+  "fixtures/KV-4-1024-1024-int-balanced/expected": {
+    "bytes": 16384,
+    "sha256": "2e8894cdaeec29ae50935b7dae993c32922b70e363b1463bc233ef1e65a9ab68"
+  },
+  "fixtures/KV-4-1024-1024-int-balanced/lumixed-wider1-1.log": {
+    "bytes": 331,
+    "sha256": "afb91548fb539dd3774af225374d9410617d3bd23cec5a31b7dc47df9b56ba9c"
+  },
+  "fixtures/KV-4-1024-1024-int-balanced/lumixed-wider1-1.output": {
+    "bytes": 16384,
+    "sha256": "2e8894cdaeec29ae50935b7dae993c32922b70e363b1463bc233ef1e65a9ab68"
+  },
+  "fixtures/KV-4-1024-1024-int-balanced/lumixed-compactr1-1.output": {
+    "bytes": 16384,
+    "sha256": "2e8894cdaeec29ae50935b7dae993c32922b70e363b1463bc233ef1e65a9ab68"
+  },
+  "fixtures/O-4-2048-1024-int-balanced/lumixed-compactr1-1.log": {
+    "bytes": 334,
+    "sha256": "ccbd27b39ed13913e82777663b950e068ffa0d2d3951a0b0a4523046cb055eeb"
+  },
+  "fixtures/O-4-2048-1024-int-balanced/w2": {
+    "bytes": 524288,
+    "sha256": "9b89a0d272664c0f63301ae929c614577914a71d02a467fe57cad9f9ae4ca243"
+  },
+  "fixtures/O-4-2048-1024-int-balanced/keys": {
+    "bytes": 1048576,
+    "sha256": "d86d7c10cf054f390fee1ac79fdd8b77f89e9b8896fca645a6cd016173900ddd"
+  },
+  "fixtures/O-4-2048-1024-int-balanced/x": {
+    "bytes": 8192,
+    "sha256": "5b632d75a203fe42bcf0391f7ace3eacc70914a976d9bc3a4e1f17c44b71bfa5"
+  },
+  "fixtures/O-4-2048-1024-int-balanced/expected": {
+    "bytes": 16384,
+    "sha256": "eea38864590a9c1af45d8f4a6af72d344cd33972552f8cd5562acee1a67c41d4"
+  },
+  "fixtures/O-4-2048-1024-int-balanced/lumixed-wider1-1.log": {
+    "bytes": 333,
+    "sha256": "7694656c34677fa0c1a19080bdb43dbc82427809c1ea6e1ed307980b290a12c0"
+  },
+  "fixtures/O-4-2048-1024-int-balanced/lumixed-wider1-1.output": {
+    "bytes": 16384,
+    "sha256": "eea38864590a9c1af45d8f4a6af72d344cd33972552f8cd5562acee1a67c41d4"
+  },
+  "fixtures/O-4-2048-1024-int-balanced/lumixed-compactr1-1.output": {
+    "bytes": 16384,
+    "sha256": "eea38864590a9c1af45d8f4a6af72d344cd33972552f8cd5562acee1a67c41d4"
+  },
+  "cases/compactr1-int-O-R4.json": {
+    "bytes": 1454,
+    "sha256": "3b9221a000dc581ae782e100a7a609b7adc4cafe55942643aa857a563f50fcf8"
+  },
+  "cases/wider1-int-KV-R1.json": {
+    "bytes": 1441,
+    "sha256": "fff26eb70433cb24289c4f907e7a74d75c13fedafd3cf12c2c117527b9f45dd8"
+  },
+  "cases/compactr1-fp32-Q-R1.json": {
+    "bytes": 1450,
+    "sha256": "68788ddc5bb50ba5c38253a87f8fd554fdfd41252d9d3ffd4f0856aaf83a272f"
+  },
+  "cases/wider1-int-O-R4.json": {
+    "bytes": 1451,
+    "sha256": "a93756deef7d4799fd8eddbe159352999eded77aa7c362c64ae4578ca03d4bec"
+  },
+  "cases/wider1-int-KV-R4.json": {
+    "bytes": 1450,
+    "sha256": "fa95265826460889b2b0ceac282cbffb30baedae07ffa87e6009c1d247dc3401"
+  },
+  "cases/wider1-int-Down-R1.json": {
+    "bytes": 1447,
+    "sha256": "0c685709ffa9049508090d299bfeff3208aa6c3f0d2edc82cd59fd802bd8f2d8"
+  },
+  "cases/compactr1-int-GateUp-R4.json": {
+    "bytes": 1459,
+    "sha256": "b5f6f0dab0b84e000e83058379a71af665f0b357a958199789698af0146f875c"
+  },
+  "cases/compactr1-fp32-GateUp-R1.json": {
+    "bytes": 1457,
+    "sha256": "a43dfc626f89bacb94672ae7a62f45e9a6b631d41b8b3bf995c18dbdb4c651ae"
+  },
+  "cases/compactr1-int-Down-R4.json": {
+    "bytes": 1459,
+    "sha256": "51c49dd71c2276c25d7a5353645baf3860c79afc331619d566e137c560603d7a"
+  },
+  "cases/compactr1-fp32-Down-R4.json": {
+    "bytes": 1460,
+    "sha256": "20a6bf6c946c2a4e4bf89bd99adca105d5ef47345bb30327841c3ea7c6a28ed4"
+  },
+  "cases/compactr1-int-KV-R4.json": {
+    "bytes": 1452,
+    "sha256": "06743dc9ec79d71dc34597f22afef3b80517e80b5f32fbc15765c466685e14a7"
+  },
+  "cases/wider1-int-GateUp-R1.json": {
+    "bytes": 1452,
+    "sha256": "6078f62b4096a2318459ed912340f026c62aefd29b0f9bc89aba68069b6acc90"
+  },
+  "cases/compactr1-int-KV-R1.json": {
+    "bytes": 1444,
+    "sha256": "5296e0f752ec7b5264882a3e9095399d87417228d557404c612903c887fea17f"
+  },
+  "cases/compactr1-int-Q-R1.json": {
+    "bytes": 1449,
+    "sha256": "c46ada1a1afa7c4c0a235292f9f6b4c628481c1da47ce689582be0deca783339"
+  },
+  "cases/wider1-int-Q-R1.json": {
+    "bytes": 1442,
+    "sha256": "830fe1ab243d0a5f25dd42b22935d29597fdaddefcab046520bdc89f0dc65197"
+  },
+  "cases/wider1-int-Q-R4.json": {
+    "bytes": 1449,
+    "sha256": "f94be6b6653753666ca2c881ef4ee3b4eaaf430801a81361ae579e35a14ec6cd"
+  },
+  "cases/compactr1-fp32-Down-R1.json": {
+    "bytes": 1454,
+    "sha256": "7b6f153eed315449c7e9067c5dd38f9db8ae41ba44a47064ae44dabe210e2520"
+  },
+  "cases/wider1-int-O-R1.json": {
+    "bytes": 1441,
+    "sha256": "636d5e4ec03dd1feb21dbc9a87a385aee63a67d50c4bee68c0bcc23a9234daff"
+  },
+  "cases/compactr1-int-O-R1.json": {
+    "bytes": 1447,
+    "sha256": "549985ee01a7c020d8b460a0c3680c07f356aed174dffba1577788b238ad82dc"
+  },
+  "cases/compactr1-fp32-Q-R4.json": {
+    "bytes": 1454,
+    "sha256": "8fbe2ad19b14a8c292cefb44bfd82d7d09f95eee97fe3b4e0982f7be221f840a"
+  },
+  "cases/compactr1-int-Down-R1.json": {
+    "bytes": 1451,
+    "sha256": "18dc7e42c79bd88c580742bdaa9431947d5ccbfa5094a775e2618628d41feada"
+  },
+  "cases/wider1-int-GateUp-R4.json": {
+    "bytes": 1457,
+    "sha256": "94589451539e36fd7211d741a01be7ea8268d9770adba95461a2fdb670349b5d"
+  },
+  "cases/wider1-int-Down-R4.json": {
+    "bytes": 1456,
+    "sha256": "4914080f407568da459ad8531b83a281e31045ea6254f90faeeeb14e6681b191"
+  },
+  "cases/compactr1-int-Q-R4.json": {
+    "bytes": 1451,
+    "sha256": "4f00608cc1210683d4ae77f19bd11644130be4487b55c434f85725abe3bc2f3f"
+  },
+  "cases/compactr1-fp32-KV-R4.json": {
+    "bytes": 1455,
+    "sha256": "083d198e4c50b4a8389002ce672038a6fd00c322569ce02b6cad0ca87c6fed95"
+  },
+  "cases/compactr1-fp32-KV-R1.json": {
+    "bytes": 1445,
+    "sha256": "5ce14c8270dfb71057e4f08e46599688649717f5eed45f15977b89c016563d74"
+  },
+  "cases/compactr1-fp32-O-R4.json": {
+    "bytes": 1455,
+    "sha256": "1217fb1139209efddd65a656877b78f91aa1caf73a6958eac23c9ef96c4ec51a"
+  },
+  "cases/compactr1-fp32-GateUp-R4.json": {
+    "bytes": 1462,
+    "sha256": "6f9a177a6b1e73b5906caa56c3a6dfc564d8d1bd7f4bee0098aa166de1120ff0"
+  },
+  "cases/compactr1-int-GateUp-R1.json": {
+    "bytes": 1456,
+    "sha256": "1a826b824daef2bb9932ac10b6ac24ca51b88fd8aa4fda6f2f7c34d79050fa78"
+  },
+  "cases/compactr1-fp32-O-R1.json": {
+    "bytes": 1450,
+    "sha256": "82c70129a4af70e1d2c5aa349dca1e30deb6eeab5f95b267e35071ce461065a5"
+  },
+  "lumixed-compactr1-fp32/scala.log": {
+    "bytes": 291,
+    "sha256": "d5a2ad42cbbd2979ddd9f0970ae5055e161340a472923f3cda208040696c462b"
+  },
+  "lumixed-compactr1-fp32/elaboration.json": {
+    "bytes": 9075,
+    "sha256": "94d06af4644f5c87dd4bc53bca0fd4fd8a91b52b258048a84c38d24e04b683ab"
+  },
+  "lumixed-compactr1-fp32/generate.command.json": {
+    "bytes": 982,
+    "sha256": "6e7cd33b84f3385366af7886ae52484a83c207bd952b8cb4c30d58d3ead91eb0"
+  },
+  "lumixed-compactr1-fp32/BenchmarkConfig.scala": {
+    "bytes": 791,
+    "sha256": "3837ca8e40fbe3f102bbf3767ad7b4ac5d8c9cab9894d4e5d097f29fa447403a"
+  },
+  "lumixed-compactr1-fp32/generate.log": {
+    "bytes": 67556,
+    "sha256": "274fc7d3897b1580c3d59fdaa179a96174b6085222828c276650c824bfd6df3f"
+  },
+  "lumixed-compactr1-fp32/scala.command.json": {
+    "bytes": 2160,
+    "sha256": "cb02b2a295caeef11ea428cba6d85049680a858793a157165fe3aa24b43f2e48"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x10020000.0.regmap.json": {
+    "bytes": 4476,
+    "sha256": "a563d795e095f9f83df2647e5e0fc3602e4f007278ac9fb8cfe690f13a1ce60c"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.firtool.log": {
+    "bytes": 46248,
+    "sha256": "c85eb1e557fee4bb9f6f8f8769dac7cfc88e798a18ade283de98ea9bab6ffa0d"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x100000.0.regmap.json": {
+    "bytes": 251,
+    "sha256": "e40fd9c81cb9a2a224fd4d94c9c067c3ac890b45fe53824356e8ffdeac4ac926"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.l2.json": {
+    "bytes": 932,
+    "sha256": "0f483f394b5748918cca967417aba8dadddc076fd06242de81bc21c5e19d6c05"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/top_module_hierarchy.json": {
+    "bytes": 261043,
+    "sha256": "fe01818c9e3abda0082f63410e6959f02504b1484b29a5d6a167cd38c89353e4"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/model_module_hierarchy.json": {
+    "bytes": 391729,
+    "sha256": "506e6b8f5ddb95445e28720b9caeafacc7d58c2e529816f4c4165fca1d1943cc"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0xc000000.0.regmap.json": {
+    "bytes": 4283,
+    "sha256": "a029305455e4128dc88cc47166ee23ad11c90b9212452720d974815ac99e5811"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x2000000.0.regmap.json": {
+    "bytes": 4524,
+    "sha256": "4a51b6ac335b42a2d0ec678ed0319959655c67c4b0ef90f4267a669832888287"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/model_module_hierarchy.uniquified.json": {
+    "bytes": 401641,
+    "sha256": "98cf7b1c1a09c5ea1a2151bc3b1be92f257a7d920237baec8d9838d336244262"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.memmap.json": {
+    "bytes": 1470,
+    "sha256": "b5601c3b8d29c684acc96c5d4686f750954965c210015ecbbaaae25a3460d61a"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.json": {
+    "bytes": 4336,
+    "sha256": "6f98209c55c2a8030b99783e8ad0e8659e0eae5e74da836b2b84e909923b6dec"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x0.1.regmap.json": {
+    "bytes": 302221,
+    "sha256": "c2d96e74f1be583a7ddf1408207498933fe5f6439b4a729fea221940fcf8eb0d"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x40.0.regmap.json": {
+    "bytes": 4953,
+    "sha256": "cc0470068cdc681f227e4a3e64039db8bdbd622da261b94ad83f7b9ff827e501"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x0.0.regmap.json": {
+    "bytes": 50656,
+    "sha256": "12bab4658b7053f1e22b6ac938ade87c7665e91599f73c286f08af0f1dde46c2"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.anno.json": {
+    "bytes": 455899,
+    "sha256": "03691abb587ace8f1f9a127d2b0e2a2f386badcbcc15a5150111293ee6ec27bf"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x110000.0.regmap.json": {
+    "bytes": 257,
+    "sha256": "02fff981d66db8a1ef19c9c9042a90f201c7d4238cf7aa85e6c8729e32a31586"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.appended.anno.json": {
+    "bytes": 462164,
+    "sha256": "af729e756d3b8c827698e1d353275264d4f3f2e1dae21cba7086a7db9b662f1b"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x1000.0.regmap.json": {
+    "bytes": 1146,
+    "sha256": "ae9def49605a8c92bf4dd10f3ceb54a9a0ec95443db94b37c9df7092510edb95"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.extrafirtool.anno.json": {
+    "bytes": 575,
+    "sha256": "915979fa53b2dc3c3426e2822673139482bc26b8273f69fae659e9461e3fb629"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x2010000.0.regmap.json": {
+    "bytes": 2489,
+    "sha256": "123935fa0dcd31b8dd19ed28b51f72ff5cd37b72ae10c7574773160d31b1df68"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.chisel.log": {
+    "bytes": 7340,
+    "sha256": "4ae93471f10a210bd1a042f8f65d20219edbb8f113c801aa8261da121bd90ac4"
+  },
+  "lumixed-compactr1-fp32/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/gen-collateral/metadata/seq_mems.json": {
+    "bytes": 11535,
+    "sha256": "5de0fe9e52f9f6ebb0d4523c9dbc08729b24ca293735a2197b3f9c7f07734caf"
+  },
+  "lumixed-compactr1-int/scala.log": {
+    "bytes": 291,
+    "sha256": "d5a2ad42cbbd2979ddd9f0970ae5055e161340a472923f3cda208040696c462b"
+  },
+  "lumixed-compactr1-int/elaboration.json": {
+    "bytes": 8984,
+    "sha256": "ad64aa266f30cf564987fdb4d28aa72762ef70500eba87c0c000fa4ea1bf91c0"
+  },
+  "lumixed-compactr1-int/generate.command.json": {
+    "bytes": 978,
+    "sha256": "3dfc88ee69f42e72457f5f676c3f541b86d499eb80edaff03fda1b22de61dfad"
+  },
+  "lumixed-compactr1-int/BenchmarkConfig.scala": {
+    "bytes": 792,
+    "sha256": "4a3e74a28fa3df6a90ab5d22e10ed6d09d9ea764e2a5d0397f39edac679f4b87"
+  },
+  "lumixed-compactr1-int/generate.log": {
+    "bytes": 67489,
+    "sha256": "3205cbea14f3d510a1c4f83ad3d15c019869f1035d837f0c75c2fee91d51ff9c"
+  },
+  "lumixed-compactr1-int/scala.command.json": {
+    "bytes": 2158,
+    "sha256": "c75a612274751291beb6ade495f98495f524afaeae1cc3256a0b56599b974df8"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x10020000.0.regmap.json": {
+    "bytes": 4476,
+    "sha256": "a563d795e095f9f83df2647e5e0fc3602e4f007278ac9fb8cfe690f13a1ce60c"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.firtool.log": {
+    "bytes": 46248,
+    "sha256": "4dfaa8c9a8a47b09b068c3b1743e39b8ca4fcaf5f82a69faa0cda9a30ec3b83b"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x100000.0.regmap.json": {
+    "bytes": 251,
+    "sha256": "e40fd9c81cb9a2a224fd4d94c9c067c3ac890b45fe53824356e8ffdeac4ac926"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.l2.json": {
+    "bytes": 932,
+    "sha256": "0f483f394b5748918cca967417aba8dadddc076fd06242de81bc21c5e19d6c05"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/top_module_hierarchy.json": {
+    "bytes": 264521,
+    "sha256": "268207a7ca551870efef6adc47efd40831cec84e454e161e103ae43be4e5d589"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/model_module_hierarchy.json": {
+    "bytes": 395551,
+    "sha256": "fc53898198614c214bd2d2a611d9d8f5ca420e31b9f1bf3ed83c66cc0097f155"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0xc000000.0.regmap.json": {
+    "bytes": 4283,
+    "sha256": "a029305455e4128dc88cc47166ee23ad11c90b9212452720d974815ac99e5811"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x2000000.0.regmap.json": {
+    "bytes": 4524,
+    "sha256": "4a51b6ac335b42a2d0ec678ed0319959655c67c4b0ef90f4267a669832888287"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/model_module_hierarchy.uniquified.json": {
+    "bytes": 405463,
+    "sha256": "568ce9cd10e11b1b21ec6b662b306a6d01a481e08b26bbc1477d87d70ab61a3b"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.memmap.json": {
+    "bytes": 1470,
+    "sha256": "b5601c3b8d29c684acc96c5d4686f750954965c210015ecbbaaae25a3460d61a"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.json": {
+    "bytes": 4336,
+    "sha256": "6f98209c55c2a8030b99783e8ad0e8659e0eae5e74da836b2b84e909923b6dec"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x0.1.regmap.json": {
+    "bytes": 302221,
+    "sha256": "c2d96e74f1be583a7ddf1408207498933fe5f6439b4a729fea221940fcf8eb0d"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x40.0.regmap.json": {
+    "bytes": 4953,
+    "sha256": "cc0470068cdc681f227e4a3e64039db8bdbd622da261b94ad83f7b9ff827e501"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x0.0.regmap.json": {
+    "bytes": 50656,
+    "sha256": "12bab4658b7053f1e22b6ac938ade87c7665e91599f73c286f08af0f1dde46c2"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.anno.json": {
+    "bytes": 441689,
+    "sha256": "46b574800c5fe5117e8d905eaa271326151fb3ce4e34249bd247185b4f465f31"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x110000.0.regmap.json": {
+    "bytes": 257,
+    "sha256": "02fff981d66db8a1ef19c9c9042a90f201c7d4238cf7aa85e6c8729e32a31586"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.appended.anno.json": {
+    "bytes": 447658,
+    "sha256": "d63ba81857dd5f4a158b97acefd553a0fcaa50e18e336ca74ae5451474074984"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x1000.0.regmap.json": {
+    "bytes": 1146,
+    "sha256": "ae9def49605a8c92bf4dd10f3ceb54a9a0ec95443db94b37c9df7092510edb95"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.extrafirtool.anno.json": {
+    "bytes": 573,
+    "sha256": "0855f7047cbd52cf1ef36e3b53292601b8e43a5b0942ecf2fa345c7663b516b7"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.0x2010000.0.regmap.json": {
+    "bytes": 2489,
+    "sha256": "123935fa0dcd31b8dd19ed28b51f72ff5cd37b72ae10c7574773160d31b1df68"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/chipyard.harness.TestHarness.BenchmarkConfig.chisel.log": {
+    "bytes": 7339,
+    "sha256": "0278532358cb0d78eed2aa7153b3cf4a7ee19aef5e713f841d03084eae28f91c"
+  },
+  "lumixed-compactr1-int/sim/generated-src/chipyard.harness.TestHarness.BenchmarkConfig/gen-collateral/metadata/seq_mems.json": {
+    "bytes": 11533,
+    "sha256": "d2b4c2dae55e9fce9dc2bfec30d1d9cfbf241968dff11d44714f2be15ed85c0a"
+  }
+}

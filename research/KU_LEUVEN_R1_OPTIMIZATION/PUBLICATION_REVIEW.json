@@ -1,0 +1,11 @@
+{
+  "validated_cases": 30,
+  "output_elements_checked": 122880,
+  "bit_mismatches": 0,
+  "raw_index_verified": true,
+  "baseline_hash_matches": 30,
+  "production_sources_unchanged": true,
+  "weighted_rows_verified": 6,
+  "public_bytes_before_review": 276891,
+  "additional_simulations": 0
+}
