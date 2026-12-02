@@ -1,0 +1,30 @@
+{
+  "gemmini_4x4_id8": {
+    "path": "/var/tmp/lumixed-jsa-finalization-20261201/raw/rtl_handoff_v2/gemmini_4x4_id8",
+    "closure_sha256": "6b304099b469bd45928399843efeadc9def1c1bc4d230c8e4554a2c814e184fd",
+    "source_files": 131,
+    "reachable_modules": 134,
+    "manifest_sha256": "bc3f397ceaa7690deaca4b2967802bb3611487220d5dc95b91d4a19f99d12751"
+  },
+  "gemmini_4x4_id16": {
+    "path": "/var/tmp/lumixed-jsa-finalization-20261201/raw/rtl_handoff_v2/gemmini_4x4_id16",
+    "closure_sha256": "ff783e8a95fd9d1456e407a3c3646260090a4852b1dc3c5d5e8f63185f0de0a0",
+    "source_files": 131,
+    "reachable_modules": 134,
+    "manifest_sha256": "f3fec2e7102fc241d6a46c6e8c348d72c8567294e02041598a213fa4f0bf4b55"
+  },
+  "gemmini_8x8_id8": {
+    "path": "/var/tmp/lumixed-jsa-finalization-20261201/raw/rtl_handoff_v2/gemmini_8x8_id8",
+    "closure_sha256": "e9fbebe97781f0b743e69710c6ecb98012cf931b8fb9aff32ae7c8c4efb1197a",
+    "source_files": 131,
+    "reachable_modules": 134,
+    "manifest_sha256": "c96c007ed3b5934647768a23659e94fdb92495cec98fe03d274737a8b6553569"
+  },
+  "gemmini_8x8_id16": {
+    "path": "/var/tmp/lumixed-jsa-finalization-20261201/raw/rtl_handoff_v2/gemmini_8x8_id16",
+    "closure_sha256": "c80e9915d84282eb10d983bc126974acd9baca923ea830c877c68813344a9489",
+    "source_files": 131,
+    "reachable_modules": 134,
+    "manifest_sha256": "bdf98a0ec0a3e8ac7c0d65d47aa6104df3ab8fcd72f08fe2e1d999156014cff5"
+  }
+}

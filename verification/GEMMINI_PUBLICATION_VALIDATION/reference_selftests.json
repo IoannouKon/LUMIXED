@@ -1,0 +1,68 @@
+{
+  "result": "PASS",
+  "cases": 10,
+  "elements": 65536,
+  "tests": [
+    {
+      "array": 4,
+      "projection": "Q",
+      "own_reference_matches": 8192,
+      "reference_hash": "05e3c573835955d93c07e1a5b9ae25cafe9fabe87f006628b602b84c1551414d"
+    },
+    {
+      "array": 4,
+      "projection": "K_V",
+      "own_reference_matches": 4096,
+      "reference_hash": "70c014b671709ceeacdc0b1732e47c2e0d4c02911bcaef2c1a10aa0ce17e27d9"
+    },
+    {
+      "array": 4,
+      "projection": "O",
+      "own_reference_matches": 4096,
+      "reference_hash": "040cf4b58181821a66f5e0371dc5b4d2f16e3ded237d12d6de9dfd7d689a0bb6"
+    },
+    {
+      "array": 4,
+      "projection": "GATE_UP",
+      "own_reference_matches": 12288,
+      "reference_hash": "cc0488dc70d7a9f03ed01163da24cb7e8e9b9be2558e886d78d6e273e2c6ccda"
+    },
+    {
+      "array": 4,
+      "projection": "DOWN",
+      "own_reference_matches": 4096,
+      "reference_hash": "f41cf11e0f2359b70582de009cafab4b95490e88022f94749d8621407ae46061"
+    },
+    {
+      "array": 8,
+      "projection": "Q",
+      "own_reference_matches": 8192,
+      "reference_hash": "d527546575316c557458da28eb2ec6895855b4314a6d9d31a0110dab0c34f91e"
+    },
+    {
+      "array": 8,
+      "projection": "K_V",
+      "own_reference_matches": 4096,
+      "reference_hash": "248679b78e65e2c62042992cf9bc8e8fe78f71defb608f8f13573134ae6791b2"
+    },
+    {
+      "array": 8,
+      "projection": "O",
+      "own_reference_matches": 4096,
+      "reference_hash": "8072ca023acedb6ec2b115ba730313ddb8a4506b28acc519cfc4afbfd51dd4bf"
+    },
+    {
+      "array": 8,
+      "projection": "GATE_UP",
+      "own_reference_matches": 12288,
+      "reference_hash": "d67b32be872fa7fe995edb3d0854e5c550a6f3a25078c63bdf44137ff1290de2"
+    },
+    {
+      "array": 8,
+      "projection": "DOWN",
+      "own_reference_matches": 4096,
+      "reference_hash": "992845f8ce8b3cf3c5226a004d3d61ba10da1bbfe7a1d3de9336d516790a5152"
+    }
+  ],
+  "scope": "Independent new reference checked against historical outputs, not new primary measurements"
+}

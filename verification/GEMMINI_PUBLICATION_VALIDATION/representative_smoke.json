@@ -1,0 +1,8 @@
+{
+  "result": "PASS",
+  "configuration": "gemmini_4x4_id8",
+  "case": "partial_tail",
+  "elements": 28,
+  "cycles": 291,
+  "raw": "/var/tmp/lumixed-jsa-finalization-20261201/raw/smoke/gemmini_4x4_id8/partial_tail"
+}

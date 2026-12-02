@@ -1,0 +1,17 @@
+{
+  "expected": 20,
+  "completed": 20,
+  "passed": 20,
+  "missing": [],
+  "unexpected": [],
+  "failures": [],
+  "smoke_passed": 12,
+  "smoke_total": 12,
+  "elements": 131072,
+  "bit_exact_tiled_matches": 131072,
+  "original_checkout_unchanged": true,
+  "production_RTL_modified": false,
+  "vivado_executed": false,
+  "timestamp": 1796192370.913291,
+  "status": "COMPLETE"
+}

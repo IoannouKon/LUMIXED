@@ -1,0 +1,37 @@
+B,RF,YS,W,scaling,DMA_ID,cases,calls,logical_macs,load_x,generate_brams,load_w,select_accumulate,store_o,load_w_and_select,total,boundary
+4,4,4,2,OFF,8,5,196,1761607680,1051484,143360,30413544,110101880,1223292,110101880,112520016,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+4,4,4,2,ON,8,5,196,1761607680,4199216,143360,30687608,110101600,1261316,110103840,115707732,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+4,4,4,4,OFF,8,5,196,1761607680,1129744,358400,89810168,110118652,1353940,110120892,112962976,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+4,4,4,4,ON,8,5,196,1761607680,7422380,358400,90816768,110113836,1359680,110126520,119266980,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+4,4,4,8,OFF,8,5,196,1761607680,2022020,4659200,450171568,195893824,1381464,461816628,469879312,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+4,4,4,8,ON,8,5,196,1761607680,8318632,4659200,450624020,179464460,1385216,462403172,476766220,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,4,4,2,OFF,8,5,196,1761607680,1040032,71680,29342292,55051360,1234996,55051360,57398068,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,4,4,2,ON,8,5,196,1761607680,4192188,71680,29526812,55051136,1266916,55053824,60584608,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,4,4,4,OFF,8,5,196,1761607680,1102864,179200,66257436,57591604,1342516,68164628,70789208,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,4,4,4,ON,8,5,196,1761607680,7407204,179200,66985408,57104684,1349152,69015156,77950712,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,4,4,8,OFF,8,5,196,1761607680,1457652,2329600,283290812,94646412,1381464,288770580,293939296,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,4,4,8,ON,8,5,196,1761607680,7743092,2329600,245561120,88514972,1385188,248850924,260308804,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,8,2,2,OFF,8,5,196,1761607680,1067528,143360,53803820,110102440,1271228,110102440,112584556,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,8,2,2,ON,8,5,196,1761607680,4216072,143360,53978568,110102048,1280552,110106752,115746736,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,8,2,4,OFF,8,5,196,1761607680,1100484,358400,112201180,111920396,1351476,115499188,118309548,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,8,2,4,ON,8,5,196,1761607680,7400400,358400,112523768,111707708,1359540,115648652,124766992,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,8,2,8,OFF,8,5,196,1761607680,1302000,4659200,348664960,178258948,1382584,348415060,355758844,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,8,2,8,ON,8,5,196,1761607680,7593040,4659200,350562184,164657332,1390508,350432208,364074956,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+16,4,2,2,OFF,8,5,196,1761607680,1068424,71680,52842356,56149128,1263528,56466312,58869944,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+16,4,2,2,ON,8,5,196,1761607680,4217640,71680,52932628,56069524,1286264,56518896,62094480,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+16,4,2,4,OFF,8,5,196,1761607680,1099532,179200,107097732,59343648,1350860,107029524,109659116,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+16,4,2,4,ON,8,5,196,1761607680,7391412,179200,107581964,58484608,1355284,107523248,116449144,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+16,4,2,8,OFF,8,5,196,1761607680,1302476,2329600,368331124,121309132,1384460,367936912,372953448,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+16,4,2,8,ON,8,5,196,1761607680,7586208,2329600,374070032,110064640,1392496,373859584,385167888,Rocket controller-active PC_*; existing Chipyard memory; no +dramsim
+8,4,4,2,OFF,16,5,196,,817992,71680,28543424,55051360,1173256,55051360,57114288,Rocket controller-active; existing Chipyard memory; no +dramsim
+8,4,4,2,ON,16,5,196,,3259788,71680,29272236,55051136,1185324,55053824,59570616,Rocket controller-active; existing Chipyard memory; no +dramsim
+8,4,4,4,OFF,16,5,196,,977648,179200,60942728,57307712,1353576,65587648,68098072,Rocket controller-active; existing Chipyard memory; no +dramsim
+8,4,4,4,ON,16,5,196,,5983068,179200,61688676,56977032,1349712,65518600,73030580,Rocket controller-active; existing Chipyard memory; no +dramsim
+8,4,4,8,OFF,16,5,196,,1563324,2329600,283360672,94628464,1405124,288845340,294143388,Rocket controller-active; existing Chipyard memory; no +dramsim
+8,4,4,8,ON,16,5,196,,6575296,2329600,245511560,88556244,1488648,248797584,259191128,Rocket controller-active; existing Chipyard memory; no +dramsim
+8,8,2,2,OFF,16,5,196,,937020,143360,54566372,110102440,1212176,110102440,112394996,Rocket controller-active; existing Chipyard memory; no +dramsim
+8,8,2,2,ON,16,5,196,,3357452,143360,55556172,110102048,1237040,110106752,114844604,Rocket controller-active; existing Chipyard memory; no +dramsim
+8,8,2,4,OFF,16,5,196,,1001728,358400,109704448,111900404,1338876,117274080,119973084,Rocket controller-active; existing Chipyard memory; no +dramsim
+8,8,2,4,ON,16,5,196,,6022380,358400,110952912,111615672,1364692,117819296,125564768,Rocket controller-active; existing Chipyard memory; no +dramsim
+8,8,2,8,OFF,16,5,196,,1389808,4659200,427564704,145965400,1443848,433562500,441055356,Rocket controller-active; existing Chipyard memory; no +dramsim
+8,8,2,8,ON,16,5,196,,6382852,4659200,419866524,138856144,1467928,425954396,438464376,Rocket controller-active; existing Chipyard memory; no +dramsim

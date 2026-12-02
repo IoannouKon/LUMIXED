@@ -1,0 +1,106 @@
+{
+  "result": "PASS",
+  "cases": 10,
+  "rows": [
+    {
+      "array": 4,
+      "projection": "Q",
+      "firmware_sha256": "549a8ab5097cef2b09ce6c2361a1ba4d304b76ac06bb8caab6a8c14bd306037f",
+      "x_sha256": "f2591f726f171a3942b95d44fb6dc655ab71e5716e0c6091e19f4fb9b76af74b",
+      "row_major_w_sha256": "fb8306f20375e94194f72a143077b6b7232df37c59e53da7947c11f90feef29e",
+      "verified_ELF_symbols": true,
+      "ID8_publication_operand_identity": true,
+      "ID16_publication_operand_identity": true
+    },
+    {
+      "array": 4,
+      "projection": "K_V",
+      "firmware_sha256": "bf8fe707b324b9ff4cb550f5f7c39cd6171e26927a01ffc6c2ece0e52a1f5e81",
+      "x_sha256": "a68b472b2fae821cf80e30be732ebf6abfeff63cf63c362bea8b22b276af3e2e",
+      "row_major_w_sha256": "29440dab91fe7c331f636f23e50d88fc41c0ebc9e418c00839bf83b6e689e751",
+      "verified_ELF_symbols": true,
+      "ID8_publication_operand_identity": true,
+      "ID16_publication_operand_identity": true
+    },
+    {
+      "array": 4,
+      "projection": "O",
+      "firmware_sha256": "7d8e09aca9d7a2bd38b7c58574a60f9e8384df597392b184d6918757a9a32375",
+      "x_sha256": "7b17c6bf235c600f06b672b70a5b2400cbca2a8b89867c7f7d3aad2fa2aa8415",
+      "row_major_w_sha256": "dc36cdea72362d84d4d5a154aeec04d8a0eabe4b22155ada27b5dbcda51c2cf0",
+      "verified_ELF_symbols": true,
+      "ID8_publication_operand_identity": true,
+      "ID16_publication_operand_identity": true
+    },
+    {
+      "array": 4,
+      "projection": "GATE_UP",
+      "firmware_sha256": "941b65b98df0c145f4506408da4c4761b78d20de0f6f748fa10c4e7576f33af3",
+      "x_sha256": "5486ecf060f090998b8772eb77fd38c2f1ebcd1063d8b16d2a43423ab4fec3b0",
+      "row_major_w_sha256": "0a788d8f370de58a599d0a746f59d0db3aa1e680547e664bf6e4e0bf5bdbfc9c",
+      "verified_ELF_symbols": true,
+      "ID8_publication_operand_identity": true,
+      "ID16_publication_operand_identity": true
+    },
+    {
+      "array": 4,
+      "projection": "DOWN",
+      "firmware_sha256": "d65caf2a63f1874d694eb2f70431845f9018b79059b51ad1b2de6ebcce1c0187",
+      "x_sha256": "45cd9c27097de15a5e31f68ee9ee7dcd7b0c4da599ea7bf54e392c06cb185d0f",
+      "row_major_w_sha256": "77a6a8c815e1b70f5bb03287dfd0acb53042430a83de7d3cd624b7d7cf34c6f5",
+      "verified_ELF_symbols": true,
+      "ID8_publication_operand_identity": true,
+      "ID16_publication_operand_identity": true
+    },
+    {
+      "array": 8,
+      "projection": "Q",
+      "firmware_sha256": "1a644998fa65c842a5361095634e90aba49d726c58e84cda43c9ae496a8dca34",
+      "x_sha256": "f2591f726f171a3942b95d44fb6dc655ab71e5716e0c6091e19f4fb9b76af74b",
+      "row_major_w_sha256": "fb8306f20375e94194f72a143077b6b7232df37c59e53da7947c11f90feef29e",
+      "verified_ELF_symbols": true,
+      "ID8_publication_operand_identity": true,
+      "ID16_publication_operand_identity": true
+    },
+    {
+      "array": 8,
+      "projection": "K_V",
+      "firmware_sha256": "b44d1bfe26cd8bd29278529b48cb7fc149cd8d9f96eb07246e1e2282c653825a",
+      "x_sha256": "a68b472b2fae821cf80e30be732ebf6abfeff63cf63c362bea8b22b276af3e2e",
+      "row_major_w_sha256": "29440dab91fe7c331f636f23e50d88fc41c0ebc9e418c00839bf83b6e689e751",
+      "verified_ELF_symbols": true,
+      "ID8_publication_operand_identity": true,
+      "ID16_publication_operand_identity": true
+    },
+    {
+      "array": 8,
+      "projection": "O",
+      "firmware_sha256": "1555554eb0bd9c4756c81ea78d82c0629ba5c604ba58cb55a388b69bb0298ff4",
+      "x_sha256": "7b17c6bf235c600f06b672b70a5b2400cbca2a8b89867c7f7d3aad2fa2aa8415",
+      "row_major_w_sha256": "dc36cdea72362d84d4d5a154aeec04d8a0eabe4b22155ada27b5dbcda51c2cf0",
+      "verified_ELF_symbols": true,
+      "ID8_publication_operand_identity": true,
+      "ID16_publication_operand_identity": true
+    },
+    {
+      "array": 8,
+      "projection": "GATE_UP",
+      "firmware_sha256": "974d31902be3a2aaf0f6b81a78c61c22db745d449189762b179702dbe44ef7c8",
+      "x_sha256": "5486ecf060f090998b8772eb77fd38c2f1ebcd1063d8b16d2a43423ab4fec3b0",
+      "row_major_w_sha256": "0a788d8f370de58a599d0a746f59d0db3aa1e680547e664bf6e4e0bf5bdbfc9c",
+      "verified_ELF_symbols": true,
+      "ID8_publication_operand_identity": true,
+      "ID16_publication_operand_identity": true
+    },
+    {
+      "array": 8,
+      "projection": "DOWN",
+      "firmware_sha256": "8d660b14c2baf930bffe0f218a428ca8f381b2d4e2df1a2f943188bfd4145bda",
+      "x_sha256": "45cd9c27097de15a5e31f68ee9ee7dcd7b0c4da599ea7bf54e392c06cb185d0f",
+      "row_major_w_sha256": "77a6a8c815e1b70f5bb03287dfd0acb53042430a83de7d3cd624b7d7cf34c6f5",
+      "verified_ELF_symbols": true,
+      "ID8_publication_operand_identity": true,
+      "ID16_publication_operand_identity": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+/status.json
+/prepared.json
+/__pycache__/
+/cache/
+/raw/
+/build/
+*.riscv
+*.jar
+*.o
+*.dcp
+*.log

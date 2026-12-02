@@ -1,0 +1,28 @@
+{
+  "host_cxx": {
+    "path": "/home/kioannou/chipyard_1.13.0/.conda-env/bin/x86_64-conda-linux-gnu-c++",
+    "sha256": "01143157a02c904234153b7ef169aae66798d5258c9a84678b220e056f7e528e",
+    "version": "x86_64-conda-linux-gnu-c++ (conda-forge gcc 13.2.0-13) 13.2.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+  },
+  "riscv_gcc": {
+    "path": "/home/kioannou/chipyard_1.13.0/.conda-env/riscv-tools/bin/riscv64-unknown-elf-gcc",
+    "sha256": "4edd51fc7e8aecc1967d95cff423685dfe6565739fa208f876413fa8277ab8a4",
+    "version": "riscv64-unknown-elf-gcc (gc891d8dc23e) 13.2.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+  },
+  "verilator": {
+    "path": "/home/kioannou/chipyard_1.13.0/.conda-env/bin/verilator",
+    "sha256": "8f524b25347f8cf62eccf30adbc58d056f9d8a4497dea4e6640381a6e13e8c07",
+    "version": "Verilator 5.022 2024-02-24 rev conda-forge build 1\n"
+  },
+  "java": {
+    "path": "/home/kioannou/chipyard_1.13.0/.conda-env/bin/java",
+    "sha256": "4e581310e7eccd1fb2b2127870f2853a01081527e197590bd1a1c5a6851e1ff8",
+    "version": "openjdk version \"20.0.2-internal\" 2023-07-18\nOpenJDK Runtime Environment (build 20.0.2-internal-adhoc..src)\nOpenJDK 64-Bit Server VM (build 20.0.2-internal-adhoc..src, mixed mode, sharing)\n"
+  },
+  "firtool": {
+    "path": "/home/kioannou/.local/opt/firtool-1.75.0/bin/firtool",
+    "sha256": "cd4a5be2461207f2d1261f8cfba7ddb8c74648ddc3f2bf64a4a1a23abe11726a",
+    "version": "LLVM (http://llvm.org/):\n  LLVM version 19.0.0git\n  Optimized build.\nCIRCT firtool-1.75.0\n"
+  },
+  "host_cxx_publication_version": "GCC 15.3.0; this fresh campaign uses installed GCC 13.2.0. No historical simulator binaries/cycles are reused."
+}

@@ -1,0 +1,7 @@
+{
+  "publication_expected_sha256": "7338b34b55d2e99cc5c53e60e2c3d02203ea5227a6556ce49c576851460888e8",
+  "available_sha256": "03bb18256b54623db41fb1636de6d4ab73c5337bb4ccbd019ea5bbfc133cdb4a",
+  "available_validated_against": "pipelined rounded ID8 PPA provenance compiled_jar_sha256",
+  "identical_publication_dependency": false,
+  "policy": "Rebuild all Gemmini and frozen LUMIXED classes; fresh simulations; no silent dependency-identity claim"
+}

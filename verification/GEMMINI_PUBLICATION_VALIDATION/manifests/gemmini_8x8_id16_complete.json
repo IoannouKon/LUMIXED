@@ -1,0 +1,32 @@
+{
+  "key": {
+    "jar_sha256": "8684ba092fcb31c2ade6db85dee8d3d059b8afef981dafab624ec49412b6255b",
+    "config": {
+      "configuration": "gemmini_8x8_id16",
+      "config_class": "PublicationGemmini8ID16RocketConfig",
+      "array": 8,
+      "ids_per_read_write_pool": 16,
+      "FP_bits": 32,
+      "weight_bits": 8,
+      "output_bits": 32,
+      "dataflow": "WS",
+      "SP_KiB": 32,
+      "ACC_KiB": 4,
+      "dma_bits": 64,
+      "dma_max_bytes": 64,
+      "acc_read_small_width": false,
+      "has_dw_convs": false,
+      "scaling": false,
+      "num_counter": 8,
+      "tile_latency": 2,
+      "R": 4
+    },
+    "verilator_sha256": "8f524b25347f8cf62eccf30adbc58d056f9d8a4497dea4e6640381a6e13e8c07",
+    "makefile_sha256": "0ac6837f587a4a9c5ebcefdf74254aa75403382e5ef934b855df04af2665cf6a"
+  },
+  "simulator_sha256": "f2169a46b082c72d08ca5833c441b37776051759a77e6d8cd6ee50f8e7b013da",
+  "files": {
+    "generated-src/chipyard.harness.TestHarness.PublicationGemmini8ID16RocketConfig/gen-collateral/Gemmini.sv": "a98e4b44db81477042093de887333d683188683365360335663cc72febb4ef2a"
+  },
+  "memory_model": "SimDRAM mm_magic, no +dramsim; default Chipyard RocketConfig"
+}

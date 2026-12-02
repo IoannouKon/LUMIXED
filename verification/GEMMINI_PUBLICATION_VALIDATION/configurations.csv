@@ -1,0 +1,5 @@
+configuration,config_class,array,ids_per_read_write_pool,FP_bits,weight_bits,output_bits,dataflow,SP_KiB,ACC_KiB,dma_bits,dma_max_bytes,acc_read_small_width,has_dw_convs,scaling,num_counter,tile_latency,R
+gemmini_4x4_id8,PublicationGemmini4ID8RocketConfig,4,8,32,8,32,WS,32,4,64,64,False,False,False,8,2,4
+gemmini_4x4_id16,PublicationGemmini4ID16RocketConfig,4,16,32,8,32,WS,32,4,64,64,False,False,False,8,2,4
+gemmini_8x8_id8,PublicationGemmini8ID8RocketConfig,8,8,32,8,32,WS,32,4,64,64,False,False,False,8,2,4
+gemmini_8x8_id16,PublicationGemmini8ID16RocketConfig,8,16,32,8,32,WS,32,4,64,64,False,False,False,8,2,4
