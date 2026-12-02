@@ -1,0 +1,45 @@
+[
+  {
+    "command": [
+      "nice",
+      "-n",
+      "15",
+      "taskset",
+      "-c",
+      "13,17",
+      "/tools/Xilinx/Vivado/2023.2/bin/vivado",
+      "-mode",
+      "batch",
+      "-nojournal",
+      "-log",
+      "/var/tmp/lumixed-vivado-final-20261201/results/B4/attempt-001/vivado.log",
+      "-source",
+      "/var/tmp/lumixed-vivado-final-20261201/implement.tcl",
+      "-tclargs",
+      "matched",
+      "/var/tmp/lumixed-vivado-final-20261201/inputs/B4/implement_matched.tcl",
+      "/var/tmp/lumixed-vivado-final-20261201/inputs/B4/bundle",
+      "/var/tmp/lumixed-vivado-final-20261201/results/B4/attempt-001/implementation"
+    ],
+    "cpus": [
+      13,
+      17
+    ],
+    "cwd": "/var/tmp/lumixed-vivado-final-20261201/results/B4/attempt-001",
+    "end": "2026-12-02T11:01:57+0200",
+    "exit_code": 0,
+    "pid": 788893,
+    "resources": {
+      "available_ram_bytes": 235261923328,
+      "free_disk_bytes": 520070672384,
+      "load": [
+        4.95,
+        5.24,
+        4.98
+      ],
+      "time": "2026-12-02T10:50:23+0200"
+    },
+    "runtime_seconds": 694.2092394479987,
+    "start": "2026-12-02T10:50:23+0200"
+  }
+]

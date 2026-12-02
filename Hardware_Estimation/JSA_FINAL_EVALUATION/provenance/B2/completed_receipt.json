@@ -1,0 +1,28 @@
+{
+  "exit_code": 0,
+  "finished": "2026-12-01T22:12:50+0200",
+  "id": "B2",
+  "input_manifest_sha256": "268fae1bb7751ce26c5d49fb5704a65b2c84b52b541d3fb5f3c0c4dacb495992",
+  "reports": {
+    "check_timing_post_route.rpt": "5bab7a7c01a96b81a41443915420f1ecb3c53cc782d38ee22bf57d8af4522827",
+    "clock_utilization.rpt": "d455e25afe22d925b150fb9602075b243b4360de46eabdb19aae3890748a523a",
+    "clocks.rpt": "1c729b4a8127696f256597cc6220fadedfc94c0e5783827b77187962b54b7fb3",
+    "drc_post_route.rpt": "422764ea885d3ce82add4848cb21200d2c4ab0d08177ff265c56fe93c12b7e4c",
+    "final_constraints.xdc": "402dcdf220b3ade18cb0e1347d88e70b5125a7a21de2860861bd21126f6a9a00",
+    "metrics.tsv": "471833f7b7db2f681a7b344ab39f6231a42f4a5e634d2dfe23934c8d180e7954",
+    "power_post_route_vectorless.rpt": "4c5dbcd8157a502d5d9dd1b123669b33578bdde0bff141751df23d061f6fe78a",
+    "route_status.rpt": "6956692bdc72d8e8325afecfc80924155816d8fe71126470846d63a570ba22be",
+    "timing_post_route.rpt": "9bfe0f947bee44fbda6bba840c6ec2285ea6675b8076899e06f717635225128f",
+    "utilization_core_post_route.rpt": "60df25e6719c9c65d020391ce206eef5a77d4f9afd3f516e279a1bd8e08e5fab",
+    "utilization_hierarchical_post_route.rpt": "91e13b3ab4aed8693ff4d29a63ed50174abd6db8b8b265658be272c668e2e2a3",
+    "utilization_post_route.rpt": "c7ebb6b97dccfaaf51d1e11377fe88a3c71a715305cb5e15890b74a4245c16f4"
+  },
+  "result_dir": "/var/tmp/lumixed-vivado-final-20261201/results/B2/attempt-001/implementation",
+  "script_hashes": {
+    "core_synth.tcl": "2d615a18a51bfa0eeef7e4a553cc7e4f684b34db9db720ba7b7f0d38677752ca",
+    "implement.tcl": "062b1eccf4e33772a7a44a22df5d1345c48599d9afab0034287304cd432e4b1d",
+    "report_metrics.tcl": "4b978ff02b41aa8b6f5b11ff6bd02822259ce78bc551248c193a1bf069f31162",
+    "run_vivado_sweep.py": "1af72539645573d74fdca6a568b07fdae88b0c4e4912dcf789534b5ea928d502"
+  },
+  "timing_clean": true
+}

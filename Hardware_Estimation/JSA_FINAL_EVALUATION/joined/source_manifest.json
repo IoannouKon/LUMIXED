@@ -1,0 +1,34 @@
+{
+  "cycle_sources/fp32-qwen.csv": {
+    "original_source": "/var/tmp/lumixed-vivado-final-20261201/repositories/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/fp32-qwen.csv",
+    "sha256": "2d24c5f9e5248c9c252632c77ccf05169f1f5a531a85fa355e70236b9d4f40ee"
+  },
+  "cycle_sources/gemmini_C1_case_results.json": {
+    "original_source": "/var/tmp/lumixed-vivado-final-20261201/inputs/C1/validation_evidence/case_results.json",
+    "sha256": "ca97db7e1082fc3376d95b90777bdd63bb22af544fb72c01a2d9515366924da2"
+  },
+  "cycle_sources/gemmini_C2_case_results.json": {
+    "original_source": "/var/tmp/lumixed-vivado-final-20261201/inputs/C2/validation_evidence/case_results.json",
+    "sha256": "4ac7ec28cdddc84567f21f8271673f82faefb55d5d106bbecb6ae95b5708f31a"
+  },
+  "cycle_sources/gemmini_C3_case_results.json": {
+    "original_source": "/var/tmp/lumixed-vivado-final-20261201/inputs/C3/validation_evidence/case_results.json",
+    "sha256": "733087a99317e500b0e938609c1a48db764ef008fb4dac90e7356ebf9790a8e4"
+  },
+  "cycle_sources/gemmini_C4_case_results.json": {
+    "original_source": "/var/tmp/lumixed-vivado-final-20261201/inputs/C4/validation_evidence/case_results.json",
+    "sha256": "7eded4ec6fab2b1eb8a3019152ddfa1239b0219bf80c5866e30ed0097ed54724"
+  },
+  "cycle_sources/id16_projection_cycles.csv": {
+    "original_source": "/var/tmp/lumixed-vivado-final-20261201/repositories/id16-publication-evaluation/verification/ID16_PUBLICATION_EVALUATION/id16_projection_cycles.csv",
+    "sha256": "434c1ece8278baaa2fac99a69f1bf0703adcf35bd547eb6e9735bef3c7abd6bf"
+  },
+  "cycle_sources/int-qwen.csv": {
+    "original_source": "/var/tmp/lumixed-vivado-final-20261201/repositories/ku-leuven-matched-benchmark/research/KU_LEUVEN_MATCHED_BENCHMARK/results/int-qwen.csv",
+    "sha256": "6db4c57813b41b1569edf775ff5546327481668157e57b5f070061341b2f8680"
+  },
+  "cycle_sources/rounded_publication_cycles.csv": {
+    "original_source": "/var/tmp/lumixed-vivado-final-20261201/repositories/publication-cycle-validation/verification/PUBLICATION_CYCLE_VALIDATION/rounded_publication_cycles.csv",
+    "sha256": "f29979873f1701ff8e2621b3f3be1e369d755b3dd614af9782c21749b063c369"
+  }
+}

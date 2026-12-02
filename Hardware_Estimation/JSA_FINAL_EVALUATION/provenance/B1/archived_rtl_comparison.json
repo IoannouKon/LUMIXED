@@ -1,0 +1,1451 @@
+[
+  {
+    "expected_sha256": "17235a0551ac006ddf3648ca0aaef30c113ff7714e28b1ce464f42a1c7d5bb15",
+    "file": "ActivationAddressCounter.sv",
+    "match": false,
+    "observed_sha256": "607642904fefd0ca6556a9db49cf2104728429b09b68280bf815cefdf0b23ee3",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/ActivationAddressCounter.sv"
+  },
+  {
+    "expected_sha256": "19ad11770cdb975459381691cdcdfacbd33852a124ed327a6596f81c21aec0cc",
+    "file": "ChunkInfoModule_A.sv",
+    "match": false,
+    "observed_sha256": "338d52c38cf2f429c4e0288ccc93794ba1986b3f91b22cfd196daec9ce679f38",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/ChunkInfoModule_A.sv"
+  },
+  {
+    "expected_sha256": "9cb04f469c01f18ef56f720c9fd767a5ec4438e45835c2e0581cb1b1392aa56b",
+    "file": "ChunkInfoModule_D.sv",
+    "match": false,
+    "observed_sha256": "739e45c6c21a2c651507cbe8b1c8ae85701ed02bd306f7b90bffb12999a31014",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/ChunkInfoModule_D.sv"
+  },
+  {
+    "expected_sha256": "4ffc32372d1d4fc9a10ea42035fa825253ef1a44806a7d194b6a81effc6c6f54",
+    "file": "ChunkSignExtender.sv",
+    "match": false,
+    "observed_sha256": "369cf4da8f34b5182ee89405eb5f852b4710cc6c5b420b2dc35df7cae5706963",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/ChunkSignExtender.sv"
+  },
+  {
+    "expected_sha256": "4919d511d4d102d8191144d6460408c4a2120603b67b69533519bf8df5a02199",
+    "file": "DmaModule.sv",
+    "match": false,
+    "observed_sha256": "19e7b0847829983ea7985c9e0c590df6355b907f82f1c21ef13b89de95210988",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/DmaModule.sv"
+  },
+  {
+    "expected_sha256": "fc4ba9cff0125a22a0e4e525f5c0302a1868745a8eab0af7bf41e54dd4bb3191",
+    "file": "I_MEM_0.sv",
+    "match": false,
+    "observed_sha256": "a7dbfd32524b2fd088561dfd3c890a15ec3f705bb645d46ea259a5cdaced9264",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_0.sv"
+  },
+  {
+    "expected_sha256": "e37c48b5f30737b1c3e017c4196ee1e72dee230c1cc554d2d521bf4590f624bd",
+    "file": "I_MEM_1.sv",
+    "match": false,
+    "observed_sha256": "73d710fd788e1d41397caaca858bba8905dbdfa35f4eb60b8cb6c298a3492a7d",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_1.sv"
+  },
+  {
+    "expected_sha256": "8453aa8dfb8ee57c1b1432ea75a06f5da542efa28021a323ddf0ff79f941746e",
+    "file": "I_MEM_10.sv",
+    "match": false,
+    "observed_sha256": "cddf64a471eaa418b5fa6a2c71c5269d6f54687aea1e1c828792a8bacc5435d6",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_10.sv"
+  },
+  {
+    "expected_sha256": "28300de7c5f0115aac478463a9b1f2748eaf0d5ce0eec04347de4a17e73ffa77",
+    "file": "I_MEM_11.sv",
+    "match": false,
+    "observed_sha256": "e509e210c0dd54f9097e369797715cace4e707cb915254758e361d01b965cbac",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_11.sv"
+  },
+  {
+    "expected_sha256": "9ff44ca1b6a846cbb54d7b1ac9e89a501facbc2d487cbf3d82cdac1743c58150",
+    "file": "I_MEM_12.sv",
+    "match": false,
+    "observed_sha256": "8d04deb4c639d2689760f4dc42a12c89003b15b3d920237d68b5bb013247308f",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_12.sv"
+  },
+  {
+    "expected_sha256": "295e7ebe978e468c0b349beeda0309742ba7edd27743ff5ebab7f3041649c8cf",
+    "file": "I_MEM_13.sv",
+    "match": false,
+    "observed_sha256": "99ecdc7dc372c2b2c969ec2b590c406cc4598a84349dbcfcd991cefcc59977f4",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_13.sv"
+  },
+  {
+    "expected_sha256": "f000695b1565d8a06ccee26e5a9d32f865fdf94390154b566a5d1613299ee5d0",
+    "file": "I_MEM_14.sv",
+    "match": false,
+    "observed_sha256": "d7f9e06b0cd857537ef40e2c404033adff3bf8946867e0b51e2abcf7a22f511d",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_14.sv"
+  },
+  {
+    "expected_sha256": "c26f23dc017b0ee1ee638bc5fc962363936eb812d660551eb6d0d72b95e6efdc",
+    "file": "I_MEM_15.sv",
+    "match": false,
+    "observed_sha256": "7a63ac3149b56f373c4dfc63c50c27664343950c4a2cb6b5a7f0d0603d32b845",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_15.sv"
+  },
+  {
+    "expected_sha256": "cdbe328488801427838174531fba2de0fe470bea08b190c98645098710146d4b",
+    "file": "I_MEM_2.sv",
+    "match": false,
+    "observed_sha256": "a7724e0d9a8c4ff5b771876774e53f7cee1cddd6dff1ef546f50c6f9a85d569b",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_2.sv"
+  },
+  {
+    "expected_sha256": "1d34c82cb2ba0430a17829dfc651c71e5a6b226a27505f4e535f01f6183b2701",
+    "file": "I_MEM_3.sv",
+    "match": false,
+    "observed_sha256": "4c7ffc8b003c3d309d7afb62aaebbf0baf8469420ee7b32b39cda8c12a8607a6",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_3.sv"
+  },
+  {
+    "expected_sha256": "559c85df607969b25d3c2c69adb1d388e7d673fe50b23bc7e8d564536ef819c9",
+    "file": "I_MEM_4.sv",
+    "match": false,
+    "observed_sha256": "ce22a67dea644423fabe1655e7d8257aceae290d132ce18de08149d496b21af9",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_4.sv"
+  },
+  {
+    "expected_sha256": "cb3fe4300a6b0ce072cca34bac6734c9ff257032d694d9659ee18a4413acaa15",
+    "file": "I_MEM_5.sv",
+    "match": false,
+    "observed_sha256": "d164401f97ccfdf7be2a072fc5af0945206c80798303a78c50e36a369d136c59",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_5.sv"
+  },
+  {
+    "expected_sha256": "250e5be8b477c59d1277e2a1426e2197603e2ef0adf19a3fc9c637b908022409",
+    "file": "I_MEM_6.sv",
+    "match": false,
+    "observed_sha256": "b25447593226e2ce364bad931fcf6cee14002e6bc49b58c2685337a06cc19b8a",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_6.sv"
+  },
+  {
+    "expected_sha256": "9613285fda33f3550f9e13a4ef4dff8a1b7f1be045e405852ea22f69ebf799ec",
+    "file": "I_MEM_7.sv",
+    "match": false,
+    "observed_sha256": "15f8bb73828c6eee0f1e942c739a923e926b9d0ac784678307d98c32e8d2a3ee",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_7.sv"
+  },
+  {
+    "expected_sha256": "9e8c0294052d948abcbb3e45026809c79134bb523a3291446a4faeeecefc5d75",
+    "file": "I_MEM_8.sv",
+    "match": false,
+    "observed_sha256": "f8e9261c4b61f9abb7807cda9d5329899c040fb41ccbe18ca9fcd715545b6ee7",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_8.sv"
+  },
+  {
+    "expected_sha256": "590adccd69d77601ba07b20fd3484925adcbee5a2c1ff617d62af9323e82cb11",
+    "file": "I_MEM_9.sv",
+    "match": false,
+    "observed_sha256": "df0717b5eec6e173174be620318d5aa2499991283461f5c64bba88cec90c2704",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/I_MEM_9.sv"
+  },
+  {
+    "expected_sha256": "fff8e7b235d23f0735ffd669b568e12521cba9de4467594fe25b8cc99ec93f1e",
+    "file": "LUMIXEDExample.sv",
+    "match": false,
+    "observed_sha256": "219c98a04f27b36eca1d62b8af66e51aac44df82cba02cfaee9408eb13de28bc",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/LUMIXEDExample.sv"
+  },
+  {
+    "expected_sha256": "b618145529c5004351728dacd12ac85dd5b1729137d1358e85b4b90bd3f09482",
+    "file": "OutputAccumulator.sv",
+    "match": false,
+    "observed_sha256": "ea8ca530793e4aece6b62922fe0c1068b0e793d64036c6a559c1dd499b41852b",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/OutputAccumulator.sv"
+  },
+  {
+    "expected_sha256": "d89a142eeef74326567d28be9ae6e914c121d60061c905f2eb1b3a3983260e8d",
+    "file": "Product_Generator.sv",
+    "match": false,
+    "observed_sha256": "ffcb248d49c194ff957c607fe34bd5104c3be0bb76667264698f98af33ff58c9",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/Product_Generator.sv"
+  },
+  {
+    "expected_sha256": "3cf53c577fb2a2292d4f4b1c31992b13fad28c21a36373e6f8c933ec23a27ad3",
+    "file": "Queue1_RoCCResponse.sv",
+    "match": true,
+    "observed_sha256": "3cf53c577fb2a2292d4f4b1c31992b13fad28c21a36373e6f8c933ec23a27ad3",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/Queue1_RoCCResponse.sv"
+  },
+  {
+    "expected_sha256": "bb098a6eaeb22473431d9be2648d30098d85beea218b77d97ec6a42c99b1a7cc",
+    "file": "Queue2_RoCCCommand.sv",
+    "match": true,
+    "observed_sha256": "bb098a6eaeb22473431d9be2648d30098d85beea218b77d97ec6a42c99b1a7cc",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/Queue2_RoCCCommand.sv"
+  },
+  {
+    "expected_sha256": "ced5ccc7a319a2826871ede84007c280ed0e960c0376b6ccf2b975b8f951490e",
+    "file": "Queue4_UInt64.sv",
+    "match": true,
+    "observed_sha256": "ced5ccc7a319a2826871ede84007c280ed0e960c0376b6ccf2b975b8f951490e",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/Queue4_UInt64.sv"
+  },
+  {
+    "expected_sha256": "aa3086f49abf8bbff83b91a5581ef1fb28e25f68b08b4e3348e78c398db89127",
+    "file": "Queue8_UInt3.sv",
+    "match": true,
+    "observed_sha256": "aa3086f49abf8bbff83b91a5581ef1fb28e25f68b08b4e3348e78c398db89127",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/Queue8_UInt3.sv"
+  },
+  {
+    "expected_sha256": "141e881819a4d511762081e2a52b5f765b340aeda5dd897059c08f52a514d534",
+    "file": "W_MEM_0_0.sv",
+    "match": false,
+    "observed_sha256": "0c86ecd68bcc9f997177f70ce531dbc27c229f9f4d0193b511ad232016c4267e",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_0_0.sv"
+  },
+  {
+    "expected_sha256": "d474243c24e9615319c4e466b415d8677d1d80c3dd125ed6d06b59c21c34b3e2",
+    "file": "W_MEM_0_1.sv",
+    "match": false,
+    "observed_sha256": "c896aca1f3bb5ac9756c869879090fffd6fab7d5452d3590ebe31cdd718b3e89",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_0_1.sv"
+  },
+  {
+    "expected_sha256": "75243700d0954950d6d36d33003d8050d867d3590ec1c652727644efd0f5b019",
+    "file": "W_MEM_0_2.sv",
+    "match": false,
+    "observed_sha256": "bae68b6f1b685659f8430cdf7efe29796b65f453b52af3fc5817a00431a048bd",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_0_2.sv"
+  },
+  {
+    "expected_sha256": "2bfbc57e24e37b74923d4356bda226064733ed49b058ca138ae78776aa3ec732",
+    "file": "W_MEM_0_3.sv",
+    "match": false,
+    "observed_sha256": "6497e94b4c30eab51f9f9108a75dfe077005bb2c03ef477f8d957c0d93bf2044",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_0_3.sv"
+  },
+  {
+    "expected_sha256": "0bbd87d27fbf589745cc1bd325d68978c86fb55301b43d9a9ce75ec77c148a86",
+    "file": "W_MEM_0_4.sv",
+    "match": false,
+    "observed_sha256": "e018a7b514dcfa9c78e2b3f932e3903aeee168e23788819f9d3c7a27e9c62953",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_0_4.sv"
+  },
+  {
+    "expected_sha256": "b44418abb042ac78e04ca039e52fd4f4caa278c684c2040d14d02bb6f7dbc32c",
+    "file": "W_MEM_0_5.sv",
+    "match": false,
+    "observed_sha256": "8904610165045b770b4f4a32ce60949ebf4c3f0e11554309fa65a89e31548c52",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_0_5.sv"
+  },
+  {
+    "expected_sha256": "28da5ac174de6e0c1d8ea3bf8a689dd559b043fab6027e0c0d1a2d4e9d293ebb",
+    "file": "W_MEM_0_6.sv",
+    "match": false,
+    "observed_sha256": "ddfd8e9681027524ae217f47c7e4f80d578d23ff6c08354529f965825baaaa52",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_0_6.sv"
+  },
+  {
+    "expected_sha256": "f4988874ab298ab89afde6ced5d42b799e06bc4529b8974e31d196fe5a8aff32",
+    "file": "W_MEM_0_7.sv",
+    "match": false,
+    "observed_sha256": "75dad214985ad75807e55cc2125e7951de58dd4bb37c96316ea98497f073b23c",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_0_7.sv"
+  },
+  {
+    "expected_sha256": "a4ae4d567381b93bfeb17f31f82562847d9d28aad44fc9a15a3bf921cb4bb0d0",
+    "file": "W_MEM_1_0.sv",
+    "match": false,
+    "observed_sha256": "547c4b25d262c8593bc27940c5b030e7b3ba2f45f1a663ee90b7a525ddd016a4",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_1_0.sv"
+  },
+  {
+    "expected_sha256": "5ffe01fb200a47ac2712a073d34d86f027e027a6404b0f46db61b6d25833415b",
+    "file": "W_MEM_1_1.sv",
+    "match": false,
+    "observed_sha256": "a6386f41cb34bc09af1ac78c7b5d8f7879f14797d8668d51b3f8c87799793011",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_1_1.sv"
+  },
+  {
+    "expected_sha256": "a24451ccde782d884bb1926faae89e26a7b4bc2b4371d2e8a9f799fb0ca20a6e",
+    "file": "W_MEM_1_2.sv",
+    "match": false,
+    "observed_sha256": "e5194b7a30af242cec58e857b0515960e086434b403250e2a2178e39ee3d5820",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_1_2.sv"
+  },
+  {
+    "expected_sha256": "fb580a7b982db270921c2bcc3797d9194bfb8eed668b1ccb880ce0fdec35db48",
+    "file": "W_MEM_1_3.sv",
+    "match": false,
+    "observed_sha256": "9715f9e0ac3bc9b84ffcb7768f0da16e37da6dcabde6d5ca4ee15dc9cdcbe431",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_1_3.sv"
+  },
+  {
+    "expected_sha256": "7fa644976c2dd459a02a6f62f7d24260e95bbf6388c520e63feeef16e407455a",
+    "file": "W_MEM_1_4.sv",
+    "match": false,
+    "observed_sha256": "fc53a97aeb45ea08e0da1841d085f32189bc06abb474846696442b2881cafc76",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_1_4.sv"
+  },
+  {
+    "expected_sha256": "231ff2442fa9f7132fefa62bb947c24f0467970054e5f7de3a24e4d5c9df0265",
+    "file": "W_MEM_1_5.sv",
+    "match": false,
+    "observed_sha256": "05f3874e81db8f54a000ec09958349196abc1ee6b14fe6faf387cb82f4807c7d",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_1_5.sv"
+  },
+  {
+    "expected_sha256": "db368ae93631ea81923e627097a0b0c6f24683e22fcea604faa8e56464d8ed9a",
+    "file": "W_MEM_1_6.sv",
+    "match": false,
+    "observed_sha256": "0b6b9b6896c235baa8cf9627c4239054be5859c060507a6e41d72488f3313cae",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_1_6.sv"
+  },
+  {
+    "expected_sha256": "89fe197373ed9645b9bab22c46d6e7a2f1259c9e1c14dfe5d422baaa3480e997",
+    "file": "W_MEM_1_7.sv",
+    "match": false,
+    "observed_sha256": "37e8c1e3563dd5796e417b38d4df9794398ee7af3e3908a648b520727180d9d6",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/W_MEM_1_7.sv"
+  },
+  {
+    "expected_sha256": "282fcfa5e43c0dcdac448fe3c7d72b3035adbd178127f40eede9288c873873fd",
+    "file": "chipyard.harness.TestHarness.BenchmarkConfig.top.mems.v",
+    "match": false,
+    "observed_sha256": "d9e9cdb3b02309a288645e1f2b0e70a1eff4f50aab4f12ed649c8e16f80b5509",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/chipyard.harness.TestHarness.BenchmarkConfig.top.mems.v"
+  },
+  {
+    "expected_sha256": "be8d2c08b79cf096e0fccd08c869aa878c283f5c8269212d5c7a972b446ca211",
+    "file": "mem.sv",
+    "match": true,
+    "observed_sha256": "be8d2c08b79cf096e0fccd08c869aa878c283f5c8269212d5c7a972b446ca211",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/mem.sv"
+  },
+  {
+    "expected_sha256": "a35a4bd636c750d63dc8e152d1c4db44168230af6a2d46c420d21d643179a967",
+    "file": "memories_0_0.sv",
+    "match": false,
+    "observed_sha256": "47835d7a3942bc01e9c2492cf46e4d8e4e9e0f4e98b626a0142c1df204c5a1f9",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/memories_0_0.sv"
+  },
+  {
+    "expected_sha256": "22df4e72a92c5929ed347801ae1d3b860ff80b8261c38facfb1d0d26f54b30bb",
+    "file": "memories_0_1.sv",
+    "match": false,
+    "observed_sha256": "a3afe615fc2f3fbefc7d709e0eb3b454d6b9829b61210a3b8ae5fb04d93e856b",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/memories_0_1.sv"
+  },
+  {
+    "expected_sha256": "479dbb5ccc736a26d014649540fbb4ed0f370e31955d7126bbd5d2733a1d6848",
+    "file": "memories_1_0.sv",
+    "match": false,
+    "observed_sha256": "b981e2cc5d86f3e5ca9fb5e8730149e9da13689077a110a8f0d2657b19b438d6",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/memories_1_0.sv"
+  },
+  {
+    "expected_sha256": "4b60ee1c1960cc496af9425e62e279b2aa3a30b94b0db42b87d78800d0b048b6",
+    "file": "memories_1_1.sv",
+    "match": false,
+    "observed_sha256": "039e8160996d01526bdf27e575d4e334ec94c3bc194dbd2d14215d725b8a79a8",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/memories_1_1.sv"
+  },
+  {
+    "expected_sha256": "384faddeb3d4551904056f5a778c3c59f72e82bfccfb8caba8ec5108cf4f21ba",
+    "file": "ram_2x265.sv",
+    "match": true,
+    "observed_sha256": "384faddeb3d4551904056f5a778c3c59f72e82bfccfb8caba8ec5108cf4f21ba",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/ram_2x265.sv"
+  },
+  {
+    "expected_sha256": "f0289c04b5baee60e209eda4b57510e6cb3c4d2d5c25b42321c0cce9c4ec574a",
+    "file": "ram_4x64.sv",
+    "match": true,
+    "observed_sha256": "f0289c04b5baee60e209eda4b57510e6cb3c4d2d5c25b42321c0cce9c4ec574a",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/ram_4x64.sv"
+  },
+  {
+    "expected_sha256": "dd1f56cd0b87368c1d95a7bb13189661419e3cd1e0e6f315698ea04bff0e3e69",
+    "file": "ram_8x3.sv",
+    "match": true,
+    "observed_sha256": "dd1f56cd0b87368c1d95a7bb13189661419e3cd1e0e6f315698ea04bff0e3e69",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/ram_8x3.sv"
+  },
+  {
+    "expected_sha256": "cdd3d59d289ea7a3a77ceb26687ccf6d880b76559afd7c97762d17e1de675fe7",
+    "file": "temp_muls_mem_0.sv",
+    "match": false,
+    "observed_sha256": "8d72dd7677b6f5c2e6fe8e861521b4e27137bc061804437beba88863940b8922",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_0.sv"
+  },
+  {
+    "expected_sha256": "68847c7a3c0a87a055ad33ec982d92895f62dda43f699614890cbdd6fc7d8702",
+    "file": "temp_muls_mem_1.sv",
+    "match": false,
+    "observed_sha256": "3af5d9746a67e1a240eb40b161a4ce892a0b00367e030d00c6370bf54839f296",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_1.sv"
+  },
+  {
+    "expected_sha256": "f8ef7c41978147d95006dab00ab477e8331ee9eb5a7dac26a0053329e180eddd",
+    "file": "temp_muls_mem_10.sv",
+    "match": false,
+    "observed_sha256": "3c2a06782f07e9d5613d79f9271b0593d8d9635a69a10bf1ffc3bbcee65cb7ae",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_10.sv"
+  },
+  {
+    "expected_sha256": "5924139fc3456b5ceef953d336f1b811518bd17ce65152806b324c94ccc95687",
+    "file": "temp_muls_mem_11.sv",
+    "match": false,
+    "observed_sha256": "dcd33bc75367377faeadff12240d6ca420cd4e44d145e9481552ae880dbe4c14",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_11.sv"
+  },
+  {
+    "expected_sha256": "ad476c6f11c734940114051d72d69ee017bf61efe4ce77e737f92d3156a4967f",
+    "file": "temp_muls_mem_12.sv",
+    "match": false,
+    "observed_sha256": "fccfd9160b7a0d91ab13dd399aae7f97bf6c8bfea79a15b9438f4e6f55c5e93b",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_12.sv"
+  },
+  {
+    "expected_sha256": "a878b57d5763e8336c8f29513b013bf22a00c7d1ea6a07dc5499da7124fc98ce",
+    "file": "temp_muls_mem_13.sv",
+    "match": false,
+    "observed_sha256": "b12713af4922a314c41d3a2aa81445599c354a3006bcc995dde3a2c90cc6dbd6",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_13.sv"
+  },
+  {
+    "expected_sha256": "8d4102663b5f15de0ce45a3fa77ee6ef6ec03927434cc169e17937c49ec17258",
+    "file": "temp_muls_mem_14.sv",
+    "match": false,
+    "observed_sha256": "499c5f0c537e20cbbe51c2c0c272563d863825b77b98cb1bd4f8fa8852775aa6",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_14.sv"
+  },
+  {
+    "expected_sha256": "7de641ca736ae3b45a7bb18951c4cfa8f83d52b1e4ae4e39958c53f9a8840ec1",
+    "file": "temp_muls_mem_15.sv",
+    "match": false,
+    "observed_sha256": "4d6a2c57ce523a7a0867423e67b10af913079cf0e72c1f5c6d284fb1869fd507",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_15.sv"
+  },
+  {
+    "expected_sha256": "47d9d319efced774338561385371f6418a31425dff971a43497a48e74ebcd575",
+    "file": "temp_muls_mem_2.sv",
+    "match": false,
+    "observed_sha256": "f0a5fa5933384af180ac3919660740d78439db73100e370a6aa8f1ca2fb3233b",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_2.sv"
+  },
+  {
+    "expected_sha256": "cfe2ab672f82e01cb320b9ac65ac0b54c9218db964b0df3a395aad064a69f14e",
+    "file": "temp_muls_mem_3.sv",
+    "match": false,
+    "observed_sha256": "ea077328a033cb43cc53a49403fe1fba2437267e622d8212fe9c244c9fb594de",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_3.sv"
+  },
+  {
+    "expected_sha256": "fc6fb0e27571fb0abf7b1925cac768631578862660df55892e76faa252e6d008",
+    "file": "temp_muls_mem_4.sv",
+    "match": false,
+    "observed_sha256": "7361975dc39efc5983549c5750b179921a6e7c3196befa5f5b09442dc5b76683",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_4.sv"
+  },
+  {
+    "expected_sha256": "364e064210170f8c3932078cb0d5438c520d5082a3ec5942216cb39959a75c8d",
+    "file": "temp_muls_mem_5.sv",
+    "match": false,
+    "observed_sha256": "c0ca5665e0e8839a02bebefa499be99558b76aefa563c5d6e6f2929ce90fb793",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_5.sv"
+  },
+  {
+    "expected_sha256": "9a3cf4119d57dfa1b244c27d6da43f5cf38b0b3f8c7b16435e5b264b7e9ad61e",
+    "file": "temp_muls_mem_6.sv",
+    "match": false,
+    "observed_sha256": "366ece84a307b239cee8ea81d9139c76ea4fa51a0ba4b4872d55e1844baf959b",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_6.sv"
+  },
+  {
+    "expected_sha256": "98e01b59428181ddc0d58de90575befd214a22352b31939e87e77fb2451191e4",
+    "file": "temp_muls_mem_7.sv",
+    "match": false,
+    "observed_sha256": "30ca101b7a58a270a8acd7b1003206786a18a1bbd2ba27f421c7aba5ab239114",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_7.sv"
+  },
+  {
+    "expected_sha256": "976ab84867992a0a1b5c63cfe98b916e2f870c4083ea69199da640f54af4c7bc",
+    "file": "temp_muls_mem_8.sv",
+    "match": false,
+    "observed_sha256": "4598f4b9e42ce6157af0b8b50f9c442cf5dae3f7d6ecd6fcce531eadc44f3aa2",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_8.sv"
+  },
+  {
+    "expected_sha256": "acb6f2ba67d6eaa3f9f07ab144315d15cba6e5cc6ccebb225f7623def09a31c2",
+    "file": "temp_muls_mem_9.sv",
+    "match": false,
+    "observed_sha256": "c10dd4e372c94b2de28f0474bfa49bee253affd3fc63f7e13b6e9e730a079642",
+    "provenance_path": "/lumixed/lumixed-compact-fp32/rtl_sha256/temp_muls_mem_9.sv"
+  },
+  {
+    "expected_sha256": "2748bc1ab7e399f125875c5baee2ed9dbb9aa45a3bb152fa722dd980cfdb43c1",
+    "file": "ActivationAddressCounter.sv",
+    "match": false,
+    "observed_sha256": "607642904fefd0ca6556a9db49cf2104728429b09b68280bf815cefdf0b23ee3",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/ActivationAddressCounter.sv"
+  },
+  {
+    "expected_sha256": "1aeb0e3658507de8a651fe5f4fdea4367e6788d45d6c795054feb33e916121ea",
+    "file": "ChunkInfoModule_A.sv",
+    "match": false,
+    "observed_sha256": "338d52c38cf2f429c4e0288ccc93794ba1986b3f91b22cfd196daec9ce679f38",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/ChunkInfoModule_A.sv"
+  },
+  {
+    "expected_sha256": "7a69c6a786be365ae7b9ea5b5faa2d80fbb087f74c05b2df3cacaada04b489e5",
+    "file": "ChunkInfoModule_D.sv",
+    "match": false,
+    "observed_sha256": "739e45c6c21a2c651507cbe8b1c8ae85701ed02bd306f7b90bffb12999a31014",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/ChunkInfoModule_D.sv"
+  },
+  {
+    "expected_sha256": "4cc5f93641cc93768c41bcc6cb02e8cb03ce1107adb3e095f7a0e204fdf0bc7a",
+    "file": "ChunkSignExtender.sv",
+    "match": false,
+    "observed_sha256": "369cf4da8f34b5182ee89405eb5f852b4710cc6c5b420b2dc35df7cae5706963",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/ChunkSignExtender.sv"
+  },
+  {
+    "expected_sha256": "4919d511d4d102d8191144d6460408c4a2120603b67b69533519bf8df5a02199",
+    "file": "DmaModule.sv",
+    "match": false,
+    "observed_sha256": "19e7b0847829983ea7985c9e0c590df6355b907f82f1c21ef13b89de95210988",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/DmaModule.sv"
+  },
+  {
+    "expected_sha256": "def2f55ddf5822804b8dd4ef003d6e8ffca1c527d18bbe3d2e688c35885f0c0c",
+    "file": "I_MEM_0.sv",
+    "match": false,
+    "observed_sha256": "a7dbfd32524b2fd088561dfd3c890a15ec3f705bb645d46ea259a5cdaced9264",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_0.sv"
+  },
+  {
+    "expected_sha256": "4cba61908d5a2a8d73f5f29e43df0be0ec4559bfe3f8c7b16ae1a053453851b5",
+    "file": "I_MEM_1.sv",
+    "match": false,
+    "observed_sha256": "73d710fd788e1d41397caaca858bba8905dbdfa35f4eb60b8cb6c298a3492a7d",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_1.sv"
+  },
+  {
+    "expected_sha256": "6a85128b37b021d8627e58d0348b0094217b0826d3c124e1264b1b9ca59ee612",
+    "file": "I_MEM_10.sv",
+    "match": false,
+    "observed_sha256": "cddf64a471eaa418b5fa6a2c71c5269d6f54687aea1e1c828792a8bacc5435d6",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_10.sv"
+  },
+  {
+    "expected_sha256": "092f7623406f24ffa1f9a7ca8ce79f8f07e2b69a44b9fe9c8be2b7741109d701",
+    "file": "I_MEM_11.sv",
+    "match": false,
+    "observed_sha256": "e509e210c0dd54f9097e369797715cace4e707cb915254758e361d01b965cbac",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_11.sv"
+  },
+  {
+    "expected_sha256": "6dfbbe091fb718d0d7e5e4f6df28502bf7ef8e906b33457719a8ee7d80f98998",
+    "file": "I_MEM_12.sv",
+    "match": false,
+    "observed_sha256": "8d04deb4c639d2689760f4dc42a12c89003b15b3d920237d68b5bb013247308f",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_12.sv"
+  },
+  {
+    "expected_sha256": "31454aef168b7413846263e3959dc51bb574dd1fa6d1df4dd9cc8b2208f110de",
+    "file": "I_MEM_13.sv",
+    "match": false,
+    "observed_sha256": "99ecdc7dc372c2b2c969ec2b590c406cc4598a84349dbcfcd991cefcc59977f4",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_13.sv"
+  },
+  {
+    "expected_sha256": "0fd3e11354ebc6ced0b639b9193f534ed1ea081a8dc20bdf86da5e42dccc15bd",
+    "file": "I_MEM_14.sv",
+    "match": false,
+    "observed_sha256": "d7f9e06b0cd857537ef40e2c404033adff3bf8946867e0b51e2abcf7a22f511d",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_14.sv"
+  },
+  {
+    "expected_sha256": "1bf8e01684a6db6e6824a827c8ebc6e55e0f64da312f17e7279993241e843e51",
+    "file": "I_MEM_15.sv",
+    "match": false,
+    "observed_sha256": "7a63ac3149b56f373c4dfc63c50c27664343950c4a2cb6b5a7f0d0603d32b845",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_15.sv"
+  },
+  {
+    "expected_sha256": "c5a5bc818ed0cd301af59242ec973f16fe25b30f98b9ac471fb7e743d6ce6d0f",
+    "file": "I_MEM_2.sv",
+    "match": false,
+    "observed_sha256": "a7724e0d9a8c4ff5b771876774e53f7cee1cddd6dff1ef546f50c6f9a85d569b",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_2.sv"
+  },
+  {
+    "expected_sha256": "f2d23b2e073781c8d0ac726c5476d945afe810af1a1c5341cfb4413e18d25a28",
+    "file": "I_MEM_3.sv",
+    "match": false,
+    "observed_sha256": "4c7ffc8b003c3d309d7afb62aaebbf0baf8469420ee7b32b39cda8c12a8607a6",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_3.sv"
+  },
+  {
+    "expected_sha256": "2d7233b0f0105bb9077ab9518945b0982dcf96750abafd3190db1f3ff9dcc353",
+    "file": "I_MEM_4.sv",
+    "match": false,
+    "observed_sha256": "ce22a67dea644423fabe1655e7d8257aceae290d132ce18de08149d496b21af9",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_4.sv"
+  },
+  {
+    "expected_sha256": "3304458a4ae6c39fe3417d36e5a45c3e02084b9f4f8a05785225dde580ea4000",
+    "file": "I_MEM_5.sv",
+    "match": false,
+    "observed_sha256": "d164401f97ccfdf7be2a072fc5af0945206c80798303a78c50e36a369d136c59",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_5.sv"
+  },
+  {
+    "expected_sha256": "3de3f8e91e9913afd7cd8628da83045f0c952047994688810244dd788da0fe32",
+    "file": "I_MEM_6.sv",
+    "match": false,
+    "observed_sha256": "b25447593226e2ce364bad931fcf6cee14002e6bc49b58c2685337a06cc19b8a",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_6.sv"
+  },
+  {
+    "expected_sha256": "6c0f0e355c1ca8204d6100738956edb936e028483bf2010cd811c1e596c87484",
+    "file": "I_MEM_7.sv",
+    "match": false,
+    "observed_sha256": "15f8bb73828c6eee0f1e942c739a923e926b9d0ac784678307d98c32e8d2a3ee",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_7.sv"
+  },
+  {
+    "expected_sha256": "f6d520314dec72ba53eeb3f19ca279cac9ad24150bc546a6258a52b8c6a5b886",
+    "file": "I_MEM_8.sv",
+    "match": false,
+    "observed_sha256": "f8e9261c4b61f9abb7807cda9d5329899c040fb41ccbe18ca9fcd715545b6ee7",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_8.sv"
+  },
+  {
+    "expected_sha256": "d2e6ae0cbfab1a2f9a0f6702f4436740a33e3ff9177fbb9648704b3265b883e8",
+    "file": "I_MEM_9.sv",
+    "match": false,
+    "observed_sha256": "df0717b5eec6e173174be620318d5aa2499991283461f5c64bba88cec90c2704",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/I_MEM_9.sv"
+  },
+  {
+    "expected_sha256": "2aeaafdd0a05bf5611a3b52194bdbabc17b8f345a62aa49c29917fe4446d1b87",
+    "file": "LUMIXEDExample.sv",
+    "match": false,
+    "observed_sha256": "219c98a04f27b36eca1d62b8af66e51aac44df82cba02cfaee9408eb13de28bc",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/LUMIXEDExample.sv"
+  },
+  {
+    "expected_sha256": "46671a40846002380b9128d06923434dfe98eb1cc691ac4a7205985ad237f382",
+    "file": "OutputAccumulator.sv",
+    "match": false,
+    "observed_sha256": "ea8ca530793e4aece6b62922fe0c1068b0e793d64036c6a559c1dd499b41852b",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/OutputAccumulator.sv"
+  },
+  {
+    "expected_sha256": "94b2f57c34a1793a4d8574e8815af9335fce195a01ff667447fba589fbea4f26",
+    "file": "Product_Generator.sv",
+    "match": false,
+    "observed_sha256": "ffcb248d49c194ff957c607fe34bd5104c3be0bb76667264698f98af33ff58c9",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/Product_Generator.sv"
+  },
+  {
+    "expected_sha256": "3cf53c577fb2a2292d4f4b1c31992b13fad28c21a36373e6f8c933ec23a27ad3",
+    "file": "Queue1_RoCCResponse.sv",
+    "match": true,
+    "observed_sha256": "3cf53c577fb2a2292d4f4b1c31992b13fad28c21a36373e6f8c933ec23a27ad3",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/Queue1_RoCCResponse.sv"
+  },
+  {
+    "expected_sha256": "bb098a6eaeb22473431d9be2648d30098d85beea218b77d97ec6a42c99b1a7cc",
+    "file": "Queue2_RoCCCommand.sv",
+    "match": true,
+    "observed_sha256": "bb098a6eaeb22473431d9be2648d30098d85beea218b77d97ec6a42c99b1a7cc",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/Queue2_RoCCCommand.sv"
+  },
+  {
+    "expected_sha256": "ced5ccc7a319a2826871ede84007c280ed0e960c0376b6ccf2b975b8f951490e",
+    "file": "Queue4_UInt64.sv",
+    "match": true,
+    "observed_sha256": "ced5ccc7a319a2826871ede84007c280ed0e960c0376b6ccf2b975b8f951490e",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/Queue4_UInt64.sv"
+  },
+  {
+    "expected_sha256": "aa3086f49abf8bbff83b91a5581ef1fb28e25f68b08b4e3348e78c398db89127",
+    "file": "Queue8_UInt3.sv",
+    "match": true,
+    "observed_sha256": "aa3086f49abf8bbff83b91a5581ef1fb28e25f68b08b4e3348e78c398db89127",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/Queue8_UInt3.sv"
+  },
+  {
+    "expected_sha256": "01001a82faecf3fd82d66bf68e71760112fafc177b5a284b045e8d386e2c96a9",
+    "file": "W_MEM_0_0.sv",
+    "match": false,
+    "observed_sha256": "0c86ecd68bcc9f997177f70ce531dbc27c229f9f4d0193b511ad232016c4267e",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_0_0.sv"
+  },
+  {
+    "expected_sha256": "b7564f1e969667f53176e02519d5722ec8a8d8bf1fabed757d06935547639ae6",
+    "file": "W_MEM_0_1.sv",
+    "match": false,
+    "observed_sha256": "c896aca1f3bb5ac9756c869879090fffd6fab7d5452d3590ebe31cdd718b3e89",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_0_1.sv"
+  },
+  {
+    "expected_sha256": "1445eef1c68c7364a2be4d29a61b55d72bf43f22e9233a4288705570e4c6fc79",
+    "file": "W_MEM_0_2.sv",
+    "match": false,
+    "observed_sha256": "bae68b6f1b685659f8430cdf7efe29796b65f453b52af3fc5817a00431a048bd",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_0_2.sv"
+  },
+  {
+    "expected_sha256": "655c1f650e5589b6ce47b1c0151a97c56d0d060870a2dd66ff2ebee103e8fb0e",
+    "file": "W_MEM_0_3.sv",
+    "match": false,
+    "observed_sha256": "6497e94b4c30eab51f9f9108a75dfe077005bb2c03ef477f8d957c0d93bf2044",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_0_3.sv"
+  },
+  {
+    "expected_sha256": "22a6bedf08f19520105b57d98df70a194611b354dee3e2b8e07314228a1cd691",
+    "file": "W_MEM_0_4.sv",
+    "match": false,
+    "observed_sha256": "e018a7b514dcfa9c78e2b3f932e3903aeee168e23788819f9d3c7a27e9c62953",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_0_4.sv"
+  },
+  {
+    "expected_sha256": "bd517fa484f437e0a1603ef3080c837e2b887e19553b62085f897ad2ee89672a",
+    "file": "W_MEM_0_5.sv",
+    "match": false,
+    "observed_sha256": "8904610165045b770b4f4a32ce60949ebf4c3f0e11554309fa65a89e31548c52",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_0_5.sv"
+  },
+  {
+    "expected_sha256": "63bad68863cdddee42187a4ec4c3a09ae780a8b058e9d9befc95e8518a342677",
+    "file": "W_MEM_0_6.sv",
+    "match": false,
+    "observed_sha256": "ddfd8e9681027524ae217f47c7e4f80d578d23ff6c08354529f965825baaaa52",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_0_6.sv"
+  },
+  {
+    "expected_sha256": "796cd48f5d2350496f2bfea457e2c5a72f1b38a4377e6a1edd89a28e696f3541",
+    "file": "W_MEM_0_7.sv",
+    "match": false,
+    "observed_sha256": "75dad214985ad75807e55cc2125e7951de58dd4bb37c96316ea98497f073b23c",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_0_7.sv"
+  },
+  {
+    "expected_sha256": "22857233fc3ac94e4c6f3a4aecb1cae0b5979bffb32d4718015ad9f4a6fc3390",
+    "file": "W_MEM_1_0.sv",
+    "match": false,
+    "observed_sha256": "547c4b25d262c8593bc27940c5b030e7b3ba2f45f1a663ee90b7a525ddd016a4",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_1_0.sv"
+  },
+  {
+    "expected_sha256": "e71aab0e12e864fd5761c9f02c560bc1edd2047a239f801495ee929b314a9474",
+    "file": "W_MEM_1_1.sv",
+    "match": false,
+    "observed_sha256": "a6386f41cb34bc09af1ac78c7b5d8f7879f14797d8668d51b3f8c87799793011",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_1_1.sv"
+  },
+  {
+    "expected_sha256": "dccf0b5425ee16b7b1543a0f8986faed211aeb8c4a1c179a062263dae220863a",
+    "file": "W_MEM_1_2.sv",
+    "match": false,
+    "observed_sha256": "e5194b7a30af242cec58e857b0515960e086434b403250e2a2178e39ee3d5820",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_1_2.sv"
+  },
+  {
+    "expected_sha256": "18c0b2492a2cd674c32c218be367431a2a889f44bd1d0c7e688a4b18c0807729",
+    "file": "W_MEM_1_3.sv",
+    "match": false,
+    "observed_sha256": "9715f9e0ac3bc9b84ffcb7768f0da16e37da6dcabde6d5ca4ee15dc9cdcbe431",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_1_3.sv"
+  },
+  {
+    "expected_sha256": "b765c32979076fa3a3e512889a9ff50022bb3fd0eb08c5139582236af6d07b24",
+    "file": "W_MEM_1_4.sv",
+    "match": false,
+    "observed_sha256": "fc53a97aeb45ea08e0da1841d085f32189bc06abb474846696442b2881cafc76",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_1_4.sv"
+  },
+  {
+    "expected_sha256": "19e0520db2aa4d667db835579083adbfff4b1b92c90508617d51cbcd38361f34",
+    "file": "W_MEM_1_5.sv",
+    "match": false,
+    "observed_sha256": "05f3874e81db8f54a000ec09958349196abc1ee6b14fe6faf387cb82f4807c7d",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_1_5.sv"
+  },
+  {
+    "expected_sha256": "11c9be44286af64afb43637c2da45df3a6bd188d34033a5e308a16a76646df48",
+    "file": "W_MEM_1_6.sv",
+    "match": false,
+    "observed_sha256": "0b6b9b6896c235baa8cf9627c4239054be5859c060507a6e41d72488f3313cae",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_1_6.sv"
+  },
+  {
+    "expected_sha256": "0c6d8339487981954fc00c6ddd8782478ce5af8daf4f5bca7b266894d4ccd0a1",
+    "file": "W_MEM_1_7.sv",
+    "match": false,
+    "observed_sha256": "37e8c1e3563dd5796e417b38d4df9794398ee7af3e3908a648b520727180d9d6",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/W_MEM_1_7.sv"
+  },
+  {
+    "expected_sha256": "d9e9cdb3b02309a288645e1f2b0e70a1eff4f50aab4f12ed649c8e16f80b5509",
+    "file": "chipyard.harness.TestHarness.BenchmarkConfig.top.mems.v",
+    "match": true,
+    "observed_sha256": "d9e9cdb3b02309a288645e1f2b0e70a1eff4f50aab4f12ed649c8e16f80b5509",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/chipyard.harness.TestHarness.BenchmarkConfig.top.mems.v"
+  },
+  {
+    "expected_sha256": "be8d2c08b79cf096e0fccd08c869aa878c283f5c8269212d5c7a972b446ca211",
+    "file": "mem.sv",
+    "match": true,
+    "observed_sha256": "be8d2c08b79cf096e0fccd08c869aa878c283f5c8269212d5c7a972b446ca211",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/mem.sv"
+  },
+  {
+    "expected_sha256": "872354fdadc72be1f16adf613c354493e17f5b2728cde2065ac87e2f77109451",
+    "file": "memories_0_0.sv",
+    "match": false,
+    "observed_sha256": "47835d7a3942bc01e9c2492cf46e4d8e4e9e0f4e98b626a0142c1df204c5a1f9",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/memories_0_0.sv"
+  },
+  {
+    "expected_sha256": "59b39de3ef887bb5b6550f288beca364841d8e45a662a5d9ba332e95505a50cc",
+    "file": "memories_0_1.sv",
+    "match": false,
+    "observed_sha256": "a3afe615fc2f3fbefc7d709e0eb3b454d6b9829b61210a3b8ae5fb04d93e856b",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/memories_0_1.sv"
+  },
+  {
+    "expected_sha256": "7bcff50d5f2b9caa6ee07c563cca014e1f056eb0884e902b9010fa3c0203c172",
+    "file": "memories_1_0.sv",
+    "match": false,
+    "observed_sha256": "b981e2cc5d86f3e5ca9fb5e8730149e9da13689077a110a8f0d2657b19b438d6",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/memories_1_0.sv"
+  },
+  {
+    "expected_sha256": "632329e3f281b9569c98e831cef9213b8354bdd3b570fa38f57ac57d3bfdf828",
+    "file": "memories_1_1.sv",
+    "match": false,
+    "observed_sha256": "039e8160996d01526bdf27e575d4e334ec94c3bc194dbd2d14215d725b8a79a8",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/memories_1_1.sv"
+  },
+  {
+    "expected_sha256": "384faddeb3d4551904056f5a778c3c59f72e82bfccfb8caba8ec5108cf4f21ba",
+    "file": "ram_2x265.sv",
+    "match": true,
+    "observed_sha256": "384faddeb3d4551904056f5a778c3c59f72e82bfccfb8caba8ec5108cf4f21ba",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/ram_2x265.sv"
+  },
+  {
+    "expected_sha256": "f0289c04b5baee60e209eda4b57510e6cb3c4d2d5c25b42321c0cce9c4ec574a",
+    "file": "ram_4x64.sv",
+    "match": true,
+    "observed_sha256": "f0289c04b5baee60e209eda4b57510e6cb3c4d2d5c25b42321c0cce9c4ec574a",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/ram_4x64.sv"
+  },
+  {
+    "expected_sha256": "dd1f56cd0b87368c1d95a7bb13189661419e3cd1e0e6f315698ea04bff0e3e69",
+    "file": "ram_8x3.sv",
+    "match": true,
+    "observed_sha256": "dd1f56cd0b87368c1d95a7bb13189661419e3cd1e0e6f315698ea04bff0e3e69",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/ram_8x3.sv"
+  },
+  {
+    "expected_sha256": "52894efc79d24bfe9bb48205bb09c0f0d1321cb6c9429d2cdaa630e945e5d003",
+    "file": "temp_muls_mem_0.sv",
+    "match": false,
+    "observed_sha256": "8d72dd7677b6f5c2e6fe8e861521b4e27137bc061804437beba88863940b8922",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_0.sv"
+  },
+  {
+    "expected_sha256": "5fa7d81b178ce24baa9132927ede97782b920cbcbcf0c9eec908340b116bd421",
+    "file": "temp_muls_mem_1.sv",
+    "match": false,
+    "observed_sha256": "3af5d9746a67e1a240eb40b161a4ce892a0b00367e030d00c6370bf54839f296",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_1.sv"
+  },
+  {
+    "expected_sha256": "5002a5dbf3260a0fc96c9d335ef39b6db0a16bb69a737d4bfbbd505f0b9af3eb",
+    "file": "temp_muls_mem_10.sv",
+    "match": false,
+    "observed_sha256": "3c2a06782f07e9d5613d79f9271b0593d8d9635a69a10bf1ffc3bbcee65cb7ae",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_10.sv"
+  },
+  {
+    "expected_sha256": "e19737843ee3cffe75c846b8d3ac19f06c8871a0385afa3c611ff48526ccde03",
+    "file": "temp_muls_mem_11.sv",
+    "match": false,
+    "observed_sha256": "dcd33bc75367377faeadff12240d6ca420cd4e44d145e9481552ae880dbe4c14",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_11.sv"
+  },
+  {
+    "expected_sha256": "460e8229a8b02493d03cb7eadd31007ef5ce179718c1f79e65659b224d2539df",
+    "file": "temp_muls_mem_12.sv",
+    "match": false,
+    "observed_sha256": "fccfd9160b7a0d91ab13dd399aae7f97bf6c8bfea79a15b9438f4e6f55c5e93b",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_12.sv"
+  },
+  {
+    "expected_sha256": "c32d0376a1a0ce74c4f74fde17e368d5c017297cc8d6bda399636fc16bc6d619",
+    "file": "temp_muls_mem_13.sv",
+    "match": false,
+    "observed_sha256": "b12713af4922a314c41d3a2aa81445599c354a3006bcc995dde3a2c90cc6dbd6",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_13.sv"
+  },
+  {
+    "expected_sha256": "aad806e402c46bb614a54e25fee6a4b46e56ea11933eef2075cbd754902aecc9",
+    "file": "temp_muls_mem_14.sv",
+    "match": false,
+    "observed_sha256": "499c5f0c537e20cbbe51c2c0c272563d863825b77b98cb1bd4f8fa8852775aa6",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_14.sv"
+  },
+  {
+    "expected_sha256": "335444abef6218b3f800ed5e708441bcfeae9bbeb82aaffb6f74af23d7045122",
+    "file": "temp_muls_mem_15.sv",
+    "match": false,
+    "observed_sha256": "4d6a2c57ce523a7a0867423e67b10af913079cf0e72c1f5c6d284fb1869fd507",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_15.sv"
+  },
+  {
+    "expected_sha256": "7e6502b7666dde88b7b418d6ae83ac1df1fdc5d880496e794fe92fe318ec89d4",
+    "file": "temp_muls_mem_2.sv",
+    "match": false,
+    "observed_sha256": "f0a5fa5933384af180ac3919660740d78439db73100e370a6aa8f1ca2fb3233b",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_2.sv"
+  },
+  {
+    "expected_sha256": "cf926d0fd37f2e7eefce873990aec6a012f1b59cfddbc50eb3d6f8e969b94f18",
+    "file": "temp_muls_mem_3.sv",
+    "match": false,
+    "observed_sha256": "ea077328a033cb43cc53a49403fe1fba2437267e622d8212fe9c244c9fb594de",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_3.sv"
+  },
+  {
+    "expected_sha256": "2a83e8185c05db5b41936a870449cfe0b04c88aa66350c93412e9b5a8e70ed22",
+    "file": "temp_muls_mem_4.sv",
+    "match": false,
+    "observed_sha256": "7361975dc39efc5983549c5750b179921a6e7c3196befa5f5b09442dc5b76683",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_4.sv"
+  },
+  {
+    "expected_sha256": "32a8c03af43b0093e36aefc135a55673c6798f41c446d7025968c38b6b0bf9bc",
+    "file": "temp_muls_mem_5.sv",
+    "match": false,
+    "observed_sha256": "c0ca5665e0e8839a02bebefa499be99558b76aefa563c5d6e6f2929ce90fb793",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_5.sv"
+  },
+  {
+    "expected_sha256": "47d6beb61811dd0222eb287a9e90eff56c335d74a7ac4e73f6f4f50dd128728e",
+    "file": "temp_muls_mem_6.sv",
+    "match": false,
+    "observed_sha256": "366ece84a307b239cee8ea81d9139c76ea4fa51a0ba4b4872d55e1844baf959b",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_6.sv"
+  },
+  {
+    "expected_sha256": "9221a9d788ca167e9c7148d4e6d977fd70bc41572eeaf3b85cd05326252e069d",
+    "file": "temp_muls_mem_7.sv",
+    "match": false,
+    "observed_sha256": "30ca101b7a58a270a8acd7b1003206786a18a1bbd2ba27f421c7aba5ab239114",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_7.sv"
+  },
+  {
+    "expected_sha256": "71d9e7e445c4ed8fb1868a3ce12add01f8cdbb73186a8bcbd7a906398db42252",
+    "file": "temp_muls_mem_8.sv",
+    "match": false,
+    "observed_sha256": "4598f4b9e42ce6157af0b8b50f9c442cf5dae3f7d6ecd6fcce531eadc44f3aa2",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_8.sv"
+  },
+  {
+    "expected_sha256": "86f644420b8287d3726dbdfad8688340fd994598629823b64775b99f1370de82",
+    "file": "temp_muls_mem_9.sv",
+    "match": false,
+    "observed_sha256": "c10dd4e372c94b2de28f0474bfa49bee253affd3fc63f7e13b6e9e730a079642",
+    "provenance_path": "/lumixed/lumixed-compact-int/rtl_sha256/temp_muls_mem_9.sv"
+  },
+  {
+    "expected_sha256": "9ca7c19fc506454ecf0ae8aa88ff52f241dd2fd6b7d79f935f6a1f65f9db8892",
+    "file": "ActivationAddressCounter.sv",
+    "match": false,
+    "observed_sha256": "607642904fefd0ca6556a9db49cf2104728429b09b68280bf815cefdf0b23ee3",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/ActivationAddressCounter.sv"
+  },
+  {
+    "expected_sha256": "1a98460ac30aef7ad579c66fb3d093434e978d70cea23acb09317b620ac52b13",
+    "file": "ChunkInfoModule_A.sv",
+    "match": false,
+    "observed_sha256": "338d52c38cf2f429c4e0288ccc93794ba1986b3f91b22cfd196daec9ce679f38",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/ChunkInfoModule_A.sv"
+  },
+  {
+    "expected_sha256": "33a9d00a5b2e9f80cda021123d4f2b7ded69799ff43a7833351ca20d5b61a497",
+    "file": "ChunkInfoModule_D.sv",
+    "match": false,
+    "observed_sha256": "739e45c6c21a2c651507cbe8b1c8ae85701ed02bd306f7b90bffb12999a31014",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/ChunkInfoModule_D.sv"
+  },
+  {
+    "expected_sha256": "4cc5f93641cc93768c41bcc6cb02e8cb03ce1107adb3e095f7a0e204fdf0bc7a",
+    "file": "ChunkSignExtender.sv",
+    "match": false,
+    "observed_sha256": "369cf4da8f34b5182ee89405eb5f852b4710cc6c5b420b2dc35df7cae5706963",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/ChunkSignExtender.sv"
+  },
+  {
+    "expected_sha256": "4919d511d4d102d8191144d6460408c4a2120603b67b69533519bf8df5a02199",
+    "file": "DmaModule.sv",
+    "match": false,
+    "observed_sha256": "19e7b0847829983ea7985c9e0c590df6355b907f82f1c21ef13b89de95210988",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/DmaModule.sv"
+  },
+  {
+    "expected_sha256": "4b442cad888d8b9ad84f5549c8df85d56c53467eae635fed16048f75a8726f5e",
+    "file": "I_MEM_0.sv",
+    "match": false,
+    "observed_sha256": "a7dbfd32524b2fd088561dfd3c890a15ec3f705bb645d46ea259a5cdaced9264",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_0.sv"
+  },
+  {
+    "expected_sha256": "19a32bc544e595dca8069a8f2e62825b05d19a2142b61b40005c741b037451df",
+    "file": "I_MEM_1.sv",
+    "match": false,
+    "observed_sha256": "73d710fd788e1d41397caaca858bba8905dbdfa35f4eb60b8cb6c298a3492a7d",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_1.sv"
+  },
+  {
+    "expected_sha256": "122464400b75b5140641cf9a5d91348bd36cdb049666ca069765b6f37d47ba6f",
+    "file": "I_MEM_10.sv",
+    "match": false,
+    "observed_sha256": "cddf64a471eaa418b5fa6a2c71c5269d6f54687aea1e1c828792a8bacc5435d6",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_10.sv"
+  },
+  {
+    "expected_sha256": "07f04e8d3c014c185a1bd3eed1b4b5fc577c7b8b2a8f10bc1994a715cd8b23a0",
+    "file": "I_MEM_11.sv",
+    "match": false,
+    "observed_sha256": "e509e210c0dd54f9097e369797715cace4e707cb915254758e361d01b965cbac",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_11.sv"
+  },
+  {
+    "expected_sha256": "cc98f72d5b0766a11e66c8934484ffcc70f0d19da466c1c0cd90df9462e4665f",
+    "file": "I_MEM_12.sv",
+    "match": false,
+    "observed_sha256": "8d04deb4c639d2689760f4dc42a12c89003b15b3d920237d68b5bb013247308f",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_12.sv"
+  },
+  {
+    "expected_sha256": "3e1200f1cc8ee5e2a3809dbfdf23e0cc0f87f1ac20cc5c7e28f55640ff851b90",
+    "file": "I_MEM_13.sv",
+    "match": false,
+    "observed_sha256": "99ecdc7dc372c2b2c969ec2b590c406cc4598a84349dbcfcd991cefcc59977f4",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_13.sv"
+  },
+  {
+    "expected_sha256": "e18379fbba93f5f121660f3697ab44ec3c44d2322df8ee19964daf73f4be287e",
+    "file": "I_MEM_14.sv",
+    "match": false,
+    "observed_sha256": "d7f9e06b0cd857537ef40e2c404033adff3bf8946867e0b51e2abcf7a22f511d",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_14.sv"
+  },
+  {
+    "expected_sha256": "9e183d8589416f05582bc642613d68f0de494cbbd175eb1620ba921dbddf2083",
+    "file": "I_MEM_15.sv",
+    "match": false,
+    "observed_sha256": "7a63ac3149b56f373c4dfc63c50c27664343950c4a2cb6b5a7f0d0603d32b845",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_15.sv"
+  },
+  {
+    "expected_sha256": "7053a2fe53d4326ecef54e6f1034a0e0b35ad8393c4023d251cbaa80f2f4cc7b",
+    "file": "I_MEM_2.sv",
+    "match": false,
+    "observed_sha256": "a7724e0d9a8c4ff5b771876774e53f7cee1cddd6dff1ef546f50c6f9a85d569b",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_2.sv"
+  },
+  {
+    "expected_sha256": "d8ef0c1e9eb1523b3a7e150db885153b6300f965a000db2e961e4f0f9ffc7ae2",
+    "file": "I_MEM_3.sv",
+    "match": false,
+    "observed_sha256": "4c7ffc8b003c3d309d7afb62aaebbf0baf8469420ee7b32b39cda8c12a8607a6",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_3.sv"
+  },
+  {
+    "expected_sha256": "6e91ed0d683a043beb16810c3d32981ab376cc39a79e1cf29ee0a2204fbb5b60",
+    "file": "I_MEM_4.sv",
+    "match": false,
+    "observed_sha256": "ce22a67dea644423fabe1655e7d8257aceae290d132ce18de08149d496b21af9",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_4.sv"
+  },
+  {
+    "expected_sha256": "cbf2b5026792439643271a8cfcd3ba9c197ef3eb399b4fa1199d570ef444749b",
+    "file": "I_MEM_5.sv",
+    "match": false,
+    "observed_sha256": "d164401f97ccfdf7be2a072fc5af0945206c80798303a78c50e36a369d136c59",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_5.sv"
+  },
+  {
+    "expected_sha256": "c9a51980e96feeec0e6b7086e0909b35122a445db8e39b8b470da1c0d017beb5",
+    "file": "I_MEM_6.sv",
+    "match": false,
+    "observed_sha256": "b25447593226e2ce364bad931fcf6cee14002e6bc49b58c2685337a06cc19b8a",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_6.sv"
+  },
+  {
+    "expected_sha256": "013f298a40e700bc2b5acb452092d4742a46e5613b7fa56257b479829d05e594",
+    "file": "I_MEM_7.sv",
+    "match": false,
+    "observed_sha256": "15f8bb73828c6eee0f1e942c739a923e926b9d0ac784678307d98c32e8d2a3ee",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_7.sv"
+  },
+  {
+    "expected_sha256": "af8863cf65ac8974bcf245737c4ab139a583913edaf5c7d1d7224028dad04c4e",
+    "file": "I_MEM_8.sv",
+    "match": false,
+    "observed_sha256": "f8e9261c4b61f9abb7807cda9d5329899c040fb41ccbe18ca9fcd715545b6ee7",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_8.sv"
+  },
+  {
+    "expected_sha256": "125ec9ad672a7442fb45ccd62bcd448898a6acf7fc420d9ddbc363df6bedebb9",
+    "file": "I_MEM_9.sv",
+    "match": false,
+    "observed_sha256": "df0717b5eec6e173174be620318d5aa2499991283461f5c64bba88cec90c2704",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/I_MEM_9.sv"
+  },
+  {
+    "expected_sha256": "4dcabbb160382dcda04616c08db66435ddaa44d8f1fa549ab67246e7c9574970",
+    "file": "LUMIXEDExample.sv",
+    "match": false,
+    "observed_sha256": "219c98a04f27b36eca1d62b8af66e51aac44df82cba02cfaee9408eb13de28bc",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/LUMIXEDExample.sv"
+  },
+  {
+    "expected_sha256": "f9b0ef4277966753876eb824732365500f992e45d3e8918d3b750193ee917a51",
+    "file": "OutputAccumulator.sv",
+    "match": false,
+    "observed_sha256": "ea8ca530793e4aece6b62922fe0c1068b0e793d64036c6a559c1dd499b41852b",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/OutputAccumulator.sv"
+  },
+  {
+    "expected_sha256": "c7a79ad518e3178ae5ff14a53efa32bbd6656b9614a871a5c1717bfe25245dc5",
+    "file": "Product_Generator.sv",
+    "match": false,
+    "observed_sha256": "ffcb248d49c194ff957c607fe34bd5104c3be0bb76667264698f98af33ff58c9",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/Product_Generator.sv"
+  },
+  {
+    "expected_sha256": "3cf53c577fb2a2292d4f4b1c31992b13fad28c21a36373e6f8c933ec23a27ad3",
+    "file": "Queue1_RoCCResponse.sv",
+    "match": true,
+    "observed_sha256": "3cf53c577fb2a2292d4f4b1c31992b13fad28c21a36373e6f8c933ec23a27ad3",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/Queue1_RoCCResponse.sv"
+  },
+  {
+    "expected_sha256": "bb098a6eaeb22473431d9be2648d30098d85beea218b77d97ec6a42c99b1a7cc",
+    "file": "Queue2_RoCCCommand.sv",
+    "match": true,
+    "observed_sha256": "bb098a6eaeb22473431d9be2648d30098d85beea218b77d97ec6a42c99b1a7cc",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/Queue2_RoCCCommand.sv"
+  },
+  {
+    "expected_sha256": "ced5ccc7a319a2826871ede84007c280ed0e960c0376b6ccf2b975b8f951490e",
+    "file": "Queue4_UInt64.sv",
+    "match": true,
+    "observed_sha256": "ced5ccc7a319a2826871ede84007c280ed0e960c0376b6ccf2b975b8f951490e",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/Queue4_UInt64.sv"
+  },
+  {
+    "expected_sha256": "aa3086f49abf8bbff83b91a5581ef1fb28e25f68b08b4e3348e78c398db89127",
+    "file": "Queue8_UInt3.sv",
+    "match": true,
+    "observed_sha256": "aa3086f49abf8bbff83b91a5581ef1fb28e25f68b08b4e3348e78c398db89127",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/Queue8_UInt3.sv"
+  },
+  {
+    "expected_sha256": "53469b1ea812be293f522337738f7ef32c3483992114488965fa1e53a0cd619c",
+    "file": "W_MEM_0_0.sv",
+    "match": false,
+    "observed_sha256": "0c86ecd68bcc9f997177f70ce531dbc27c229f9f4d0193b511ad232016c4267e",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_0_0.sv"
+  },
+  {
+    "expected_sha256": "67354a5d21b7c0e508454a42568829166452322e564506bc49248dd88fa6ae46",
+    "file": "W_MEM_0_1.sv",
+    "match": false,
+    "observed_sha256": "c896aca1f3bb5ac9756c869879090fffd6fab7d5452d3590ebe31cdd718b3e89",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_0_1.sv"
+  },
+  {
+    "expected_sha256": "500364a042b11431e62457fd97bdab40c7b423b15d8702553ccf4bb25d99a372",
+    "file": "W_MEM_0_2.sv",
+    "match": false,
+    "observed_sha256": "bae68b6f1b685659f8430cdf7efe29796b65f453b52af3fc5817a00431a048bd",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_0_2.sv"
+  },
+  {
+    "expected_sha256": "01e5ba5813a057a0aac6ddefb741b4b3726be9e09704908d9e678741ba5ea097",
+    "file": "W_MEM_0_3.sv",
+    "match": false,
+    "observed_sha256": "6497e94b4c30eab51f9f9108a75dfe077005bb2c03ef477f8d957c0d93bf2044",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_0_3.sv"
+  },
+  {
+    "expected_sha256": "98c9c8b137176c16773709e908daf48b66abebfecc40e11c4272c9da37ce426f",
+    "file": "W_MEM_0_4.sv",
+    "match": false,
+    "observed_sha256": "e018a7b514dcfa9c78e2b3f932e3903aeee168e23788819f9d3c7a27e9c62953",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_0_4.sv"
+  },
+  {
+    "expected_sha256": "31c675f5a6bb9ce99ebd313c27af8975cbf06df77cae885ae1b90465d3ef44f3",
+    "file": "W_MEM_0_5.sv",
+    "match": false,
+    "observed_sha256": "8904610165045b770b4f4a32ce60949ebf4c3f0e11554309fa65a89e31548c52",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_0_5.sv"
+  },
+  {
+    "expected_sha256": "2449f22007163983ff91598818b18b37ad49a39437bf54a9335ea60874971764",
+    "file": "W_MEM_0_6.sv",
+    "match": false,
+    "observed_sha256": "ddfd8e9681027524ae217f47c7e4f80d578d23ff6c08354529f965825baaaa52",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_0_6.sv"
+  },
+  {
+    "expected_sha256": "678bfaeed5b0462316c7df87ad06ee8241d5216c2d4701f577d6a27d3d7c4621",
+    "file": "W_MEM_0_7.sv",
+    "match": false,
+    "observed_sha256": "75dad214985ad75807e55cc2125e7951de58dd4bb37c96316ea98497f073b23c",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_0_7.sv"
+  },
+  {
+    "expected_sha256": "6ac47a2bfbffb0211b1d0a37557c4bbc2f92a8a0c7fd9704dc8e6d5f2e3f9b65",
+    "file": "W_MEM_1_0.sv",
+    "match": false,
+    "observed_sha256": "547c4b25d262c8593bc27940c5b030e7b3ba2f45f1a663ee90b7a525ddd016a4",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_1_0.sv"
+  },
+  {
+    "expected_sha256": "0f63001bfbeaeca9345a1d1f8dcd53a161a02bc02f0eb3a1b04e368011d2b332",
+    "file": "W_MEM_1_1.sv",
+    "match": false,
+    "observed_sha256": "a6386f41cb34bc09af1ac78c7b5d8f7879f14797d8668d51b3f8c87799793011",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_1_1.sv"
+  },
+  {
+    "expected_sha256": "36ab7cbd9a903115d493eafc2cc3e4b4e7dfa13f5bf2fbfee7553b98e3ee0fbc",
+    "file": "W_MEM_1_2.sv",
+    "match": false,
+    "observed_sha256": "e5194b7a30af242cec58e857b0515960e086434b403250e2a2178e39ee3d5820",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_1_2.sv"
+  },
+  {
+    "expected_sha256": "da5fcd183d9dc396d5a6540905333a7b237d8ec2e80556a85a62bce3792b2b27",
+    "file": "W_MEM_1_3.sv",
+    "match": false,
+    "observed_sha256": "9715f9e0ac3bc9b84ffcb7768f0da16e37da6dcabde6d5ca4ee15dc9cdcbe431",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_1_3.sv"
+  },
+  {
+    "expected_sha256": "e2d099ffbbbc215ee06511eb5d1081b3b736df89d3edcda94b69e082a0bb1197",
+    "file": "W_MEM_1_4.sv",
+    "match": false,
+    "observed_sha256": "fc53a97aeb45ea08e0da1841d085f32189bc06abb474846696442b2881cafc76",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_1_4.sv"
+  },
+  {
+    "expected_sha256": "0323d79e5f2c3b2eaeb0b8d45e9cb8368da5e050853210225b34dc69de486fd9",
+    "file": "W_MEM_1_5.sv",
+    "match": false,
+    "observed_sha256": "05f3874e81db8f54a000ec09958349196abc1ee6b14fe6faf387cb82f4807c7d",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_1_5.sv"
+  },
+  {
+    "expected_sha256": "d23a7b8d967b0a77272036c6b048cbeed2d22b9444190a7018310c41b036fb93",
+    "file": "W_MEM_1_6.sv",
+    "match": false,
+    "observed_sha256": "0b6b9b6896c235baa8cf9627c4239054be5859c060507a6e41d72488f3313cae",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_1_6.sv"
+  },
+  {
+    "expected_sha256": "856142149d65a5140214a0b615c90d15d9b6ec6c24b03a21e5cc371474b173f2",
+    "file": "W_MEM_1_7.sv",
+    "match": false,
+    "observed_sha256": "37e8c1e3563dd5796e417b38d4df9794398ee7af3e3908a648b520727180d9d6",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/W_MEM_1_7.sv"
+  },
+  {
+    "expected_sha256": "91cbe70384c9dcd8bf79a5db851cd82cf72b2e8cba1e238b2ecad374049c267b",
+    "file": "chipyard.harness.TestHarness.BenchmarkConfig.top.mems.v",
+    "match": false,
+    "observed_sha256": "d9e9cdb3b02309a288645e1f2b0e70a1eff4f50aab4f12ed649c8e16f80b5509",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/chipyard.harness.TestHarness.BenchmarkConfig.top.mems.v"
+  },
+  {
+    "expected_sha256": "be8d2c08b79cf096e0fccd08c869aa878c283f5c8269212d5c7a972b446ca211",
+    "file": "mem.sv",
+    "match": true,
+    "observed_sha256": "be8d2c08b79cf096e0fccd08c869aa878c283f5c8269212d5c7a972b446ca211",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/mem.sv"
+  },
+  {
+    "expected_sha256": "872354fdadc72be1f16adf613c354493e17f5b2728cde2065ac87e2f77109451",
+    "file": "memories_0_0.sv",
+    "match": false,
+    "observed_sha256": "47835d7a3942bc01e9c2492cf46e4d8e4e9e0f4e98b626a0142c1df204c5a1f9",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/memories_0_0.sv"
+  },
+  {
+    "expected_sha256": "59b39de3ef887bb5b6550f288beca364841d8e45a662a5d9ba332e95505a50cc",
+    "file": "memories_0_1.sv",
+    "match": false,
+    "observed_sha256": "a3afe615fc2f3fbefc7d709e0eb3b454d6b9829b61210a3b8ae5fb04d93e856b",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/memories_0_1.sv"
+  },
+  {
+    "expected_sha256": "7bcff50d5f2b9caa6ee07c563cca014e1f056eb0884e902b9010fa3c0203c172",
+    "file": "memories_1_0.sv",
+    "match": false,
+    "observed_sha256": "b981e2cc5d86f3e5ca9fb5e8730149e9da13689077a110a8f0d2657b19b438d6",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/memories_1_0.sv"
+  },
+  {
+    "expected_sha256": "632329e3f281b9569c98e831cef9213b8354bdd3b570fa38f57ac57d3bfdf828",
+    "file": "memories_1_1.sv",
+    "match": false,
+    "observed_sha256": "039e8160996d01526bdf27e575d4e334ec94c3bc194dbd2d14215d725b8a79a8",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/memories_1_1.sv"
+  },
+  {
+    "expected_sha256": "384faddeb3d4551904056f5a778c3c59f72e82bfccfb8caba8ec5108cf4f21ba",
+    "file": "ram_2x265.sv",
+    "match": true,
+    "observed_sha256": "384faddeb3d4551904056f5a778c3c59f72e82bfccfb8caba8ec5108cf4f21ba",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/ram_2x265.sv"
+  },
+  {
+    "expected_sha256": "f0289c04b5baee60e209eda4b57510e6cb3c4d2d5c25b42321c0cce9c4ec574a",
+    "file": "ram_4x64.sv",
+    "match": true,
+    "observed_sha256": "f0289c04b5baee60e209eda4b57510e6cb3c4d2d5c25b42321c0cce9c4ec574a",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/ram_4x64.sv"
+  },
+  {
+    "expected_sha256": "dd1f56cd0b87368c1d95a7bb13189661419e3cd1e0e6f315698ea04bff0e3e69",
+    "file": "ram_8x3.sv",
+    "match": true,
+    "observed_sha256": "dd1f56cd0b87368c1d95a7bb13189661419e3cd1e0e6f315698ea04bff0e3e69",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/ram_8x3.sv"
+  },
+  {
+    "expected_sha256": "15c8ab79d557624419b4ca5b885104a1220962559cc4a62360ce70543a70c27c",
+    "file": "temp_muls_mem_0.sv",
+    "match": false,
+    "observed_sha256": "8d72dd7677b6f5c2e6fe8e861521b4e27137bc061804437beba88863940b8922",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_0.sv"
+  },
+  {
+    "expected_sha256": "da04940f077b2d22e3a23d97621b500c8f495ce1b8f4f8932e92df4744aee446",
+    "file": "temp_muls_mem_1.sv",
+    "match": false,
+    "observed_sha256": "3af5d9746a67e1a240eb40b161a4ce892a0b00367e030d00c6370bf54839f296",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_1.sv"
+  },
+  {
+    "expected_sha256": "73b048b4d07e7f5cf68ebfa72770e91e0ac0671a336cca17af32e640418a99b5",
+    "file": "temp_muls_mem_10.sv",
+    "match": false,
+    "observed_sha256": "3c2a06782f07e9d5613d79f9271b0593d8d9635a69a10bf1ffc3bbcee65cb7ae",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_10.sv"
+  },
+  {
+    "expected_sha256": "bd298afccd2b3640095210b2561d72729aa485c77bfb9c1cddf8b55fec5661de",
+    "file": "temp_muls_mem_11.sv",
+    "match": false,
+    "observed_sha256": "dcd33bc75367377faeadff12240d6ca420cd4e44d145e9481552ae880dbe4c14",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_11.sv"
+  },
+  {
+    "expected_sha256": "1c435f18c4b1ce9c3721a12c2d7eca226a257473d0c0ba2cc77de8bd579895ee",
+    "file": "temp_muls_mem_12.sv",
+    "match": false,
+    "observed_sha256": "fccfd9160b7a0d91ab13dd399aae7f97bf6c8bfea79a15b9438f4e6f55c5e93b",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_12.sv"
+  },
+  {
+    "expected_sha256": "4f1241313cf05be0aec62d4c64a97b1b08f4e89493a0b4b80dafa92cdb22cfb1",
+    "file": "temp_muls_mem_13.sv",
+    "match": false,
+    "observed_sha256": "b12713af4922a314c41d3a2aa81445599c354a3006bcc995dde3a2c90cc6dbd6",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_13.sv"
+  },
+  {
+    "expected_sha256": "f6e72692cd0c8b8979188976273ecf4c1be37caf3fb49933d35dc9c0ecd1749b",
+    "file": "temp_muls_mem_14.sv",
+    "match": false,
+    "observed_sha256": "499c5f0c537e20cbbe51c2c0c272563d863825b77b98cb1bd4f8fa8852775aa6",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_14.sv"
+  },
+  {
+    "expected_sha256": "f226631eb147dc17837388c3e0aabd4f41da3378dc8007e613a8f7ebd78aa1ab",
+    "file": "temp_muls_mem_15.sv",
+    "match": false,
+    "observed_sha256": "4d6a2c57ce523a7a0867423e67b10af913079cf0e72c1f5c6d284fb1869fd507",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_15.sv"
+  },
+  {
+    "expected_sha256": "d6497655cc3477fcddcc6fbc323dbd91460cdd6247928f0088b4cdacb5522cfc",
+    "file": "temp_muls_mem_2.sv",
+    "match": false,
+    "observed_sha256": "f0a5fa5933384af180ac3919660740d78439db73100e370a6aa8f1ca2fb3233b",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_2.sv"
+  },
+  {
+    "expected_sha256": "85a05f358a5b8e335d7825ac4563002c1021b3a0acbb64801adaa50712b6fc02",
+    "file": "temp_muls_mem_3.sv",
+    "match": false,
+    "observed_sha256": "ea077328a033cb43cc53a49403fe1fba2437267e622d8212fe9c244c9fb594de",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_3.sv"
+  },
+  {
+    "expected_sha256": "edc2fbfce544c2f0d7ac87f3d8557d80c27eb79ee55abc9ce1eb0f5b63da5bb5",
+    "file": "temp_muls_mem_4.sv",
+    "match": false,
+    "observed_sha256": "7361975dc39efc5983549c5750b179921a6e7c3196befa5f5b09442dc5b76683",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_4.sv"
+  },
+  {
+    "expected_sha256": "7897fa4eb94b884950d720d1b0c383583769841c1eeab596e49dd051b68206e9",
+    "file": "temp_muls_mem_5.sv",
+    "match": false,
+    "observed_sha256": "c0ca5665e0e8839a02bebefa499be99558b76aefa563c5d6e6f2929ce90fb793",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_5.sv"
+  },
+  {
+    "expected_sha256": "186183dc6f5b471e9f6d23e71da7c32035b1ac81c4988aa695e57468f1dc8b2f",
+    "file": "temp_muls_mem_6.sv",
+    "match": false,
+    "observed_sha256": "366ece84a307b239cee8ea81d9139c76ea4fa51a0ba4b4872d55e1844baf959b",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_6.sv"
+  },
+  {
+    "expected_sha256": "59b9f49c738a547a9afa1facf22ccb04e5345a299d7cd5ad283533838a572215",
+    "file": "temp_muls_mem_7.sv",
+    "match": false,
+    "observed_sha256": "30ca101b7a58a270a8acd7b1003206786a18a1bbd2ba27f421c7aba5ab239114",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_7.sv"
+  },
+  {
+    "expected_sha256": "8f049f85e2d18dcdccf47dea96ab1323105c60656544efaad29daa8d0c1abcec",
+    "file": "temp_muls_mem_8.sv",
+    "match": false,
+    "observed_sha256": "4598f4b9e42ce6157af0b8b50f9c442cf5dae3f7d6ecd6fcce531eadc44f3aa2",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_8.sv"
+  },
+  {
+    "expected_sha256": "74b7e4d7aebdf2e16652430fd07b231c3bcd6a1f21ace259e41cab62a8de77d6",
+    "file": "temp_muls_mem_9.sv",
+    "match": false,
+    "observed_sha256": "c10dd4e372c94b2de28f0474bfa49bee253affd3fc63f7e13b6e9e730a079642",
+    "provenance_path": "/lumixed/lumixed-wide-int/rtl_sha256/temp_muls_mem_9.sv"
+  }
+]

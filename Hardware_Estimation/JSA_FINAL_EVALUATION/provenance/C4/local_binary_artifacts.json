@@ -1,0 +1,10 @@
+{
+  "/var/tmp/lumixed-vivado-final-20261201/results/C4/attempt-001/implementation/route.dcp": {
+    "bytes": 86168437,
+    "sha256": "3adf0f247a7fe871f044fb13a21ddc0222ea6e30b911372c9d43963ab0cecfa7"
+  },
+  "/var/tmp/lumixed-vivado-final-20261201/results/C4/attempt-001/implementation/synth.dcp": {
+    "bytes": 42926903,
+    "sha256": "97c967a4e00254a97bd71deca96319d2f4fcd6d9ad76a68d9a6dd442de461725"
+  }
+}

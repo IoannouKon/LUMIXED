@@ -1,0 +1,345 @@
+{
+  "archived_rtl_files": 76,
+  "archived_rtl_matching_files": 12,
+  "configuration_sha256": "7f4c43192103f36d02c674dbc3f21359a43e1402ef4bbf383822087e47713ddc",
+  "configuration_verified_at": "2026-12-01T21:31:21+0200",
+  "dependency_qualification": {
+    "consumed_base_jar": "03bb18256b54623db41fb1636de6d4ab73c5337bb4ccbd019ea5bbfc133cdb4a",
+    "exact_base_match": false,
+    "expected_base_jar": "7338b34b55d2e99cc5c53e60e2c3d02203ea5227a6556ce49c576851460888e8",
+    "policy": "All production source classes are freshly compiled. Compare emitted RTL against archived manifests; any binary dependency discrepancy is explicit, never claimed identical.",
+    "search": [
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/evidence/toolchain/chipyard.jar",
+        "sha256": "03bb18256b54623db41fb1636de6d4ab73c5337bb4ccbd019ea5bbfc133cdb4a"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_rounded_pipeline_20261125/jars/chipyard.jar",
+        "sha256": "f3caff0cfc67db3bba3bf5e8538d4c850199f9952b2aaa83f36c709c4cd1eac4"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_exact_scaled_id8_sweep_20261126/toolchain/chipyard.jar",
+        "sha256": "1fef69a77e0b772508009fa56710905bb5b0a5b5013ea96bae949910307c031b"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_rounded_unified_smoke_20261126/jars/chipyard.jar",
+        "sha256": "03bb18256b54623db41fb1636de6d4ab73c5337bb4ccbd019ea5bbfc133cdb4a"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_pipelined_rounded_id8_sweep_20261126/toolchain/chipyard.jar",
+        "sha256": "03bb18256b54623db41fb1636de6d4ab73c5337bb4ccbd019ea5bbfc133cdb4a"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_unpipelined_id8_sweep_20261126/toolchain/chipyard.jar",
+        "sha256": "1fef69a77e0b772508009fa56710905bb5b0a5b5013ea96bae949910307c031b"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_rounded_accum_20261125/jars/chipyard.jar",
+        "sha256": "1fef69a77e0b772508009fa56710905bb5b0a5b5013ea96bae949910307c031b"
+      },
+      {
+        "path": "/home/kioannou/artifacts/gemmini_baseline_id8_ppa_20261125/generator.jar",
+        "sha256": "45f3db9c2d8946ccd657a32d795a3cf37bf57370f9d9a4cce51d22f193303ed4"
+      },
+      {
+        "path": "/home/kioannou/artifacts/gemmini_baseline_id8_ppa_20261125/elaboration/gemmini_baseline_4x4_fp32_w8_id8/generator.jar",
+        "sha256": "a6f5c7a3524785612fa96cdfc8ac9c0eb35980ffcc4549bdde52afdb178f1024"
+      },
+      {
+        "path": "/home/kioannou/artifacts/gemmini_baseline_id8_ppa_20261125/elaboration/gemmini_baseline_8x8_fp32_w8_id8/generator.jar",
+        "sha256": "16f8a61c0181608676a77d9c8f91e0e0101e6aa20a2b6d2c9d5d24fd77fe4434"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_rounded_pipeline_20261125/elaboration/lumixed_unscaled_B8_RF8_YS2_ID8_R4_ROUNDED_PIPELINED/generator.jar",
+        "sha256": "74b6265f2a1f6b64cc246be6a08e2807f84055c0ed579e70010358c66fcbe2bd"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_rounded_pipeline_20261125/cache/build/B8_RF8_YS2_ID8_pipelined_unscaled_02339aa0bac48beb/generator.jar",
+        "sha256": "264edd6e2d40339e70e64f9c02f975a01799c37b387ce2a854c0ac93bae0280d"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_rounded_pipeline_20261125/cache/build/B8_RF8_YS2_ID8_rounded_unscaled_50b05edf5958feb3/generator.jar",
+        "sha256": "68fc0133b18a3b7c25d3592bcc3718499ca613239f58503db3109d85701636e5"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_rounded_pipeline_20261125/cache/build/B8_RF8_YS2_ID8_exact_unscaled_cc847fb990e55e2a/generator.jar",
+        "sha256": "2b193b27b319bad0c84efea61ad757fc04ca71462a217eff8a35b8a8d4dc64fe"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_scaled_id8_synthesis_20261124/elaboration/lumixed_scaled_B4_RF4_YS4_ID8_R4/generator.jar",
+        "sha256": "a72686e8236de22e602fef3edad097c904c1614f2d1001eb572e118c3dcff9f4"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_scaled_id8_synthesis_20261124/elaboration/lumixed_scaled_B16_RF4_YS2_ID8_R4/generator.jar",
+        "sha256": "0b193e63a557790c3668b5723ad8273e5724bc8d6afb2217b9a1b2ad5f663829"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_scaled_id8_synthesis_20261124/elaboration/lumixed_scaled_B8_RF4_YS4_ID8_R4/generator.jar",
+        "sha256": "347440f40bd2f7a293937f317bd1825a6d6b609df846da2957d4e8c49ee49111"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_rounded_unified_smoke_20261126/cache/build/B8_RF8_YS2_ID8_unified_exact_unscaled_eacc30e01b77f71a/generator.jar",
+        "sha256": "3a6c11991ce0b4876fde70db9edb9c8a50d88adf776ebe3a3a80dd6626b1c53b"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_rounded_unified_smoke_20261126/cache/build/B8_RF8_YS2_ID8_unified_rounded_unscaled_05dbccb180d199e9/generator.jar",
+        "sha256": "ec88682ad0084225aaccf1a2f46243d50974f5392b769282090144b06e5f8a2b"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_pipelined_rounded_id8_sweep_20261126/cases/B8_RF4_YS4_ID8_OFF_ROUNDED_PIPELINED/elaboration/B8_RF4_YS4_ID8_OFF_ROUNDED_PIPELINED/generator.jar",
+        "sha256": "65ec2d347dd747de6f9a3e27c790a928125f297a218028e73cf551581eb4ff22"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_pipelined_rounded_id8_sweep_20261126/cases/B4_RF4_YS4_ID8_OFF_ROUNDED_PIPELINED/elaboration/B4_RF4_YS4_ID8_OFF_ROUNDED_PIPELINED/generator.jar",
+        "sha256": "063ab2a1ed16ae07d8464154590d84b12e998c66ed2561e964f7261631973c54"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_pipelined_rounded_id8_sweep_20261126/cases/B16_RF4_YS2_ID8_OFF_ROUNDED_PIPELINED/elaboration/B16_RF4_YS2_ID8_OFF_ROUNDED_PIPELINED/generator.jar",
+        "sha256": "7b30143646c0deee93bfc0139cffb5d728314b6b807e7d08884da95b0e4059af"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_pipelined_rounded_id8_sweep_20261126/cases/B8_RF8_YS2_ID8_OFF_ROUNDED_PIPELINED/elaboration/B8_RF8_YS2_ID8_OFF_ROUNDED_PIPELINED/generator.jar",
+        "sha256": "28f7c4e96c236bc2aed4894820623390145bc9025b8cd5ebe4c90934cf40a4d5"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_unpipelined_id8_sweep_20261126/cases/B4_RF4_YS4_ID8_OFF_ROUNDED_UNPIPELINED/elaboration/B4_RF4_YS4_ID8_OFF_ROUNDED_UNPIPELINED/generator.jar",
+        "sha256": "d403615cc61f21fecbd8efde843c3ccc07a4f7d8c81776849d90607bdb3429d7"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_scale_multiplier_synth_20261124/elaboration/lumixed_scaled_B8_RF8_YS2_ID8_R4/generator.jar",
+        "sha256": "c2ee1299b87cd6b129eacbe40a5baf55fe0b73a7a490c41a244a30c17550c8c8"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_rounded_accum_20261125/elaboration/lumixed_unscaled_B8_RF8_YS2_ID8_R4_ROUNDED/generator.jar",
+        "sha256": "394331a62ddef2410eebf63045aca2206f1c57e305a18a7d976db6ca2a05ccb5"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_rounded_accum_20261125/cache/build/B8_RF8_YS2_ID8_exact_unscaled_cac1146057cba649/generator.jar",
+        "sha256": "496d459f4003d9e319334f75657710d9cd0153567f8ac8df91282a2225e29bd4"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_rounded_accum_20261125/cache/build/B8_RF8_YS2_ID8_rounded_unscaled_ee77e3157a9a2f30/generator.jar",
+        "sha256": "17bbe725f114f1b39929cb924920ca83a9944c9a5cf1451e1610b4b10924bbb3"
+      },
+      {
+        "path": "/home/kioannou/artifacts/gemmini_fp32_baseline4_20261125/elaboration/gemmini_baseline4_fp32_w8_id8/generator.jar",
+        "sha256": "4bbe1e8edc8b55b25dda45729ee69d9e511745d1598d88b1b0c9e1363a537c1d"
+      },
+      {
+        "path": "/home/kioannou/artifacts/lumixed_group_scale_ys2_synth_20261125/elaboration/lumixed_scaled_B8_RF4_YS4_ID8_R4_GSYS2/generator.jar",
+        "sha256": "4944b6fefdc5823302d7d24203c5374e7d66c130880fa2b41bc76503ac76bdf3"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/rounded_on_ppa_20261127/toolchain/chipyard.jar",
+        "sha256": "cb3240b3d7d3371dbbf1d70bea19a51a7550e1d681401725414677a458f96c9e"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/rounded_on_ppa_20261127/cases/B8_RF8_YS2_ID8_ON_ROUNDED_FMA/elaboration/B8_RF8_YS2_ID8_ON_ROUNDED_FMA/generator.jar",
+        "sha256": "321572cae78fb90fa8463e1f1ec200e94d3a611e60d39e775eef2dc3e0f4fed0"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/rounded_on_ppa_20261127/cases/B16_RF4_YS2_ID8_ON_ROUNDED_FMA/elaboration/B16_RF4_YS2_ID8_ON_ROUNDED_FMA/generator.jar",
+        "sha256": "effab0d022bc8f0a631807e646bfac13921b4489631d26f279a4c42d86a906b4"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/rounded_on_ppa_20261127/cases/B4_RF4_YS4_ID8_ON_ROUNDED_FMA/elaboration/B4_RF4_YS4_ID8_ON_ROUNDED_FMA/generator.jar",
+        "sha256": "0e57ca74810e3779c00e12b5bcf1e75444369d0656bbc5e6fd0d88c7fbbebeb0"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/rounded_on_ppa_20261127/cases/B8_RF4_YS4_ID8_ON_ROUNDED_FMA/elaboration/B8_RF4_YS4_ID8_ON_ROUNDED_FMA/generator.jar",
+        "sha256": "a3bf06f2821689bac0c024c950630e0b22b23d491176e99a2b33df8a98aedd32"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/evidence/cases/on_b/elaboration/on_b/generator.jar",
+        "sha256": "713d51b9db6037f6b0824e38837b23a6528ec9aa39b0a202ec3818c393e3392a"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/evidence/cases/on_a/elaboration/on_a/generator.jar",
+        "sha256": "a57343eb97b02b2dd25fbf6dc28e5736515c22b3b568c0e32ccca8298d0a688c"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/evidence/cases/on_exact/elaboration/on_exact/generator.jar",
+        "sha256": "9838ecb4b0bd191e5e1450894298419167ab286d297fcba3b2904f1c820a3901"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/evidence/cases/off_exact/elaboration/off_exact/generator.jar",
+        "sha256": "ebb1563ddcbc4d22e5190788edbcee7529016d231fc02c7c9b60a87f3f6f3069"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/evidence/cases/off_rounded/elaboration/off_rounded/generator.jar",
+        "sha256": "c41a823facaaf4d870077fe927dff37e3aed45f4516269ee178859dcdafe1487"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/evidence/shared_ys2/cases/on_b/elaboration/on_b/generator.jar",
+        "sha256": "2031d4a42077d73af85dae274732d1a25a5979749cdec440a128149b2d9b90a0"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/evidence/shared_ys2/cases/on_a/elaboration/on_a/generator.jar",
+        "sha256": "ffe99840a205ef4f1b13b218ea26214f5d3d2a7767b7538ba1684e267d3c4c5e"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/evidence/shared_ys2/cases/on_exact/elaboration/on_exact/generator.jar",
+        "sha256": "242869ff072ba752f32b48879acadad00e882b4419110ab4756285743bf86135"
+      },
+      {
+        "path": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/evidence/rounded_flag_cleanup/cases/on_b/elaboration/on_b/generator.jar",
+        "sha256": "62e3e69962ce26aa6137cd504d91bf61838381f02e6e3a25394502c1759095e9"
+      }
+    ],
+    "source": "/var/tmp/lumixed-rounded-scaling.3q0lokdm/evidence/toolchain/chipyard.jar"
+  },
+  "edif_link_repair": "EDIF filename equals LUMIXEDExample top cell; early black-box diagnostics; no RTL/parameter/constraint changes",
+  "files": {
+    "core/ActivationAddressCounter.sv": "f7cba619043b80b95bd5625aed26b55bbe29253dad784a2d1063e916af4661ce",
+    "core/AddRawFN.sv": "813e17b17ceaf994c79127326010a6eb272baf893a3232cc067621c1f3dd4f0c",
+    "core/AddRecFN.sv": "0ecf19bea6912ec2fa2df82dea137a07d5eff7335e11d6b2df0089ed81cfc169",
+    "core/ChunkInfoModule_A.sv": "53c43369b448073d715dda9647c12681fa944ffe2a91088638d4d9e71151e8d6",
+    "core/ChunkInfoModule_D.sv": "f6e55aa04161d6b51eac7a1004de19ac5b5ecefa51538a86cf71479a51336b86",
+    "core/ChunkSignExtender.sv": "e5cc5161502a70fc059032cfa157177e0118d2c580d04de2975052cd761135c6",
+    "core/DmaModule.sv": "a09c2ad45308e1f2b6291d6ecf4a1fad0e018700631f83ad77a3606b48671ee0",
+    "core/FP32AccumulatorAdd.sv": "a55050e8b2d13eb8855c181b6e335c3505a908b92301f4602eb4c6fde9f9c0c6",
+    "core/FixedToFP32.sv": "5ffe12491dd448d78b92e9b33cb85223457700fe1c9d5096237dec2d74fe5b48",
+    "core/I_MEM_0.sv": "0363934ee5393c43f9cfa78d7d49efcb3796dce8ff1d66863abc9ea7caa2bb0d",
+    "core/I_MEM_1.sv": "db44ccf9f295c961922fcb7850fe44d84ee8e31e95e624c5a6ff666a5e070280",
+    "core/I_MEM_10.sv": "4f0c71f84b6e53463f35463e4ec6ce5886c3e550adc29151f04be19d2801a109",
+    "core/I_MEM_11.sv": "0a34d2b7bb115e4c20b5f6cbca1e5aebefcd51972b77f73b91d28123aaec3e00",
+    "core/I_MEM_12.sv": "f5b2d12cbe61ff709e69cefc349459b75d69f2fdf6523e5299d6573eaebd3b02",
+    "core/I_MEM_13.sv": "ab4b7abf86a4b4342d5e10b7a2b47379082504abf62ed5a04eef4ddd09f87a92",
+    "core/I_MEM_14.sv": "263359330724e1e51100fe393390dd89d7505f8282a7e02bbce23dedd7480e1e",
+    "core/I_MEM_15.sv": "8fc3fdf6087323cd27a0eeece59ef4efbaf482ef4d1bd6727ebed680a7af5bf6",
+    "core/I_MEM_2.sv": "50ea0963f4bc2a2e1668e30e218578c8fafa55cffc6db222f806fcd3d1b12c47",
+    "core/I_MEM_3.sv": "08be4c3a671ccfdd9bc5bb6c3b91cd80a1802e2b4dd07dfa5590f14bb322532b",
+    "core/I_MEM_4.sv": "cf0be6c3dcbf7081f31f7c6fc2e7e6baa9e019734e98789d3a79e438b1cc5024",
+    "core/I_MEM_5.sv": "d9b6c4a6e11dc7dbb5ad2d2a4d57aa0eeaf4f0d0a5ce277f1cf10592561f43ec",
+    "core/I_MEM_6.sv": "77159ca9aed6ed7a3a26ca6a0fb8c88962683293c9addbf187c18b017e5e128f",
+    "core/I_MEM_7.sv": "8a7845003270e5c433f3b4a08f353ff5b11943e205d6ecfff88e856db0c69e8d",
+    "core/I_MEM_8.sv": "fee59fd0ad9e954f55114504cbe5db7a16f3a446919fa538bf8ab772d88ec488",
+    "core/I_MEM_9.sv": "01a748f31d7f239f0e5c0bec938df3c71976597be0a08295eff811c6818e19a9",
+    "core/LUMIXEDExample.sv": "51529f9cb947d72be027ba668efae28d0317d57dc9e94a0b7fd374b8a93b40f1",
+    "core/OutputAccumulator.sv": "8092aa4a21f054eebe5dea5138dd8c53c4aee016f8010310ee9c6da6febdf53a",
+    "core/Product_Generator.sv": "aa8914ff1f14ed6e3906e3aea96674cab2c39bbb51164df4d91b9ee896485c1a",
+    "core/Queue16_UInt4.sv": "378b57f8908f26d72688d11a19c607f122070e0395c8280c18cb7ae7153ab4ad",
+    "core/Queue1_RoCCResponse.sv": "3cf53c577fb2a2292d4f4b1c31992b13fad28c21a36373e6f8c933ec23a27ad3",
+    "core/Queue2_RoCCCommand.sv": "bb098a6eaeb22473431d9be2648d30098d85beea218b77d97ec6a42c99b1a7cc",
+    "core/Queue4_UInt64.sv": "ced5ccc7a319a2826871ede84007c280ed0e960c0376b6ccf2b975b8f951490e",
+    "core/RoundAnyRawFNToRecFN_ie8_is26_oe8_os24.sv": "9a25b1264305b8c7ce712845fe5298182bf2ce0516d98e68527b045ae59121d7",
+    "core/RoundRawFNToRecFN_e8_s24.sv": "813f5ad13d1103f31bf1710972f1f1eef7dbba84dc4e93133296a42e117f25a6",
+    "core/W_MEM_0_0.sv": "7ac004cccda4a6b4fd3a2dca74f54f649b0d2a2bc70bf5e6a25a275e0f30841f",
+    "core/W_MEM_0_1.sv": "172fea749b5bc0da53d825b7613f485fb3b0e11931530f4f4d710076dd53f0f7",
+    "core/W_MEM_0_2.sv": "e47544615bc2eec40260c5e30fde5b05163c22d982093806cc110bc4f3f69cfa",
+    "core/W_MEM_0_3.sv": "63b48cfc98499c943e24338e78708c95a95682213d46d05eee2d9d27df6b64df",
+    "core/W_MEM_0_4.sv": "04399f3ae693157d850db5262d7c17adcc064caf3ba3469cf2f0cd2e8fe2cff2",
+    "core/W_MEM_0_5.sv": "3c45ea796ca7117e73f1a629682e6df72dc57ab5b3db9b02e73b52ef3e3dada9",
+    "core/W_MEM_0_6.sv": "375b43b14652ddb8360f2b68368feee54bc3b5a9b80813911df0a9924fdfee3f",
+    "core/W_MEM_0_7.sv": "a64bc7478e22427922b2b01a0a893b7baa50a97c57f3904a876def78d17a0e89",
+    "core/W_MEM_1_0.sv": "50018034e12177cf64e49d7074b28f9916e7b0f42f81c563fc35dc47ced2ba0f",
+    "core/W_MEM_1_1.sv": "1681ba8e2a54a17c56803911b6fdef7174dccbc92fd5abfec825c1611e5d4ad4",
+    "core/W_MEM_1_2.sv": "809b6f405005f3a9b0e0d346b2f4a7ec68a1bba5b6bbd78cba4ca1048165ab76",
+    "core/W_MEM_1_3.sv": "6cb65adc4bacc0f7367c7637b6cd9da8666af070022e2b061c0ad04552fa1653",
+    "core/W_MEM_1_4.sv": "56422be0a26d284531b88dc6d4ac3194b51bd0eaae5894df146112d6bfd42e85",
+    "core/W_MEM_1_5.sv": "08a2824c4b348c24e909a73b4dbed5ddfae3f641c6e1416d688cc41aa335da89",
+    "core/W_MEM_1_6.sv": "d5cfb219db219c82a1556ada62209c25c34a0b9027f93282456524fc38fc2a31",
+    "core/W_MEM_1_7.sv": "6c31c45de3fd745f631c04e689b52bd5b0815e444c5e181c3ba9566fb6678954",
+    "core/chipyard.harness.TestHarness.FinalConfig.top.mems.v": "807f7b19c59164677befe405e261cbae320649f89f571bf0896888e37fa2f129",
+    "core/mem.sv": "be8d2c08b79cf096e0fccd08c869aa878c283f5c8269212d5c7a972b446ca211",
+    "core/mem_16x4.sv": "7d27b048f9302889d613be97c2c00ed3cca95fd56b9ba1bda66218fbb1cadc1c",
+    "core/memories_0_0.sv": "6ffae3fba9e93b556110fb51009faa9d3a2fe429bd41eb401c7f7eab7a32e4b0",
+    "core/memories_0_1.sv": "c23c0988cca64c8087b60e4d32c328b578a9547a2225ddd0e423a8123e95182f",
+    "core/memories_1_0.sv": "7ca0af82f79a5f511082a30d31a67410e81451e3913a15e478383d7321bd35c5",
+    "core/memories_1_1.sv": "397261793efe9e311c499feb6824b562062a5209434975040cab94f7632c23fc",
+    "core/ram_2x265.sv": "384faddeb3d4551904056f5a778c3c59f72e82bfccfb8caba8ec5108cf4f21ba",
+    "core/ram_4x64.sv": "f0289c04b5baee60e209eda4b57510e6cb3c4d2d5c25b42321c0cce9c4ec574a",
+    "core/temp_muls_mem_0.sv": "d8f44bc3a72f3173d0a75bb0ebb8b8ec94411b7359dc7ac0cad97333ce192c4f",
+    "core/temp_muls_mem_1.sv": "34b9a59ccb3685d13833c11a7411e543e075cb649946d18f50e930fc1db8d8b1",
+    "core/temp_muls_mem_10.sv": "37f817cc18aa6c127c0a704235a8cb581ed1ca0062a7b2789d86d820ad692f66",
+    "core/temp_muls_mem_11.sv": "a2c2cf56dc93def21c583ef71c83ae62cfeb9834674f1c82bbe0ce919ad57701",
+    "core/temp_muls_mem_12.sv": "5a5d7f1f3762a83c7a3c12b1d6088c9b89d72a83b999ed8f4b574e88f26117e1",
+    "core/temp_muls_mem_13.sv": "b402613e929d078cbddd56b15b492a5388fb7ad63fb42095318542a54398b454",
+    "core/temp_muls_mem_14.sv": "cf64eb356c2facc029b621a67738d8fee1f95b537d5dca2b7b06cf0a7c51f639",
+    "core/temp_muls_mem_15.sv": "ea144a0b04f2a14efa8d8fd6c3b951a60e46aea1cd6a8f022d671c44f171b582",
+    "core/temp_muls_mem_2.sv": "bb7124a93a1cff29e22ca05eaa8fafbfd704e5701bb92717a4bb29ff038f7c90",
+    "core/temp_muls_mem_3.sv": "6f972059f76022d93678c57e926c448afca6b196a9f530d3db16f1c3838cc204",
+    "core/temp_muls_mem_4.sv": "45a622afe40c8d973bb39302e19393da532396828fe9c5d682aeec4eff51fa5a",
+    "core/temp_muls_mem_5.sv": "4c4515acd6f3e2071f693a0b9a36d0f012bde20301fbc65ba30df8cf96ef2d10",
+    "core/temp_muls_mem_6.sv": "1867f9e9d2d263545f7570661f1bbf470593ceb0043860271a3fd1851c605153",
+    "core/temp_muls_mem_7.sv": "8e00f2e288d05e4e496fe3a9d934f4c1582275e7d475f04ce6144edba5a5b6a0",
+    "core/temp_muls_mem_8.sv": "e7d4085150d5fab4096bbb458ad1f896f7ea2b5b9fc8567bf928cf2fa49a6c2b",
+    "core/temp_muls_mem_9.sv": "af7fc5eee13477a9713594c93130d53960cc8d179c234e16b0e542fe634b7bea",
+    "wrapper/RegisteredContext.sv": "e6bad9ab195838ae845334eea21951b9210727cb7229e735d7f70b8eeef7de28"
+  },
+  "flow_consumed_sha256": {
+    "blackbox_check.tcl": "f75c9b5053759b9eb317256f11d53376d9595553c2ce36e03dcad5379f78bb1f",
+    "core_synthesis.tcl": "458359f08ee455302922e7a80ffb444670a8e644757a5458236ca748a128b5ef",
+    "ooc_clock_integration.tcl": "e1c0b2df4fa3256ade2acd685d1276496e1df75ffd177f0ccdb5186f3e7eb033",
+    "retention.tcl": "2c6fa5ad4e2b56420654940bc770118dbfb936536389d12881835e120c4211a7",
+    "vivado_ppa_ooc.tcl": "f6c421cd382280e9aea05439916a489f329e4e142fae9ba123b90fb019f117dd"
+  },
+  "flow_original_sha256": {
+    "core_synthesis.tcl": "458359f08ee455302922e7a80ffb444670a8e644757a5458236ca748a128b5ef",
+    "ooc_clock_integration.tcl": "e1c0b2df4fa3256ade2acd685d1276496e1df75ffd177f0ccdb5186f3e7eb033",
+    "retention.tcl": "2c6fa5ad4e2b56420654940bc770118dbfb936536389d12881835e120c4211a7",
+    "vivado_ppa_ooc.tcl": "4526f8f6d9c2e84d509916eef4159161014ba07272a4ab7a29ac9068dfe290c6"
+  },
+  "id": "A3",
+  "label": "B8_RF8_YS2_ID16_unscaled",
+  "memory_contract": "Published RegisteredContext memory/FIFO unchanged; FP16 deferred scale path when enabled",
+  "mode": "id16",
+  "parameters": {
+    "Cin": 3072,
+    "Cout": 3072,
+    "DEBUG": true,
+    "DMA_Bytes": 8,
+    "Dma_Ids": 16,
+    "EARLY_WEIGHT_BUFFER_RELEASE": false,
+    "FLEXIBLE_BANK_GROUPING": false,
+    "FP_ACTIVATIONS": true,
+    "FP_BITS": 32,
+    "GROUP_SCALE_ALIGNED": false,
+    "GROUP_SCALE_DEFERRED": false,
+    "GROUP_SCALE_YS": 2,
+    "INT_BITS": 16,
+    "MAX_WEIGHT_BURST_BYTES": 32,
+    "MIN_INT_BITS": 8,
+    "OutBitWidth": 32,
+    "ROUNDED_ACCUMULATION": true,
+    "Rin": 4,
+    "SKIP_ZERO_WEIGHTS": false,
+    "WBitWidth": 8,
+    "WEIGHT_DMA_BURSTS": false,
+    "W_BUFFS": 2,
+    "banks_per_row": 8,
+    "minWeightBits": 2,
+    "parallel_rows": 2,
+    "table_capacity_factor": 8
+  },
+  "part": "xcu250-figd2104-2-e",
+  "period_ns": 20,
+  "prepared_at": "2026-12-01T21:26:39+0200",
+  "production_unchanged": true,
+  "refs": {
+    "id16-publication-evaluation": "a13be828774a817b403499b886a669a2a729bc31",
+    "ku-leuven-matched-benchmark": "2b59d00abfb51576396cd8d90342f7f7d4d521ea",
+    "production": "13c701bce0dc2e45fd0dba9877b65ab35b2beae8",
+    "publication-cycle-validation": "37476491457ee409fb7570ccdb93e7064c2d088b",
+    "rounded-accuracy-publication": "3070f34481f0bc792a62cdf9cbdd71f9bfcd91bd",
+    "sota-lut-accelerators": "53521caca82ebaf83cf8df5c724cd1f83dbacea0"
+  },
+  "source_frozen_verified": true,
+  "source_sha256": {
+    "ActivationAddressCounter.scala": "89f50aa22863cdb24c7a98464bc4ac010f5953c47a166a9a3d7d85d5405119de",
+    "ChunkInfoModules.scala": "7a6b6229f1afa9be8c120184fe4ca2f0f3275b542f8d493f0df104fe9191ec70",
+    "Config.scala": "2846fab1b3d951d526c46f8becd662c1ff37514d1919c83e29f89c453ee640c2",
+    "DMA.scala": "5ad2700c5ee1fb73fab3598272d734a0d390c01133f303efaa37382cc9aa93a3",
+    "ExactScaleMultiplier.scala": "d6c16163edba2c3cd7f9b194e23b29acd0c7d57496859ef52f007215f49a5ee7",
+    "FP16.scala": "659ecddc8cab73b21333f9d9e9c7cd5b3dd1db77bf4776dcd63b3170314c0d43",
+    "GroupScaleEngine.scala": "452dc2c1c5bf2b2e7d1e7d003f112801af9b142913e63787b102c8c24bd9e8e0",
+    "LUMIXEDTopHelpers.scala": "c9712cf547b98480848119f285edf56bd57e95ea7c287f50473c87049cded5ba",
+    "LUMIXED_Top.scala": "29bdaeb5223e9c38c89384dbcb63fba24b28edd7eb32fc20d195e920d7857e04",
+    "OutputAccumulator.scala": "746aee25207126a531fe8897db83e30d2a5697218e552bfa5449f5e09476869c",
+    "Product_Generator.scala": "9cfd8390bd893f0f8d5fb5479c9cc0da3a82ec0c5cd27e8d95bbb24cfd6e9af4",
+    "SignExtractor.scala": "744707c01b3491fbfa273bdef4a5e7bc0be2a901bfdd32b30b197da596044324",
+    "ZeroWeightSelector.scala": "b70d7826db52af1abf3e1afc2446ec1ee37920617ae93f1fde5737558422c0fc"
+  },
+  "top": "RegisteredContext",
+  "wrapper_sha256": "245ac3a1a4eda509afaadf22aae049003e50ff6072e1ba5e085d988531cb9994"
+}

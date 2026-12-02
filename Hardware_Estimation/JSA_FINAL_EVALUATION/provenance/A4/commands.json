@@ -1,0 +1,92 @@
+[
+  {
+    "command": [
+      "nice",
+      "-n",
+      "15",
+      "taskset",
+      "-c",
+      "10,21",
+      "/tools/Xilinx/Vivado/2023.2/bin/vivado",
+      "-mode",
+      "batch",
+      "-nojournal",
+      "-log",
+      "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/vivado.log",
+      "-source",
+      "/var/tmp/lumixed-vivado-final-20261201/implement.tcl",
+      "-tclargs",
+      "id16",
+      "/var/tmp/lumixed-vivado-final-20261201/inputs/A4/flow/vivado_ppa_ooc.tcl",
+      "RegisteredContext",
+      "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/wrapper_sources.txt",
+      "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/include_dirs.txt",
+      "xcu250-figd2104-2-e",
+      "clock",
+      "20",
+      "route",
+      "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/implementation"
+    ],
+    "cpus": [
+      10,
+      21
+    ],
+    "cwd": "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002",
+    "end": "2026-12-02T10:15:19+0200",
+    "exit_code": 0,
+    "pid": 757586,
+    "resources": {
+      "available_ram_bytes": 234868584448,
+      "free_disk_bytes": 520719523840,
+      "load": [
+        4.74,
+        5.27,
+        5.15
+      ],
+      "time": "2026-12-02T09:34:44+0200"
+    },
+    "runtime_seconds": 2434.576926993992,
+    "start": "2026-12-02T09:34:44+0200"
+  },
+  {
+    "command": [
+      "nice",
+      "-n",
+      "15",
+      "taskset",
+      "-c",
+      "5,10",
+      "/tools/Xilinx/Vivado/2023.2/bin/vivado",
+      "-mode",
+      "batch",
+      "-nojournal",
+      "-log",
+      "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/core/vivado.log",
+      "-source",
+      "/var/tmp/lumixed-vivado-final-20261201/core_synth.tcl",
+      "-tclargs",
+      "/var/tmp/lumixed-vivado-final-20261201/inputs/A4/core_sources.txt",
+      "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/core"
+    ],
+    "cpus": [
+      5,
+      10
+    ],
+    "cwd": "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002",
+    "end": "2026-12-02T09:34:42+0200",
+    "exit_code": 0,
+    "pid": 752177,
+    "resources": {
+      "available_ram_bytes": 234945888256,
+      "free_disk_bytes": 520965058560,
+      "load": [
+        4.35,
+        4.38,
+        4.59
+      ],
+      "time": "2026-12-02T09:22:03+0200"
+    },
+    "runtime_seconds": 759.2204365590005,
+    "start": "2026-12-02T09:22:03+0200"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "arithmetic": "Current committed ROUNDED_ACCUMULATION=true: subtotal register always enabled; no obsolete pipeline flag",
+  "compiled_jar_sha256": "03bb18256b54623db41fb1636de6d4ab73c5337bb4ccbd019ea5bbfc133cdb4a",
+  "evaluation_basis": "/home/kioannou/artifacts/lumixed_rounded_unified_smoke_20261126",
+  "production_head": "c1d7d78e43f8d46fd08f0ad29afcbe26eb1ca2f9",
+  "production_status_sha256": "9e8f103ce6a562649a3a6a330cec9a0ce436c5c41e4490ef9203fe79ffead9e2",
+  "snapshot_source_sha256": {
+    "ActivationAddressCounter.scala": "89f50aa22863cdb24c7a98464bc4ac010f5953c47a166a9a3d7d85d5405119de",
+    "ChunkInfoModules.scala": "7a6b6229f1afa9be8c120184fe4ca2f0f3275b542f8d493f0df104fe9191ec70",
+    "Config.scala": "8cf3111bf26159615b0df4e17533b48906484647fdb3fcb348a3a1467df3038f",
+    "DMA.scala": "5ad2700c5ee1fb73fab3598272d734a0d390c01133f303efaa37382cc9aa93a3",
+    "ExactScaleMultiplier.scala": "d6c16163edba2c3cd7f9b194e23b29acd0c7d57496859ef52f007215f49a5ee7",
+    "FP16.scala": "db1946d9a38739438ee5ed71211723e334232fd9391cb4b8690db0d65990ae30",
+    "GroupScaleEngine.scala": "be0338746d9dcf5af74fbf84ceb11cd12667c68bac583c468733871967be6c18",
+    "LUMIXEDTopHelpers.scala": "c9712cf547b98480848119f285edf56bd57e95ea7c287f50473c87049cded5ba",
+    "LUMIXED_Top.scala": "feb6965b40f849a973e803c981aa9cfc73978259fec53ae5b5d23cee2ae039b7",
+    "OutputAccumulator.scala": "ebdc285be641d88549fcc07c0563fb918bb2d9185e06c56b8010cf59c4c7cf53",
+    "Product_Generator.scala": "9cfd8390bd893f0f8d5fb5479c9cc0da3a82ec0c5cd27e8d95bbb24cfd6e9af4",
+    "SignExtractor.scala": "af25ccb210d92184e75c66cda12145a65b53019d1de4bd7c721c0b2685c48f6c",
+    "ZeroWeightSelector.scala": "b70d7826db52af1abf3e1afc2446ec1ee37920617ae93f1fde5737558422c0fc"
+  },
+  "verified_compiled_classes": 49,
+  "wrapper_basis": "/home/kioannou/artifacts/lumixed_unpipelined_id8_sweep_20261126/RegisteredContext.template.scala"
+}

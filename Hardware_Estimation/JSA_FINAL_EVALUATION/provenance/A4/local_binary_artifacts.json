@@ -1,0 +1,30 @@
+{
+  "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/core/LUMIXEDExample.edf": {
+    "bytes": 100995326,
+    "sha256": "80ae31c30feb0eac38e0be0a3e64760f5f244cc507dc53fdd5c2f04eb4c77188"
+  },
+  "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/core/core.dcp": {
+    "bytes": 21288117,
+    "sha256": "4adb9f12b7b94e1b09f21819fb3da641d779f3ea0f6b338d3febb9dcff43c4c2"
+  },
+  "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/implementation/RegisteredContext.edf": {
+    "bytes": 2213681,
+    "sha256": "0bec08ef8a1517274c2fb0d4ce0ecf99a11a8b8c88fd4fa27b9fc695ab12de74"
+  },
+  "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/implementation/context_blackbox.dcp": {
+    "bytes": 318950,
+    "sha256": "17e11789345ae6456bdfd42796a180a14de80609be6f36c547cc1b9a9f1d402a"
+  },
+  "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/implementation/post_place.dcp": {
+    "bytes": 36254076,
+    "sha256": "1a56d5062d87a2e64aa304c146c1b0a6f39b2ac0368a65d5d7b1e605855b8069"
+  },
+  "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/implementation/post_route.dcp": {
+    "bytes": 47734334,
+    "sha256": "74118ddb7b9c0f701d973055aba65fd73986844468ac098393258970ca973247"
+  },
+  "/var/tmp/lumixed-vivado-final-20261201/results/A4/attempt-002/implementation/post_synth.dcp": {
+    "bytes": 24999034,
+    "sha256": "9124cb4bff9516c72e3b7a3bc42d59275c961bed678c33170667a27ae5a96e9f"
+  }
+}

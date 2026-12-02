@@ -1,0 +1,7 @@
+{
+  "all_copied_RTL_byte_identical": true,
+  "lint_pass": true,
+  "numerical_primary_cases": 5,
+  "source_config_matches_requested_contract": true,
+  "source_top_matches_simulated_build": true
+}

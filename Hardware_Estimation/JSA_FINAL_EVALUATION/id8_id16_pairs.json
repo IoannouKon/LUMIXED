@@ -1,0 +1,62 @@
+[
+  {
+    "exact_controlled_ID_only_comparison": false,
+    "id16_base_jar_sha256": "03bb18256b54623db41fb1636de6d4ab73c5337bb4ccbd019ea5bbfc133cdb4a",
+    "id16_case": "A1",
+    "id16_label": "B8_RF4_YS4_ID16_unscaled",
+    "id8_case": "H2",
+    "id8_generator_jar_sha256": "03bb18256b54623db41fb1636de6d4ab73c5337bb4ccbd019ea5bbfc133cdb4a",
+    "id8_label": "B8_RF4_YS4_ID8_OFF_ROUNDED_PIPELINED",
+    "legacy_threads": 8,
+    "limitation": "same device/20 ns/registered context family and nominal numeric settings; source/dependency/thread differences preclude attributing changes solely to IDs",
+    "new_threads": 2,
+    "nominal_device_clock_arithmetic_geometry_match": true,
+    "source_hashes_match_current": 7,
+    "source_hashes_total": 13
+  },
+  {
+    "exact_controlled_ID_only_comparison": false,
+    "id16_base_jar_sha256": "03bb18256b54623db41fb1636de6d4ab73c5337bb4ccbd019ea5bbfc133cdb4a",
+    "id16_case": "A2",
+    "id16_label": "B8_RF4_YS4_ID16_scaled",
+    "id8_case": "H6",
+    "id8_generator_jar_sha256": "cb3240b3d7d3371dbbf1d70bea19a51a7550e1d681401725414677a458f96c9e",
+    "id8_label": "B8_RF4_YS4_ID8_ON_ROUNDED_FMA",
+    "legacy_threads": 8,
+    "limitation": "same device/20 ns/registered context family and nominal numeric settings; source/dependency/thread differences preclude attributing changes solely to IDs",
+    "new_threads": 2,
+    "nominal_device_clock_arithmetic_geometry_match": true,
+    "source_hashes_match_current": 13,
+    "source_hashes_total": 13
+  },
+  {
+    "exact_controlled_ID_only_comparison": false,
+    "id16_base_jar_sha256": "03bb18256b54623db41fb1636de6d4ab73c5337bb4ccbd019ea5bbfc133cdb4a",
+    "id16_case": "A3",
+    "id16_label": "B8_RF8_YS2_ID16_unscaled",
+    "id8_case": "H3",
+    "id8_generator_jar_sha256": "03bb18256b54623db41fb1636de6d4ab73c5337bb4ccbd019ea5bbfc133cdb4a",
+    "id8_label": "B8_RF8_YS2_ID8_OFF_ROUNDED_PIPELINED",
+    "legacy_threads": 8,
+    "limitation": "same device/20 ns/registered context family and nominal numeric settings; source/dependency/thread differences preclude attributing changes solely to IDs",
+    "new_threads": 2,
+    "nominal_device_clock_arithmetic_geometry_match": true,
+    "source_hashes_match_current": 7,
+    "source_hashes_total": 13
+  },
+  {
+    "exact_controlled_ID_only_comparison": false,
+    "id16_base_jar_sha256": "03bb18256b54623db41fb1636de6d4ab73c5337bb4ccbd019ea5bbfc133cdb4a",
+    "id16_case": "A4",
+    "id16_label": "B8_RF8_YS2_ID16_scaled",
+    "id8_case": "H7",
+    "id8_generator_jar_sha256": "cb3240b3d7d3371dbbf1d70bea19a51a7550e1d681401725414677a458f96c9e",
+    "id8_label": "B8_RF8_YS2_ID8_ON_ROUNDED_FMA",
+    "legacy_threads": 8,
+    "limitation": "same device/20 ns/registered context family and nominal numeric settings; source/dependency/thread differences preclude attributing changes solely to IDs",
+    "new_threads": 2,
+    "nominal_device_clock_arithmetic_geometry_match": true,
+    "source_hashes_match_current": 13,
+    "source_hashes_total": 13
+  }
+]
