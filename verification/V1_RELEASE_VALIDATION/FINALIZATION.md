@@ -80,7 +80,9 @@ finalization command, not a self-contained reconstruction from GitHub alone.
 Existing compressed test evidence and build logs are checked against the
 prepared originals and retained byte-for-byte; they are not recompressed merely
 to update timestamps. Numerical results, RTL, logs, configurations and archived
-PPA values are preserved. Source/report/checksum manifests are updated as needed.
+PPA values are preserved. Source/report/checksum manifests are updated as needed. The command inventory
+is collected only from prepared `cache/`, `raw/` and `logs/`, excluding historical
+command files in any source or verification clone.
 `finalization_verification.json` and the accompanying log record the actual
 clean committed checkout, command, exit status, preserved measurement hashes
 and absence of new simulations/implementations. Historical numerical and
