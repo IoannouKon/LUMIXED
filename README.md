@@ -12,10 +12,9 @@ This repository contains the Chisel generator, bare-metal software, a Python
 cycle estimator, documentation, and compact release evidence. Hardware generation
 and Rocket simulation use the separate [Chipyard integration](docs/setup.md).
 
-> **V1 preparation:** `v1-process` is the working branch based on the validated
-> release candidate [`a25e23b`](https://github.com/IoannouKon/LUMIXED/commit/a25e23bb76bc3401ea988ce49b943d720829cb90).
-> A V1 release has not been tagged. See the [changelog](CHANGELOG.md) for the
-> repository and documentation changes.
+> **V1 release:** [`v1.0.0`](https://github.com/IoannouKon/LUMIXED/tree/v1.0.0)
+> fixes the accelerator revision used by the Chipyard integration. The
+> [changelog](CHANGELOG.md) records the release preparation.
 
 ## Start here
 
@@ -174,3 +173,13 @@ records their exact locations.
 - [Original LUMAX thesis](https://dspace.lib.ntua.gr/xmlui/handle/123456789/63885)
 - [Original editable draw.io document](docs/assets/lumixed-v1-diagrams.drawio)
 - [Figure inventory and export instructions](docs/assets/README.md)
+
+
+## Licensing
+
+Copyright (c) 2026 IoannouKon for the original LUMIXED accelerator RTL in
+`src/main/scala/`. Those files are licensed under the [Apache License 2.0](LICENSE).
+The grant includes their byte-identical copies in the frozen `v1.0.0` tag
+(`7b4c868c6567bc67ab4b83c76dde5b180e172bfb`), whose Git tree predates this
+license notice. See [licensing and attribution](docs/licensing.md) for the
+scope, third-party notices, and items whose provenance is still open.

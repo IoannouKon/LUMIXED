@@ -1,3 +1,7 @@
+// Based on code by Schuyler Eldridge. Copyright (c) Boston University.
+// Adapted from Chipyard's tests/rocc.h. The LUMIXED adaptation adds memory clobbers.
+// See docs/licensing.md and LICENSES/ for provenance and redistribution terms.
+
 #ifndef SRC_MAIN_C_ROCC_H
 #define SRC_MAIN_C_ROCC_H
 
