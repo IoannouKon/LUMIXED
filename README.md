@@ -12,9 +12,9 @@ This repository contains the Chisel generator, bare-metal software, a Python
 cycle estimator, documentation, and compact release evidence. Hardware generation
 and Rocket simulation use the separate [Chipyard integration](docs/setup.md).
 
-> **V1 release:** [`v1.0.0`](https://github.com/IoannouKon/LUMIXED/tree/v1.0.0)
-> fixes the accelerator revision used by the Chipyard integration. The
-> [changelog](CHANGELOG.md) records the release preparation.
+> **V1.0.1** packages the V1 accelerator with its license and attribution.
+> All production RTL matches the frozen [`v1.0.0`](https://github.com/IoannouKon/LUMIXED/tree/v1.0.0)
+> tag. See the [changelog](CHANGELOG.md) for patch details.
 
 ## Start here
 
@@ -177,10 +177,9 @@ records their exact locations.
 
 ## Licensing
 
-Copyright (c) 2026 IoannouKon for the original LUMIXED accelerator RTL in
-`src/main/scala/` and the owner-created draw.io diagrams and their PNG and SVG
-exports. These works are covered by the [Apache License 2.0](LICENSE),
-including the byte-identical copies at the frozen `v1.0.0` tag
-(`7b4c868c6567bc67ab4b83c76dde5b180e172bfb`). The tag's Git tree predates the
-license notice. See [licensing and attribution](docs/licensing.md) for the exact
-scope, third-party notices, and remaining distribution questions.
+Copyright (c) 2026 IoannouKon. The original LUMIXED RTL, confirmed original
+test and verification source, cycle model, and owner-created draw.io diagrams
+and their exports are covered by the [Apache License 2.0](LICENSE).
+The bundled RoCC header retains its separate BSD attribution and terms.
+[Licensing and attribution](docs/licensing.md) identifies the covered works,
+dependency terms, and provenance of generated artifacts.

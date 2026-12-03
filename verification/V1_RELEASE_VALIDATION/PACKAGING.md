@@ -56,3 +56,11 @@ prepared-host dependencies remain as documented in [FINALIZATION.md](FINALIZATIO
 
 Removing archive directories from the working tree preserves Git history and
 the research branches. It does not reduce the size of a full historical clone.
+
+
+For v1.0.1 the raw AMD/Xilinx timing reports are retained at the frozen
+[v1.0.0 evidence tree](https://github.com/IoannouKon/LUMIXED/tree/7b4c868c6567bc67ab4b83c76dde5b180e172bfb/verification/V1_RELEASE_VALIDATION/reused_ppa).
+The patch keeps timing summaries and the original report hashes in
+[`ppa_compatibility.json`](ppa_compatibility.json). Historical evidence
+manifests record the original package. The current artifact manifest reflects
+the files shipped here.

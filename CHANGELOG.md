@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.1 — Licensing and attribution
+
+- Record Apache-2.0 coverage for the owner-confirmed original materials and retain the RoCC header’s BSD attribution and terms.
+- Drop the unused compiler header and the obsolete Qwen runner that depended on the historical layout. Keep the saved summaries and standalone summarizer.
+- Retain the timing summary values and report hashes. Keep raw vendor timing reports in the historical archive.
+- Ship all 13 production Chisel files byte-identical to v1.0.0.
+
 ## Unreleased — diagrams and README guides
 
 - Use the supplied draw.io diagrams in the main README and a new architecture

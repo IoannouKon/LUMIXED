@@ -24,7 +24,7 @@ def audit():
    for field in ['worst_setup_slack_ns','worst_hold_slack_ns']:
     assert float(status[field])>=0 and abs(float(status[field])-float(record[field]))<1e-6
    dest=E/'reused_ppa'/mode;dest.mkdir(parents=True,exist_ok=True)
-   for name in ['status.tsv','timing_post_route.rpt','route_status.rpt','internal_timing.tsv']:
+   for name in ['status.tsv','route_status.rpt','internal_timing.tsv']:
     shutil.copy2(impl/name,dest/name)
    row.update(routed_ppa_status='REUSED_SETUP_HOLD_PASS',archived_timing_verified=True,archived_status_sha256=sha(impl/'status.tsv'),archived_timing_sha256=sha(impl/'timing_post_route.rpt'))
    row.update(archived_ppa_path=str(p.relative_to(L)),archived_ppa_sha256=sha(p),archived_measurements=record,scope='Matched full-core registered-context post-route U250 / Vivado2023.2 / 50MHz; reuse only on core identity PASS',result='PASS' if row['compatible_core'] else 'BLOCKED')
