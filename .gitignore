@@ -1,0 +1,17 @@
+# Local Python caches and virtual environments.
+__pycache__/
+*.py[cod]
+/.venv/
+
+# Local Scala/editor output; Chipyard owns the hardware build.
+/target/
+/.bsp/
+/.metals/
+/generated-src/
+
+# Generated bare-metal test logs (committed research evidence stays visible).
+/software/tests/src/Log/
+
+# Operating-system metadata.
+.DS_Store
+Thumbs.db
