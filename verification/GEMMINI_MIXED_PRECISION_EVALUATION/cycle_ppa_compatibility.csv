@@ -1,0 +1,13 @@
+configuration,simulator_to_PPA_identity,routed,timing_pass,scope
+G44_W2_ID8,verified core closure,True,True,RegisteredBoundary native ports; compare LUMIXED RegisteredContext power only with explicit boundary qualification
+G88_W2_ID8,verified core closure,True,True,RegisteredBoundary native ports; compare LUMIXED RegisteredContext power only with explicit boundary qualification
+G44_W4_ID16,verified core closure,True,True,RegisteredBoundary native ports; compare LUMIXED RegisteredContext power only with explicit boundary qualification
+G44_W4_ID8,verified core closure,True,True,RegisteredBoundary native ports; compare LUMIXED RegisteredContext power only with explicit boundary qualification
+G44_W2_ID16,verified core closure,True,True,RegisteredBoundary native ports; compare LUMIXED RegisteredContext power only with explicit boundary qualification
+G88_W2_ID16,verified core closure,True,True,RegisteredBoundary native ports; compare LUMIXED RegisteredContext power only with explicit boundary qualification
+G88_W4_ID8,verified core closure,True,True,RegisteredBoundary native ports; compare LUMIXED RegisteredContext power only with explicit boundary qualification
+G88_W4_ID16,verified core closure,True,True,RegisteredBoundary native ports; compare LUMIXED RegisteredContext power only with explicit boundary qualification
+G44_W8_ID8,normalized W8 closure verified,True,true,RegisteredBoundary native ports; compare LUMIXED RegisteredContext power only with explicit boundary qualification
+G88_W8_ID8,normalized W8 closure verified,True,true,RegisteredBoundary native ports; compare LUMIXED RegisteredContext power only with explicit boundary qualification
+G44_W8_ID16,normalized W8 closure verified,True,true,RegisteredBoundary native ports; compare LUMIXED RegisteredContext power only with explicit boundary qualification
+G88_W8_ID16,normalized W8 closure verified,True,true,RegisteredBoundary native ports; compare LUMIXED RegisteredContext power only with explicit boundary qualification

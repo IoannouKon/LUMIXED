@@ -1,0 +1,10 @@
+key	value
+vivado_version	2023.2
+part	xcu250-figd2104-2-e
+max_threads	2
+core_primitive_cells	101623
+blackboxes	0
+route_complete	1
+wns_ns	2.196
+whs_ns	0.010
+setup_derived_estimate_mhz	56.16715344866323

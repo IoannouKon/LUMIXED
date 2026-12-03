@@ -1,0 +1,46 @@
+{
+  "units/W2": {
+    "result": "PASS",
+    "key": {
+      "top_sha256": "66cedde5a799f39bd04e8c9d369c11625cbc69173db3b47686c64d6b8df3c51c",
+      "unit_reference_sha256": "850e7696910d4910824fee850cd91ab1e8f94dc5394bfc137d527fec1817cc65"
+    },
+    "cases": 20676,
+    "every_weight": true,
+    "specials": true
+  },
+  "units/bankW4": {
+    "result": "PASS",
+    "bank_sha256": "7e383f7427480af54d7ddbdc26b0909e278c71988e6a49118b76a2260475d319",
+    "stalls": true,
+    "type_switching": true,
+    "masked_writes": true
+  },
+  "units/bankW2": {
+    "result": "PASS",
+    "bank_sha256": "4acbf598046c4501574cb44be956d5b53648b0aa574890075df95c566477bfaf",
+    "stalls": true,
+    "type_switching": true,
+    "masked_writes": true
+  },
+  "units/W4": {
+    "result": "PASS",
+    "key": {
+      "top_sha256": "5319a4a475f75d64570894f8a307c477846897627852bbfe90942e9b55b1d28d",
+      "unit_reference_sha256": "850e7696910d4910824fee850cd91ab1e8f94dc5394bfc137d527fec1817cc65"
+    },
+    "cases": 22704,
+    "every_weight": true,
+    "specials": true
+  },
+  "units/W8": {
+    "result": "PASS",
+    "key": {
+      "top_sha256": "7a528d81d2629b061e4f9fc0f46c75d1da0fd16b1ac9777dae2e0bc79eee7d55",
+      "unit_reference_sha256": "850e7696910d4910824fee850cd91ab1e8f94dc5394bfc137d527fec1817cc65"
+    },
+    "cases": 63264,
+    "every_weight": true,
+    "specials": true
+  }
+}

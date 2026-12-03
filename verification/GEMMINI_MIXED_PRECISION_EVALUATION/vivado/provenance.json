@@ -1,0 +1,6 @@
+{
+  "original_implementation_sha256": "f8f526c62429007dac200f0dba736507e4c7157d8567bf72a8660ddddce0e226",
+  "consumed_implementation_sha256": "9920f621c3f90013ba07facdf0588ddcf7f67e38336458e664206432cf5c2f2b",
+  "native_wrapper_generator_sha256": "6440f9a01ba0664c7f7aa64737a8ffd742d881b7287cef2cf56742813d8769a5",
+  "changes": "Relocate helper source paths; version/part/black-box/retention assertions and reports/runtime timestamps only. Same synth -flatten_hierarchy none, opt/place/phys_opt/route, BUFGCE insertion, clock constraints and vectorless assumptions as C1-C4."
+}

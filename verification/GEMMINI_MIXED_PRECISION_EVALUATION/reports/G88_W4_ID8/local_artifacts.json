@@ -1,0 +1,682 @@
+{
+  "raw/hardware/G88_W4_ID8/iter_3_CongestedCLBsAndNets.txt": {
+    "bytes": 17033,
+    "sha256": "8f4d17bb8d8c3319aa101e849e973a3aaf3c83a2b52693a871a2ddab0c7e4c0b"
+  },
+  "raw/hardware/G88_W4_ID8/console.exit.json": {
+    "bytes": 42,
+    "sha256": "f102ce82bee804f853916402adfcbe616c44a4b78ab962fea21c0e406ba43f6c"
+  },
+  "raw/hardware/G88_W4_ID8/result.json": {
+    "bytes": 1261,
+    "sha256": "b214e20b182e134aa4bb6c1a9976891634a39688dd7e587c73ec19f3f58dd935"
+  },
+  "raw/hardware/G88_W4_ID8/lint.command.json": {
+    "bytes": 12731,
+    "sha256": "ed47b8a45f9d25c3f234189922ea5fdf3ea211a2bea7f7f30796238032a87251"
+  },
+  "raw/hardware/G88_W4_ID8/console.log": {
+    "bytes": 553182,
+    "sha256": "555efc5a09fe62eee32d13333030aea21f640112cc2cf1af811b0e6f65800fb2"
+  },
+  "raw/hardware/G88_W4_ID8/vivado.log": {
+    "bytes": 555161,
+    "sha256": "ce62c008141b87e1171c0c19c754d5da8a5d75b57717557811ff577b018637bd"
+  },
+  "raw/hardware/G88_W4_ID8/clockInfo.txt": {
+    "bytes": 951,
+    "sha256": "6e83895874a2fcba12d51654004bab9ea97f0cbd8ee6b459a62dc96657ac2db5"
+  },
+  "raw/hardware/G88_W4_ID8/manifest.json": {
+    "bytes": 29098,
+    "sha256": "705d06368a8da799a626ad9882457130facde1524df3ef9d9797a2a9ed60f551"
+  },
+  "raw/hardware/G88_W4_ID8/lint.log": {
+    "bytes": 2100,
+    "sha256": "5409b3b9e6fd95d7408c50f24d5ca97252d02e265c423fd98f89d2561037fb59"
+  },
+  "raw/hardware/G88_W4_ID8/lint.exit.json": {
+    "bytes": 42,
+    "sha256": "f102ce82bee804f853916402adfcbe616c44a4b78ab962fea21c0e406ba43f6c"
+  },
+  "raw/hardware/G88_W4_ID8/console.command.json": {
+    "bytes": 504,
+    "sha256": "a7d9321b6866d1572a6cbc9338c9065b2af05c3b0660fcb618f3158b9de0447e"
+  },
+  "raw/hardware/G88_W4_ID8/iter_43_CongestedCLBsAndNets.txt": {
+    "bytes": 532,
+    "sha256": "a17391c1d02ac193080d305b1dbe0866c5ee9cecc48378058605e158adbb0186"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/StreamWriter.sv": {
+    "bytes": 300505,
+    "sha256": "49a0192cd840098039695275e702b97aff75843c26046e84ebcce9ce016c2f03"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/RoundAnyRawFNToRecFN_ie8_is26_oe8_os24.sv": {
+    "bytes": 9601,
+    "sha256": "d62d15fd318667956aa3e16987c72148f2a16e32164126d4f59cd81974aab4b6"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_2x118.sv": {
+    "bytes": 1701,
+    "sha256": "75f3a320185fabaad5cf9c242d399ea63caca56196d47b0bed741c563673eda0"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue1_ScratchpadReadResp.sv": {
+    "bytes": 6337,
+    "sha256": "cf2dc5b2d3099cfde0b1f9445ad5875f6012d34e5976f94baf48b30ff41d4640"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Arbiter3_TLBundleAWithInfo.sv": {
+    "bytes": 29670,
+    "sha256": "4bd4fa90456e29fc80c78fade0dab9a9b6c0a3b18daa0c55e90a2bbacc939509"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/PE_64.sv": {
+    "bytes": 7376,
+    "sha256": "2625d137c63970968529b53d41aade83397d80a3c7867d83ffdc90071fcf6030"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/CounterController.sv": {
+    "bytes": 18356,
+    "sha256": "30179626028b8ecd10e9fd570075a35b1c670ea4f74c528f14e91138f52f13f9"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/MeshWithDelays.sv": {
+    "bytes": 419716,
+    "sha256": "182e9d3f2b144d2b73cf5968659d96e41cd5a856950a5d191da09a52442bcaa2"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/DMACommandTracker.sv": {
+    "bytes": 15029,
+    "sha256": "a5e57f2e5b75573f29060093e35275d2aa63b3d5a9d0b88e7fdb4f1798a656c7"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_2x73.sv": {
+    "bytes": 1688,
+    "sha256": "16e0f2c41717ed9ba4246c28fde8b14bdf220d5f70941bb82ca8fe5dd0d1da2a"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/RecFNToRecFN.sv": {
+    "bytes": 450,
+    "sha256": "2c4afb756787e858ccd843178f02da26f29ea87e59741f546af325f48b7d5e58"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue2_ComputeCntlSignals.sv": {
+    "bytes": 19398,
+    "sha256": "37894c052d35265bfe7f7e64ad82facc88128d3d481f371c99ebed3ca95af8d4"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/CompareRecFN.sv": {
+    "bytes": 2641,
+    "sha256": "e44a4ba65c1102f74d8b01d14b4ce365e524d31c96cbfe31038a048d09c77e2b"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/AccumulatorMem.sv": {
+    "bytes": 76891,
+    "sha256": "84292f43574a7170a630aba0b0c13bdb2493aa02d0416ba5142ebbcddbf6a594"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_2x383.sv": {
+    "bytes": 1702,
+    "sha256": "d0b2a9281f0785c9a9dd5ef3f8d33af23018674331d5e42ffa12ad5ea2541dc5"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Tile.sv": {
+    "bytes": 2979,
+    "sha256": "5715b05acd108a6456efe18d85e303ed90e29f7057b0fbf4cffaf40440999394"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/WeightedArbiter.sv": {
+    "bytes": 6082,
+    "sha256": "0aaa72be70d2947a9e3fc0dcafea4768e06d4727ac770e3b2f7d53f4a42c7e5c"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopConvLdInput.sv": {
+    "bytes": 43184,
+    "sha256": "cf697fb049fdc2c2359b79c4e542ca3e3d5041ca6a94003b1366a6a30ba81a69"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Arbiter5_RoCCCommand.sv": {
+    "bytes": 4693,
+    "sha256": "a6a156013ee057c6b31d3d5cd201aea0e96558b9bf874b8c3a86ef3cd423eddb"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue8_GemminiCmd.sv": {
+    "bytes": 22432,
+    "sha256": "a42acf77401ebbb4917f7c0bdb55a6f5a0c0f12be290b74b660e63fb5535e390"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/PMPChecker_s6.sv": {
+    "bytes": 17739,
+    "sha256": "d54e7b718b8875131e177928c3acad91e8c2b3e5413c64bf00b89a40de88af60"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue1_TLBundleAWithInfo_3.sv": {
+    "bytes": 20381,
+    "sha256": "51ad561f7740b2387b3433df270ecba9b585f53225aeca7049b4c1799062d723"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/MultiHeadedQueue_1.sv": {
+    "bytes": 34877,
+    "sha256": "904126328d204e766ffaa09f4241f4cd6975a8003a26bacffb00ade7697db3bd"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue2_NormalizedInput.sv": {
+    "bytes": 11803,
+    "sha256": "592e13beb2ac3c9c029c4ee45125e59bbfb7a8fd55f57362904e0a16bd95924a"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopMatmulStC.sv": {
+    "bytes": 30732,
+    "sha256": "6a2af461dca3e7dd69f67d97dc4c9de4656e720bba9c993697f029916a516e1f"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/PixelRepeater.sv": {
+    "bytes": 15607,
+    "sha256": "07579bac4a39d2807d8974693d9fac23925f9a0c4dcbb825a0f06acaea91d92a"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/FrontendTLB.sv": {
+    "bytes": 38246,
+    "sha256": "ac73321d8d3ceb6adb3af2f47ee7a6e64770014fe0aaa426d3e439d7e9dcca4f"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/AccPipeShared.sv": {
+    "bytes": 5708,
+    "sha256": "5a6089176918451b0e085697752974fa728a45ed15910278c8b00c4b0e9cd7bd"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/AddRawFN.sv": {
+    "bytes": 9831,
+    "sha256": "813e17b17ceaf994c79127326010a6eb272baf893a3232cc067621c1f3dd4f0c"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopConvSt.sv": {
+    "bytes": 39086,
+    "sha256": "385b0c5452c76927433c69b865cf4195fd4f4031d59c572628f468d269b7d2b8"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue2_TLBundleD_a32d64s3k3z4u.sv": {
+    "bytes": 9480,
+    "sha256": "93ffed1a34259d2ad73231748f7abd3888af521adc336439f42284720a431365"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/TLMonitor_42.sv": {
+    "bytes": 102810,
+    "sha256": "ce7eca7ce51bb45956c0c6adc67ed084b1198bd24d3a138370743a4ecd09585d"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/StoreController.sv": {
+    "bytes": 55588,
+    "sha256": "16b3639bb73ac320e54972758401b9515ec5f6dcc528d4e93f818c0461206718"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/TLMonitor_44.sv": {
+    "bytes": 102810,
+    "sha256": "e4ee8b3bedb4067ff4473d60cf846bc80ffa0bf8fc7dedbfb6a343e9992336dc"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/DecoupledTLB.sv": {
+    "bytes": 24107,
+    "sha256": "93b343067ffa9a6a8a910f75f3235ce91493aea36e7bd324f77240f38f42920c"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue2_TLBundleD_a32d64s4k3z4u.sv": {
+    "bytes": 9480,
+    "sha256": "453485e0bfaa4c9ef677b41a8c83352ad12b409e5cd102696bb133447972e741"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/RegisteredBoundary.sv": {
+    "bytes": 30630,
+    "sha256": "01d1325f793996202a5e006c804d4e31b8216705830e0dff678227386606ce7e"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Arbiter2_TLBundleAWithInfo.sv": {
+    "bytes": 21768,
+    "sha256": "7e894b698384d28be261873ec5da76a353ed4ea6d7ac4a854b935230d57a1bd3"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/BeatMerger.sv": {
+    "bytes": 48655,
+    "sha256": "4afee9418ee8fde5695f5bfa8acd9705d6d8eb9cda007272889fa6f349571f6b"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/StreamReaderCore.sv": {
+    "bytes": 102492,
+    "sha256": "d65116c570c54d55464e95273e251e252364bb425297cc46a5379eaabb177dc1"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Pipeline.sv": {
+    "bytes": 18452,
+    "sha256": "933455049fb3e61f03228a1feef478b5ec07ac71482ee0326a1bac518376d79d"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/TLXbar_i2_o1_a32d64s4k3z4u.sv": {
+    "bytes": 28806,
+    "sha256": "dffa37cdb2a13ac32fa998ad76a5e9f7c659538e67eb288619d231ca8ccc94f9"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_2x186.sv": {
+    "bytes": 1701,
+    "sha256": "83f025991a4d5fbe68cd47064ee0f691a92f1b1371c624d2d076e39858766a66"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/CounterFile.sv": {
+    "bytes": 38016,
+    "sha256": "13d3064f45ce8abd7d1339ad9c844f3460fae585e69041a0154b1a6773f34821"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopConvLdBias.sv": {
+    "bytes": 24784,
+    "sha256": "5a1067ef38951ffbb75917312822354273dcc6d30c0119236c8d70f43f0885a2"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/AccPipe.sv": {
+    "bytes": 12083,
+    "sha256": "2c3813e7b7349b99b33e352c2a33a0bbe6d571dc43135c8039674d608ba817d5"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_2x82.sv": {
+    "bytes": 1688,
+    "sha256": "089d56d81a9092f0a1dd0d60e428d5534e89e77f01af98b53a0f0fa5f4b6b7b5"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/StreamReader.sv": {
+    "bytes": 43524,
+    "sha256": "7cd999ad3173aea4fd0580ce999e778ea1b1909e4e2b0a8d3b5017284681267c"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue2_ScratchpadMemWriteRequest_1.sv": {
+    "bytes": 24511,
+    "sha256": "84356851553c0a1bf33d4967e3a28343be1a122c455b32f5544a30fa145974e2"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoadController.sv": {
+    "bytes": 50971,
+    "sha256": "f2447e429eac06b1f3fa890af924e775c7d69ee828ef9a3faffb906e90f0b74a"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopMatmulLdA.sv": {
+    "bytes": 18361,
+    "sha256": "619f169164de3a3fc1e994d9a4b81a5eb4464353f7fe5d8f06aca4ca5dafdf28"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_2x81.sv": {
+    "bytes": 1688,
+    "sha256": "8ed8982bf1158134bd1167651a199275a391b57b8b0a64e7b9819594df028f99"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Im2Col.sv": {
+    "bytes": 42787,
+    "sha256": "2b68ca55d7ae13e7097a9923784b3dc806116a08db05b45620a568d7d8502c39"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/PMAChecker.sv": {
+    "bytes": 6968,
+    "sha256": "497a273d083781e83be072c57ab65ddfaa31cca84c7e95d18235f228a8e9ca4d"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopMatmulStCSpad.sv": {
+    "bytes": 17415,
+    "sha256": "e3c768f5c98aeb4bb585191f153cb6e56510ee59794c6bfb17a3827944baf258"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/MulAddRecFN_e8_s24.sv": {
+    "bytes": 11400,
+    "sha256": "6c72058785f6e8903754a96b4c86b61db89e6b641c386a3ec6532ade3d49e9c8"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/MultiHeadedQueue.sv": {
+    "bytes": 16800,
+    "sha256": "5d3afb6c2d226c7fc1bc80a1e7282528f969aa739e2425abe553d6869ce4336f"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue2_VectorScalarMultiplierReq.sv": {
+    "bytes": 24345,
+    "sha256": "f67712103ef6ebc48ef968f3cf923869bfe158ce5290bdd5de810f10a88d3527"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Gemmini.sv": {
+    "bytes": 279009,
+    "sha256": "7b61e1425bffec75a7749909368b0f14f053129ba977a2eb656af3517b3d2967"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/AlwaysOutTransposer.sv": {
+    "bytes": 65846,
+    "sha256": "f2bc57d4c32d81aee5fc5cef469b09f0834f4d48c8f8316b20eddcb14aba9c50"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Pipeline_7.sv": {
+    "bytes": 18909,
+    "sha256": "4ab9796c5e9cf1c61c374712e910c22e9cb96b7999abab8ee139f339c993b498"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopMatmulExecute.sv": {
+    "bytes": 25287,
+    "sha256": "ac5df454855330b75ba026ae7da23813ca150b598e05c1dd5edb82e6ef01a10c"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/mem.sv": {
+    "bytes": 710,
+    "sha256": "af8e88db8bfb435a07fa1af946c2c0f78a2633d183266c951f6a0d2d61bec2bd"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopMatmul.sv": {
+    "bytes": 137236,
+    "sha256": "a23256b95d5241b1e97645cf317d96d98ebfbed22a0aa8b61667b649379c19f1"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/TagQueue.sv": {
+    "bytes": 125997,
+    "sha256": "6042a1bb9eef091396535d2a192db3f4c6684d19db1c772c05650d2a8db52c2a"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/VectorScalarMultiplier.sv": {
+    "bytes": 50261,
+    "sha256": "1c65a88a9c05004702b94a989b6d7cef45617e3dce2a20a7cf61dbd88e94776f"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopConvExecute.sv": {
+    "bytes": 51213,
+    "sha256": "c09ba8dad56f7adabd2c54e110acee4d7b86887fa0f1066545453b1b4f80c7ab"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_16x8.sv": {
+    "bytes": 1590,
+    "sha256": "31ae2d754cd95b5a565446f4f24569e4a0e183dc61bb95af364e3675fc4b37b8"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/RRArbiter.sv": {
+    "bytes": 6747,
+    "sha256": "fed6f1ce56b6ee7236ce0d69dd2b259cab73f216fcf574e0cbed7a6fdaf41482"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/TLMonitor_43.sv": {
+    "bytes": 102810,
+    "sha256": "d1b5e1095ac86cf9e0f691c9902c09486045298f775be7577d51e0f685f47d10"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/OptimizationBarrier_TLBEntryData.sv": {
+    "bytes": 5110,
+    "sha256": "f13bc52d473df367abc77fc403c91c78c42552e6d66a58a07518288dd1257795"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/TransposePreloadUnroller.sv": {
+    "bytes": 14128,
+    "sha256": "202330abedfc0c7abf265c2b31ac84e7303b63d917a40b392620755352880944"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_2x119.sv": {
+    "bytes": 1701,
+    "sha256": "e56e4f471ddc62197be9637d81da08f4adf4989e23f21d24f75c40e0e5f18dcb"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/MulAddRecFNToRaw_postMul_e8_s24.sv": {
+    "bytes": 10663,
+    "sha256": "a6f86e56fd5f2f3435a1be82cbc92fdbc40fd590f29fcd1038200cb90625e791"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/TLBuffer_a32d64s3k3z4u.sv": {
+    "bytes": 10937,
+    "sha256": "519bc5bc399bc6f7a6dead68d69891e6e41a61bb62ee5df168f5b9588a37850d"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/MulAddRecFNToRaw_preMul_e8_s24.sv": {
+    "bytes": 10139,
+    "sha256": "6e80025804359d4da10530c9c0de2ea6794d6034c5558c7bd88dfb0b2e38d53a"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Pipeline_6.sv": {
+    "bytes": 17452,
+    "sha256": "5fe620dc244e5c7d787d4b95660e33d6e5b982195facfcd5d323ec683225499b"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_2x274.sv": {
+    "bytes": 1702,
+    "sha256": "ccffe254e249ecd382922768ee054a37d1fca343c3acedc3eb0165301867033b"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Pipeline_4.sv": {
+    "bytes": 14167,
+    "sha256": "3c2a7b2103b33204bfe2fac7dec9ed070005702877370e59c35159a1cdb01446"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue1_TLBundleAWithInfo.sv": {
+    "bytes": 19466,
+    "sha256": "be5d4d575ae6461dded4175667b0c3e58026400c195ba7862df265bd8eef6838"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/XactTracker.sv": {
+    "bytes": 72439,
+    "sha256": "79951a1a9b880917941f5757d213e60ca05296584a5907e5680ccf380fac8d02"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Scratchpad.sv": {
+    "bytes": 494297,
+    "sha256": "97fea69d647868234fb724314b317de84c83f0072fc7574de35b0fbc68e2d760"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue2_GemminiCmd.sv": {
+    "bytes": 25027,
+    "sha256": "a0808aa052546e9c179d16e90c17490a0bdedd75e44a22ff78b54c44ecf0f410"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/chipyard.harness.TestHarness.G88W4ID8RocketConfig.top.mems.v": {
+    "bytes": 174594,
+    "sha256": "f27a27251dc25dcbe3780bbf42fece68116296d0b548eb273f83f012d2e7ad76"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/DTLB_2.sv": {
+    "bytes": 104096,
+    "sha256": "78e8744a3a430e0b851e15d5b81613e59ea3681739e849e5757cb8ed669fab9d"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue1_AccumulatorReadResp.sv": {
+    "bytes": 11683,
+    "sha256": "16c885c4c1879e87b23c9ef748d36c8fe92b8a4edc54f15d7c8428393eb97a51"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopConv.sv": {
+    "bytes": 180115,
+    "sha256": "413dbaeea661f481d55a09d410834f7e80bcb81f5043d18b8ecc8028aab68770"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/AccumulatorScale.sv": {
+    "bytes": 5533,
+    "sha256": "cbe1c399ce6ad257320e9a0dfa5a31cda566a9f03d7629a1b7463229152c7a5e"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_2x259.sv": {
+    "bytes": 1702,
+    "sha256": "e672f6008df8a5796384226cb4ae67cea48dbbe707e7777e8fad708f4fca9cce"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/TLMonitor_41.sv": {
+    "bytes": 102810,
+    "sha256": "ca2df4ad1d49b468a4de9b0965feda92e24fff854b6aea01e127fd1ac7627d71"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue16_TagWithIdAndTotalRows.sv": {
+    "bytes": 7551,
+    "sha256": "85e73fe0ee3f3f9ddb1e9eefd4fe130853091a9f376222bf7f3485ac513fe517"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/TLBuffer_a32d64s3k3z4u_1.sv": {
+    "bytes": 10490,
+    "sha256": "5afd68dc6482622789a3f70f5f422cc574c8a4198b991c393e04d090ae165b21"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/weight_row.sv": {
+    "bytes": 663,
+    "sha256": "74b204c3248c57abc5f7923ecbde6528b1349aff08d36a9ad3815cb3253ea493"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Pipeline_3.sv": {
+    "bytes": 13011,
+    "sha256": "f1cbfd6204ad835d180771c4aae8bbbb26a6666a38f76ae5ecd14218f2529306"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue2_ScratchpadMemWriteRequest.sv": {
+    "bytes": 26006,
+    "sha256": "d09172bae8ea361e69691deac6af8b982b8dac9b839ecf026d7a3e142ecf0031"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/PE.sv": {
+    "bytes": 4577,
+    "sha256": "11c7d4860ba8a6e2952b5aa91d9c9a862d189dfc000db728a6c11e022272dc5f"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Arbiter3_UInt6.sv": {
+    "bytes": 1603,
+    "sha256": "3aa13193552ed9c970230b24709b3dead9beaf2b2db97a3e11d4f939be01fb28"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue3_ScratchpadMemWriteRequest.sv": {
+    "bytes": 26988,
+    "sha256": "b8a860824ca3c4e934c886354136419f6f9b29a4de5f07788fa33c73a63dc2fe"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/MacUnit.sv": {
+    "bytes": 932,
+    "sha256": "05d830bd3803edb3cc35cefc5668819250c44a2bc6cf09b956cef21097ae5d13"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ZeroWriter.sv": {
+    "bytes": 15810,
+    "sha256": "40b5aab70085d1038f19f5c7b9bbefdf2ec62ddf012a1970787548d46ad06c15"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue2_TLBundleA_a32d64s4k3z4u.sv": {
+    "bytes": 9500,
+    "sha256": "da2012b8f89c6ce5aa20f5b1ba551e5173d969ef49963f01480dbf51b4d06fbf"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/FPIntMac.sv": {
+    "bytes": 11513,
+    "sha256": "5319a4a475f75d64570894f8a307c477846897627852bbfe90942e9b55b1d28d"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue1_ScratchpadReadResp_4.sv": {
+    "bytes": 5554,
+    "sha256": "a43bfb407e51bf1c214fe4a00f03e151a828d28a83197e9b05bcd75c41d605b4"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Pipeline_5.sv": {
+    "bytes": 14173,
+    "sha256": "b01bee8c29e3cb3983030257c25fdff5a233ce3f1825ec109a5ad37857932a88"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopMatmulLdD.sv": {
+    "bytes": 15563,
+    "sha256": "024236a20056e6c06923b2394a21c6a927207c334d94410b4f3cb9024da89c99"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue1_TLBundleAWithInfo_2.sv": {
+    "bytes": 20022,
+    "sha256": "36931d400af1fb1daeda3f7f35453b2d905f46ba29f5da1f95dab8bf29f446db"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ScratchpadBank.sv": {
+    "bytes": 19487,
+    "sha256": "608d8bc8d3bba2d7375e9bb2b7fb4c3123041e9e9a92b52407b6552aa1e3168d"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/RoundRawFNToRecFN_e8_s24.sv": {
+    "bytes": 2106,
+    "sha256": "ec0b1499263fac9e29f773a1a8c2c242999632fe8af42ab296029f3774a18d94"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_8x246.sv": {
+    "bytes": 1704,
+    "sha256": "dbd315306b2f23f7b453a3e9a9c035018958ef27b352bfebdb1f2a74f743140a"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Mesh.sv": {
+    "bytes": 1041170,
+    "sha256": "c8d07a97fa05604938c00be50438afb82016f71963f898cf84f3f10e62b463f1"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_3x383.sv": {
+    "bytes": 1699,
+    "sha256": "e74b0aa086ebdab4968e2f8b2da471bdbda2c1ee7a475aa90975d0864f8c404b"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue2_ScratchpadMemReadRequest.sv": {
+    "bytes": 24268,
+    "sha256": "677cd349bf2f153951c5c06cf1d74cbac9d61776342c1ab280c20978a52cede5"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue2_im2colRowSignals.sv": {
+    "bytes": 3956,
+    "sha256": "88483556b1c35941877174f2329c9fd6888c4df90a29014ee322da3e482a6118"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/TwoPortSyncMem.sv": {
+    "bytes": 9802,
+    "sha256": "297c1080d870d3482a26712805e782f338114bfd569c4c8c7ba7b01c04bcbb87"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/PixelRepeater_1.sv": {
+    "bytes": 18685,
+    "sha256": "39dc3ea214be4a651543eb420470b13b782fba2f78cdad82a8a8f5700d4dde42"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_2x334.sv": {
+    "bytes": 1702,
+    "sha256": "5b7c0733b9fa8f7df5b49b6cb978e0c5c089538870fa0d856eb25bc338cfb5c7"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Queue2_TLBundleA_a32d64s3k3z4u.sv": {
+    "bytes": 9500,
+    "sha256": "203b6a7490cd96141dc5ab84c544e36b7f8c015c5bf3c283aa9448402a4f91c1"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/weight_mem.sv": {
+    "bytes": 724,
+    "sha256": "5278fc9161d63468324390872988587c49700337062eef740403f5106e70087f"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/TLBuffer_a32d64s4k3z4u_1.sv": {
+    "bytes": 12197,
+    "sha256": "4370f0d41348361a02c6b15b110563147af86d307e1ccc3e05e849afceceb81c"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopConvLdWeight.sv": {
+    "bytes": 34234,
+    "sha256": "f40fa7eff37331e1683e7e8c129bdd555a8d78ca26be76cabbeecad65cea4d5c"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ReservationStation.sv": {
+    "bytes": 1758766,
+    "sha256": "0f929f8859dc29dc42c31129d7a362f40674b9e6fe3160df2590494d88dc5b17"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/timing.xdc": {
+    "bytes": 62,
+    "sha256": "dd2a89bca662362d5f588c114ce332a6462c1c1e7e6fbf925c8932602d888a25"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/TLMonitor_45.sv": {
+    "bytes": 102480,
+    "sha256": "7d56268cdbbe4d57328f7ac3a84c2a529acdc9afbc84dccb33c959f2187d546a"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Pipeline_2.sv": {
+    "bytes": 13455,
+    "sha256": "514b2575ccc2d99d6b8281a8198f5e25185f96bab1da55d1ca7a082b923e69d6"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/mem_0.sv": {
+    "bytes": 762,
+    "sha256": "077abf0b9de2b650c986bb2969d073cab6e4fb399cf25c332a6c8f848c6bf0a0"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/Arbiter2_ScratchpadReadReq.sv": {
+    "bytes": 1094,
+    "sha256": "68f7a0e6666d0576dd7f66dbd9840e8e0d792e79e853e8822b4ef27b4fd6202c"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/LoopMatmulLdB.sv": {
+    "bytes": 20700,
+    "sha256": "cf70ca4ebb3b704e57fe0b9d9dcac536f72bca1fde2ea3a7a6badaf61e019937"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ExecuteController.sv": {
+    "bytes": 240163,
+    "sha256": "5694e434a2d3c3620a5492380e4f7987b14f2e125c388772b6e3013e0da9af34"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/AddRecFN.sv": {
+    "bytes": 4839,
+    "sha256": "fac887ac0ead41498e5e568e2e0f0a3c616f0bfb75994adf0e7d17b5cc4150a3"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/plusarg_reader.v": {
+    "bytes": 595,
+    "sha256": "08de6a683d07eb22091e793d97fdcfa74b14ec35cac33ad0e2efce0a8e0337bc"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/ram_2x224.sv": {
+    "bytes": 1694,
+    "sha256": "82db3464feb2d98714a1c9be93a2ff998b6391ea1988c1a5980329aa739b943e"
+  },
+  "raw/hardware/G88_W4_ID8/bundle/DMACommandTracker_1.sv": {
+    "bytes": 14866,
+    "sha256": "1949ab96f60f145ff7492dab205547b8ebb2afe373f556e2682408810ddb0458"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/core_internal_setup.rpt": {
+    "bytes": 289548,
+    "sha256": "f9c9e27a7827ac8902c78c5c5f80f41f877cebd6fdf8eb6c87fe0a795efa32e7"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/metrics.tsv": {
+    "bytes": 200,
+    "sha256": "1604758e284f50fbfd4cc5ec8d300307ab2e761bceb07937e8ec96edbe9b7591"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/power_vectorless.rpt": {
+    "bytes": 11045,
+    "sha256": "f4a629992fc30cb0504849287312b4a8ea396bd469e2212cbf7e5d17f9ff09c7"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/synth.dcp": {
+    "bytes": 40899713,
+    "sha256": "515ad4c4aaa138f1c1f737e28032999ec4ec780ad5ca0a581953bee4322a0389"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/route_utilization.rpt": {
+    "bytes": 228029,
+    "sha256": "43ba7ae3239f4a5ed986a55625916a185bc8d1d56023f5c73ddfde16a49c7673"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/drc_post_route.rpt": {
+    "bytes": 252295,
+    "sha256": "008d39b1311b738740c946d385f395ae8fb33a75cf6ee404ab5efb61665f56bd"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/timing.rpt": {
+    "bytes": 62111,
+    "sha256": "09588901ffe569ae5e8f2c35b6ba018f2e04306af94e63eea11ce9d9b6d60cba"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/utilization_core_post_route.rpt": {
+    "bytes": 18576,
+    "sha256": "e31166d1d4afceffefb0be2df41b1c816e3756df1b252ef2e8c56791e54d6434"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/check_timing.rpt": {
+    "bytes": 31046,
+    "sha256": "4795c1b153957f44d64a9f0fc77f12f4286c96653deab5e0b525fae72f694159"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/status.tsv": {
+    "bytes": 47,
+    "sha256": "15c8b85f5b9a8652fec02b5100623ca4de8cd482e0b0e3ed6671dc9a62ff9fa0"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/utilization_post_route.rpt": {
+    "bytes": 18468,
+    "sha256": "28a56cc926de4cb73426386429d0bc7857ce8fa12c09d67bc08e0a1668600461"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/utilization_hierarchical_post_route.rpt": {
+    "bytes": 228083,
+    "sha256": "ed1ffcf8aa1fa47dc6cf27b968188e38265890ef5fb041e4392102756b700b71"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/route_status.rpt": {
+    "bytes": 714,
+    "sha256": "aa6dbac2b31601559194ed939921f304aea062ea453d3cdf959ee80fbdc1d729"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/clock_utilization.rpt": {
+    "bytes": 106577,
+    "sha256": "340e717b21ce3e6298664e959dd22f9a7c61440ef4fefb7b95fa248030e437da"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/final_constraints.xdc": {
+    "bytes": 791,
+    "sha256": "f4f9a14d28da4fc28c9b3ef6a9d5f1188e2dc84170481e3d3dcfd3fc5eb7afe8"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/core_internal_hold.rpt": {
+    "bytes": 42234,
+    "sha256": "e4a7c27cced32dd93c85bf7dd5bda756e8e4d97eb706ffbb79789951d90b1ae0"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/synth_core_utilization.rpt": {
+    "bytes": 12879,
+    "sha256": "c34125a650d1c6dd86109c140b9b234747593b3c2ed05dfa842d984091bb23ff"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/phase_runtime.tsv": {
+    "bytes": 56,
+    "sha256": "77282172e5c4688dc4f583b46783b5dedc5c0e113ca7c937f6905c72cd4befd3"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/power_hierarchy_post_route.rpt": {
+    "bytes": 15319,
+    "sha256": "9ea5fb6f8f43f38960bae9318c259acac9c9f521fcda8f47d1ae0fde1da2a4a0"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/power_post_route_vectorless.rpt": {
+    "bytes": 11078,
+    "sha256": "ad21b2073b0749e5180c98815691cdec7e92cd1d09e6cf6ffc58bfd3f2dd7e17"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/timing_post_route.rpt": {
+    "bytes": 506068,
+    "sha256": "61a6d7f370fb9dcea22e0dbc693468f5e9b4559d7fbb941d3441a397f7e291a5"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/synth_utilization.rpt": {
+    "bytes": 253617,
+    "sha256": "97726d34f1981510319c21b349d33a77af9abfa7e30e7cd1ddecd770d9eff41c"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/check_timing_post_route.rpt": {
+    "bytes": 31079,
+    "sha256": "487e0acb91e740448adb859138d35b803fc01f645dbd1d89da4abd164574ab03"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/clocks.rpt": {
+    "bytes": 1626,
+    "sha256": "e0985c200e1689a1c2589a4a3faaf9ef5ded63d82211b291842c4f5a49049d8a"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/route.dcp": {
+    "bytes": 80594032,
+    "sha256": "bca598153f4c2c8d8557dc6d8b5faef5235da22ffc74ab3fd27774ce0833eb60"
+  },
+  "raw/hardware/G88_W4_ID8/implementation-1796289541804950150/drc.rpt": {
+    "bytes": 252262,
+    "sha256": "3378cd234fe47f96ee6edfb2d6bbff4cd4ea1d70e84c121f135ae6a638b13649"
+  }
+}

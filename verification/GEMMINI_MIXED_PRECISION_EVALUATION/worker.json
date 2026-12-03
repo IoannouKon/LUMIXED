@@ -1,0 +1,10 @@
+{
+  "pid": 1125749,
+  "cpu_affinity": [
+    6,
+    18
+  ],
+  "build_workers": 2,
+  "vivado_threads": 2,
+  "main_log": "/var/tmp/lumixed-gemmini-mixed-20261202/logs/workflow.log"
+}

@@ -1,0 +1,182 @@
+{
+  "DSP_wildcard_used": false,
+  "archive": {
+    "byte_hashes_verified": true,
+    "byte_preservation_verified_against_local_sources": false,
+    "forbidden_binaries": [],
+    "local_original_byte_comparisons": 0,
+    "regular_text_files": 748,
+    "sha256": "bd32e681c4d928b6db9a5c97cc83763914a1f4309fad8c29f90b4111d71d64ea",
+    "unexpected_members": []
+  },
+  "case_checks": [
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "A1",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 1,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "A2",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 42,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "A3",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 1,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "A4",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 26,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "B1",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 1,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "B2",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 0,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "B3",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 1,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "B4",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 0,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "B5",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 1,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "B6",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 0,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "C1",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 566,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "C2",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 883,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "C3",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 566,
+      "setup_hold_verified": true
+    },
+    {
+      "actual_DSP_primitives_verified": true,
+      "blackboxes": 0,
+      "case_id": "C4",
+      "csv_json_original_reports_match": true,
+      "drc_errors": 0,
+      "drc_warnings": 877,
+      "setup_hold_verified": true
+    }
+  ],
+  "completed_implementations": 14,
+  "csv_and_json_validated_against_original_reports": true,
+  "cycle_join": {
+    "CSV_JSON_original_cycles_verified": true,
+    "exact_copied_Gemmini_core_rows": 20,
+    "geometry_incompatible_rows": 24,
+    "rows": 260,
+    "source_datasets": 8
+  },
+  "execution_failures": 0,
+  "historical_points": 8,
+  "limitations_explicit": true,
+  "new_case_ids": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "new_cases": 14,
+  "new_experiments_executed": false,
+  "physical_DSP_primitive_names": [
+    "DSP48E2",
+    "DSP48E1",
+    "DSP58"
+  ],
+  "portable_recheck_command": "python3 tools/validate_evidence.py --root .",
+  "schema_version": 1,
+  "setup_and_hold_pass": 13,
+  "setup_only_failure": [
+    "B6"
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,9 @@
+{
+  "result": "PASS",
+  "low_bit_configs": [
+    "G44_W2_ID8",
+    "G44_W4_ID8"
+  ],
+  "scalar_and_bank_units": true,
+  "smoke_cases": 6
+}

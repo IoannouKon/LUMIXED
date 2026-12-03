@@ -1,0 +1,30 @@
+{
+  "gemmini_4x4_id8": {
+    "compatible": true,
+    "core_compatible": true,
+    "environment_compatible": true,
+    "commit": "92490c3bb43d6e4f1b830740bd5a4f73ceff13c9",
+    "ppa_commit": "41f9ca366700c0a336aa4e756e9b21130667910c"
+  },
+  "gemmini_4x4_id16": {
+    "compatible": false,
+    "core_compatible": true,
+    "environment_compatible": false,
+    "commit": "92490c3bb43d6e4f1b830740bd5a4f73ceff13c9",
+    "ppa_commit": "41f9ca366700c0a336aa4e756e9b21130667910c"
+  },
+  "gemmini_8x8_id8": {
+    "compatible": true,
+    "core_compatible": true,
+    "environment_compatible": true,
+    "commit": "92490c3bb43d6e4f1b830740bd5a4f73ceff13c9",
+    "ppa_commit": "41f9ca366700c0a336aa4e756e9b21130667910c"
+  },
+  "gemmini_8x8_id16": {
+    "compatible": true,
+    "core_compatible": true,
+    "environment_compatible": true,
+    "commit": "92490c3bb43d6e4f1b830740bd5a4f73ceff13c9",
+    "ppa_commit": "41f9ca366700c0a336aa4e756e9b21130667910c"
+  }
+}

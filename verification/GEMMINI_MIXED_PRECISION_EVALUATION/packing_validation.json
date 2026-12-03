@@ -1,0 +1,290 @@
+[
+  {
+    "bits": 2,
+    "K": 257,
+    "N": 1,
+    "bytes": 257,
+    "padding_bits": 1542,
+    "result": "PASS"
+  },
+  {
+    "bits": 2,
+    "K": 257,
+    "N": 2,
+    "bytes": 257,
+    "padding_bits": 1028,
+    "result": "PASS"
+  },
+  {
+    "bits": 2,
+    "K": 257,
+    "N": 3,
+    "bytes": 257,
+    "padding_bits": 514,
+    "result": "PASS"
+  },
+  {
+    "bits": 2,
+    "K": 257,
+    "N": 4,
+    "bytes": 257,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 2,
+    "K": 257,
+    "N": 7,
+    "bytes": 514,
+    "padding_bits": 514,
+    "result": "PASS"
+  },
+  {
+    "bits": 2,
+    "K": 257,
+    "N": 8,
+    "bytes": 514,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 2,
+    "K": 257,
+    "N": 15,
+    "bytes": 1028,
+    "padding_bits": 514,
+    "result": "PASS"
+  },
+  {
+    "bits": 2,
+    "K": 257,
+    "N": 16,
+    "bytes": 1028,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 2,
+    "K": 257,
+    "N": 31,
+    "bytes": 2056,
+    "padding_bits": 514,
+    "result": "PASS"
+  },
+  {
+    "bits": 2,
+    "K": 257,
+    "N": 32,
+    "bytes": 2056,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 2,
+    "K": 257,
+    "N": 33,
+    "bytes": 2313,
+    "padding_bits": 1542,
+    "result": "PASS"
+  },
+  {
+    "bits": 2,
+    "K": 257,
+    "N": 65,
+    "bytes": 4369,
+    "padding_bits": 1542,
+    "result": "PASS"
+  },
+  {
+    "bits": 4,
+    "K": 257,
+    "N": 1,
+    "bytes": 257,
+    "padding_bits": 1028,
+    "result": "PASS"
+  },
+  {
+    "bits": 4,
+    "K": 257,
+    "N": 2,
+    "bytes": 257,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 4,
+    "K": 257,
+    "N": 3,
+    "bytes": 514,
+    "padding_bits": 1028,
+    "result": "PASS"
+  },
+  {
+    "bits": 4,
+    "K": 257,
+    "N": 4,
+    "bytes": 514,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 4,
+    "K": 257,
+    "N": 7,
+    "bytes": 1028,
+    "padding_bits": 1028,
+    "result": "PASS"
+  },
+  {
+    "bits": 4,
+    "K": 257,
+    "N": 8,
+    "bytes": 1028,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 4,
+    "K": 257,
+    "N": 15,
+    "bytes": 2056,
+    "padding_bits": 1028,
+    "result": "PASS"
+  },
+  {
+    "bits": 4,
+    "K": 257,
+    "N": 16,
+    "bytes": 2056,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 4,
+    "K": 257,
+    "N": 31,
+    "bytes": 4112,
+    "padding_bits": 1028,
+    "result": "PASS"
+  },
+  {
+    "bits": 4,
+    "K": 257,
+    "N": 32,
+    "bytes": 4112,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 4,
+    "K": 257,
+    "N": 33,
+    "bytes": 4369,
+    "padding_bits": 1028,
+    "result": "PASS"
+  },
+  {
+    "bits": 4,
+    "K": 257,
+    "N": 65,
+    "bytes": 8481,
+    "padding_bits": 1028,
+    "result": "PASS"
+  },
+  {
+    "bits": 8,
+    "K": 257,
+    "N": 1,
+    "bytes": 257,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 8,
+    "K": 257,
+    "N": 2,
+    "bytes": 514,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 8,
+    "K": 257,
+    "N": 3,
+    "bytes": 771,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 8,
+    "K": 257,
+    "N": 4,
+    "bytes": 1028,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 8,
+    "K": 257,
+    "N": 7,
+    "bytes": 1799,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 8,
+    "K": 257,
+    "N": 8,
+    "bytes": 2056,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 8,
+    "K": 257,
+    "N": 15,
+    "bytes": 3855,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 8,
+    "K": 257,
+    "N": 16,
+    "bytes": 4112,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 8,
+    "K": 257,
+    "N": 31,
+    "bytes": 7967,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 8,
+    "K": 257,
+    "N": 32,
+    "bytes": 8224,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 8,
+    "K": 257,
+    "N": 33,
+    "bytes": 8481,
+    "padding_bits": 0,
+    "result": "PASS"
+  },
+  {
+    "bits": 8,
+    "K": 257,
+    "N": 65,
+    "bytes": 16705,
+    "padding_bits": 0,
+    "result": "PASS"
+  }
+]

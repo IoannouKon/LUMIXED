@@ -1,0 +1,4 @@
+# Limitations
+
+Narrow precision does not increase scalar products per PE per cycle. DMA, normalization, FP32 accumulation and control can dominate. Do not promise resource/cycle savings before actual reports. W8 resources are not summed across specialized alternatives. LUMIXED runtime W2/W4/W8 is one implementation; Gemmini uses separate compile-time points.
+C1-C4 wrapper/clock/flow is reused, with path relocation and retention/black-box/report assertions only. New PPA must consume byte-identical tested core RTL. 50MHz/20ns U250/Vivado2023.2, one implementation/two threads, default vectorless power. Setup-derived Fmax is an estimate, not a frequency sweep or board measurement. Timing failure is distinct from routing failure. LUMIXED context and Gemmini native-port boundary differences prevent unqualified energy claims. Workload power, inference latency/quality and global optimality are not established. All missing counters/reports remain blank.

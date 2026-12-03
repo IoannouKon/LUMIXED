@@ -1,0 +1,16 @@
+{
+  "expected_primary": 60,
+  "primary_accounted": 60,
+  "primary_passed": 60,
+  "new_primary": 40,
+  "new_primary_passed": 40,
+  "expected_new_primary": 40,
+  "expected_hardware": 12,
+  "hardware_accounted": 12,
+  "new_hardware_accounted": 8,
+  "hardware_routed": 12,
+  "all_inputs_verified": true,
+  "production_LUMIXED_unchanged": true,
+  "original_checkout_unchanged": true,
+  "status": "COMPLETE"
+}

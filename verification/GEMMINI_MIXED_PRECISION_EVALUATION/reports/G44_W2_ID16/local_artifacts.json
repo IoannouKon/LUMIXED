@@ -1,0 +1,682 @@
+{
+  "raw/hardware/G44_W2_ID16/iter_3_CongestedCLBsAndNets.txt": {
+    "bytes": 13204,
+    "sha256": "9b5138b06ef715f3f7914d5698a06871dda96b9c216572c531dd61ef7f5d42c1"
+  },
+  "raw/hardware/G44_W2_ID16/console.exit.json": {
+    "bytes": 42,
+    "sha256": "f102ce82bee804f853916402adfcbe616c44a4b78ab962fea21c0e406ba43f6c"
+  },
+  "raw/hardware/G44_W2_ID16/result.json": {
+    "bytes": 1258,
+    "sha256": "464b1a25311c3f6e907c41184f4b13b4cabd464be74b345084ee986a8578c89b"
+  },
+  "raw/hardware/G44_W2_ID16/lint.command.json": {
+    "bytes": 12865,
+    "sha256": "4a7281b13134518c8bce94482c67571ca94b63b05bee06aa78882ca1d8b01911"
+  },
+  "raw/hardware/G44_W2_ID16/console.log": {
+    "bytes": 544763,
+    "sha256": "bb9ccbcc759aed8ea42c74ae239f97be8dd3c46b187a948f3356d60922b299d5"
+  },
+  "raw/hardware/G44_W2_ID16/vivado.log": {
+    "bytes": 546720,
+    "sha256": "d3e623dc67620a0878c7dbeaa01e34fe5f5e167f6d25e51cd03233382e78ceda"
+  },
+  "raw/hardware/G44_W2_ID16/iter_103_CongestedCLBsAndNets.txt": {
+    "bytes": 71,
+    "sha256": "78f1c16c0cc4a0ad4c0cc5971da2206a196c8256dad06df6bd36c7e76d143751"
+  },
+  "raw/hardware/G44_W2_ID16/clockInfo.txt": {
+    "bytes": 950,
+    "sha256": "44ddba67ce8e8e10d2785446c4c50a46e1dc876b87781494244b381463af84cd"
+  },
+  "raw/hardware/G44_W2_ID16/manifest.json": {
+    "bytes": 29109,
+    "sha256": "ab30ade5af4978286769a425f2b08ec94ce3586f33c2e3490d685423c4cb292c"
+  },
+  "raw/hardware/G44_W2_ID16/lint.log": {
+    "bytes": 2108,
+    "sha256": "e80f7281c374bf3cc67c53bfa5fdd71646d9c230f27c589ac8e3b66ad835dc0d"
+  },
+  "raw/hardware/G44_W2_ID16/lint.exit.json": {
+    "bytes": 42,
+    "sha256": "f102ce82bee804f853916402adfcbe616c44a4b78ab962fea21c0e406ba43f6c"
+  },
+  "raw/hardware/G44_W2_ID16/console.command.json": {
+    "bytes": 507,
+    "sha256": "f576badad094aef9d2a33d5b258bcf3e79079d71b96026e6f3675cb7188f142f"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/StreamWriter.sv": {
+    "bytes": 274971,
+    "sha256": "e7f5ca607b92fb8193303ba257e3ee1267b192b78621afd30501d9dd2b546e2a"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/RoundAnyRawFNToRecFN_ie8_is26_oe8_os24.sv": {
+    "bytes": 9601,
+    "sha256": "d62d15fd318667956aa3e16987c72148f2a16e32164126d4f59cd81974aab4b6"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_2x187.sv": {
+    "bytes": 1701,
+    "sha256": "950510a7d32387f94c0f86d353130c307ceed8ea96f31ef29cae15dd41148573"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue1_ScratchpadReadResp.sv": {
+    "bytes": 6277,
+    "sha256": "754c792606257a2573fed03dbe508e6aedf76a4aea87fd651e01b34d5636ab14"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Arbiter3_TLBundleAWithInfo.sv": {
+    "bytes": 29670,
+    "sha256": "2a29bd703021f08efbc09d4649b424bf39de6928b18601f1a88baec91871f715"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/CounterController.sv": {
+    "bytes": 18356,
+    "sha256": "30179626028b8ecd10e9fd570075a35b1c670ea4f74c528f14e91138f52f13f9"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/MeshWithDelays.sv": {
+    "bytes": 133517,
+    "sha256": "a3eb59f96bda74debced441949e6e7eaa0c4a38a87bcc165bd57843f3faddb1b"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/PE_16.sv": {
+    "bytes": 7376,
+    "sha256": "8fc13321ed8b749c31d868ec22ba067ccd68aeddd7fb3db343f998870e5abd15"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/DMACommandTracker.sv": {
+    "bytes": 23210,
+    "sha256": "3bbe8c5bb605026617e48017c3733e2581926f9d05baebaef48f5a2f39c70b25"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/RecFNToRecFN.sv": {
+    "bytes": 450,
+    "sha256": "2c4afb756787e858ccd843178f02da26f29ea87e59741f546af325f48b7d5e58"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/TLXbar_i2_o1_a32d64s5k3z4u.sv": {
+    "bytes": 28806,
+    "sha256": "9838b1ce7734e600534b747a53647abb0a81b8543c8cb2d7267d63509f0d041b"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue2_ComputeCntlSignals.sv": {
+    "bytes": 19398,
+    "sha256": "c23d964d9d9b46dc6cbe6885f05e8840c09068a6100391f0c4efd0508894e164"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue2_TLBundleD_a32d64s5k3z4u.sv": {
+    "bytes": 9480,
+    "sha256": "88a4e7bcd13f09b24edf234f6b1b629483e276400da4adabe253474d9e6ca267"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/CompareRecFN.sv": {
+    "bytes": 2641,
+    "sha256": "e44a4ba65c1102f74d8b01d14b4ce365e524d31c96cbfe31038a048d09c77e2b"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/AccumulatorMem.sv": {
+    "bytes": 48322,
+    "sha256": "a34e033a75b18352e2d81b7b2a98b108c092ac0b8a55c9bd5aa5822811300ebf"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_2x383.sv": {
+    "bytes": 1702,
+    "sha256": "d0b2a9281f0785c9a9dd5ef3f8d33af23018674331d5e42ffa12ad5ea2541dc5"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Tile.sv": {
+    "bytes": 2979,
+    "sha256": "e086e408d5965107b6e8ed920be19db63f2194594506df809538799fd408baab"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/WeightedArbiter.sv": {
+    "bytes": 6082,
+    "sha256": "0aaa72be70d2947a9e3fc0dcafea4768e06d4727ac770e3b2f7d53f4a42c7e5c"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopConvLdInput.sv": {
+    "bytes": 43185,
+    "sha256": "74908ec749c997675afd0d4ff831a5d65cfb9a019fcdd33db20020af3e4e9daa"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Arbiter5_RoCCCommand.sv": {
+    "bytes": 4693,
+    "sha256": "a6a156013ee057c6b31d3d5cd201aea0e96558b9bf874b8c3a86ef3cd423eddb"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue8_GemminiCmd.sv": {
+    "bytes": 22432,
+    "sha256": "a42acf77401ebbb4917f7c0bdb55a6f5a0c0f12be290b74b660e63fb5535e390"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/PMPChecker_s6.sv": {
+    "bytes": 17739,
+    "sha256": "d54e7b718b8875131e177928c3acad91e8c2b3e5413c64bf00b89a40de88af60"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue1_TLBundleAWithInfo_3.sv": {
+    "bytes": 20381,
+    "sha256": "d004c3b011f731434dbe48f3b43f4851b670a36efed36cca642f1ab421f2f835"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/MultiHeadedQueue_1.sv": {
+    "bytes": 34877,
+    "sha256": "904126328d204e766ffaa09f4241f4cd6975a8003a26bacffb00ade7697db3bd"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue2_NormalizedInput.sv": {
+    "bytes": 10155,
+    "sha256": "beba629df4bb31e381ceecd2251a333708d59c02b5f197b5aa6ed188fdbdcc62"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopMatmulStC.sv": {
+    "bytes": 30742,
+    "sha256": "7ba9810d9e23558cc13fdc0c4bdd668facd9940fe7e8f5a9777b21efb4e309e3"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/PixelRepeater.sv": {
+    "bytes": 9591,
+    "sha256": "2237bb050566c9a2ac8d42c9f83aeba67eee7b483365005753af2f81bc96ffed"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/FrontendTLB.sv": {
+    "bytes": 38246,
+    "sha256": "ac73321d8d3ceb6adb3af2f47ee7a6e64770014fe0aaa426d3e439d7e9dcca4f"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/AccPipeShared.sv": {
+    "bytes": 2984,
+    "sha256": "e122a00266c6ad096eeef3d534c9e980ec2c99feb1ddc545973adaa083ab3101"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/AddRawFN.sv": {
+    "bytes": 9831,
+    "sha256": "813e17b17ceaf994c79127326010a6eb272baf893a3232cc067621c1f3dd4f0c"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopConvSt.sv": {
+    "bytes": 39086,
+    "sha256": "bcd94752acf57a8b5696e45084859d72217704456d6667467ec58998141133d2"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/TLMonitor_42.sv": {
+    "bytes": 102480,
+    "sha256": "35fef8170f4cdd27aa9360c8edc8919f91332239dc0730252a768d917e173323"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/StoreController.sv": {
+    "bytes": 55589,
+    "sha256": "1f162057227f5387d4022e1fed45bf7cb388c11eee6752405ad9b0d95318cbe2"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/TLMonitor_44.sv": {
+    "bytes": 102480,
+    "sha256": "b4e335f1454f7473f4398c808ecf17e347c277228eed04a42fa1af1609377bd3"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/DecoupledTLB.sv": {
+    "bytes": 24107,
+    "sha256": "93b343067ffa9a6a8a910f75f3235ce91493aea36e7bd324f77240f38f42920c"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue2_TLBundleD_a32d64s4k3z4u.sv": {
+    "bytes": 9480,
+    "sha256": "453485e0bfaa4c9ef677b41a8c83352ad12b409e5cd102696bb133447972e741"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/RegisteredBoundary.sv": {
+    "bytes": 30630,
+    "sha256": "850d4614f842ff5330eb546911b08d6a655d7c61ace99ae552712f8dd1f4fdf5"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Arbiter2_TLBundleAWithInfo.sv": {
+    "bytes": 21768,
+    "sha256": "7b674b190b2bdab4a13ffb63e9cfad3815309d8ca80f95d8a593ec31da041d50"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/BeatMerger.sv": {
+    "bytes": 35578,
+    "sha256": "878aaf1b60234067e325ffee5b9ddcd51e80cdcf87aba8580a4c649c46296fd7"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/StreamReaderCore.sv": {
+    "bytes": 102158,
+    "sha256": "7a6190858da912bb9426dc356e88c6d1c46f7f0b90f06ab3c4e2ba3c7f28a994"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Pipeline.sv": {
+    "bytes": 11068,
+    "sha256": "ac1cfac0306953f97ae48c9fdffc39574f9425167436b16c7f5cca581f2694a6"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/CounterFile.sv": {
+    "bytes": 38016,
+    "sha256": "13d3064f45ce8abd7d1339ad9c844f3460fae585e69041a0154b1a6773f34821"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopConvLdBias.sv": {
+    "bytes": 24787,
+    "sha256": "3cc8a5a3152570f0cfdb907c31bb56e2edd4769bb0ace1f4442dc01d6e3d41bc"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/AccPipe.sv": {
+    "bytes": 12083,
+    "sha256": "2c3813e7b7349b99b33e352c2a33a0bbe6d571dc43135c8039674d608ba817d5"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_2x82.sv": {
+    "bytes": 1688,
+    "sha256": "089d56d81a9092f0a1dd0d60e428d5534e89e77f01af98b53a0f0fa5f4b6b7b5"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/StreamReader.sv": {
+    "bytes": 40807,
+    "sha256": "79b9267882a5273ee31c0174c9a0202bddef091f7a40e4b94fedddf3a44dc942"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue2_ScratchpadMemWriteRequest_1.sv": {
+    "bytes": 24511,
+    "sha256": "055a8dccbb43bbae01cc5f3acec0e9c1adc8779c37c326987d5ca6adc7cce92d"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoadController.sv": {
+    "bytes": 50990,
+    "sha256": "7d6b686024f8200566914659e1fc43fc4c59ebbe3d63e342d893e165dcb3572a"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopMatmulLdA.sv": {
+    "bytes": 18354,
+    "sha256": "5ad0387d986c7f45d8b37e1dc2a2f3a0dec8ae90d274ed36dfc4be37cc2d0248"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Im2Col.sv": {
+    "bytes": 39738,
+    "sha256": "925fc377f610928e97ffaa3ac9bcaa1e65e172a5346436fe718263e89540d8f3"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/PMAChecker.sv": {
+    "bytes": 6968,
+    "sha256": "497a273d083781e83be072c57ab65ddfaa31cca84c7e95d18235f228a8e9ca4d"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopMatmulStCSpad.sv": {
+    "bytes": 17395,
+    "sha256": "37e709f3b5bd60319098591e86c8d544c8a9ac0eb0b5513e0e541d8c2ab69253"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/MulAddRecFN_e8_s24.sv": {
+    "bytes": 11400,
+    "sha256": "6c72058785f6e8903754a96b4c86b61db89e6b641c386a3ec6532ade3d49e9c8"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/MultiHeadedQueue.sv": {
+    "bytes": 16800,
+    "sha256": "5d3afb6c2d226c7fc1bc80a1e7282528f969aa739e2425abe553d6869ce4336f"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/TLBuffer_a32d64s5k3z4u_1.sv": {
+    "bytes": 12197,
+    "sha256": "0aa80d0936bdeaf59f99a2389ddac4cc2a24e4ea82f754df223d11cf94aa9fac"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue2_VectorScalarMultiplierReq.sv": {
+    "bytes": 17441,
+    "sha256": "6cf712a021a9546b7f132bcc9aed6b6ef22ccba1527239f991247234f6cabff6"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Gemmini.sv": {
+    "bytes": 269353,
+    "sha256": "604e9fad117739e06a89b08d1abc533fb52d9bf4dae8047e058467100730c942"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/TLBuffer_a32d64s4k3z4u_2.sv": {
+    "bytes": 10490,
+    "sha256": "f58308f895064b563ce7f2c30832326bbf0784fdfd82b3c40777adfdbc9f9e58"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/AlwaysOutTransposer.sv": {
+    "bytes": 20626,
+    "sha256": "36070cb50a2ca68e10375cb02d0b349f2e37350fa5623decacaaaf1b2389a32e"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Pipeline_7.sv": {
+    "bytes": 18909,
+    "sha256": "4ab9796c5e9cf1c61c374712e910c22e9cb96b7999abab8ee139f339c993b498"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopMatmulExecute.sv": {
+    "bytes": 25264,
+    "sha256": "c4d3bbfa25de28f5d177128457025a15551a65a2dca8495fb71fff10db56efbf"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/mem.sv": {
+    "bytes": 710,
+    "sha256": "212d5466674b1393c67ded0e65b6c97c331ab460620b59d996ba04318ee61f14"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_2x68.sv": {
+    "bytes": 1688,
+    "sha256": "b66ede14b319f3e82bf5f71dd56d31b115881ebfdc0c192a8b496161f781cf18"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopMatmul.sv": {
+    "bytes": 137296,
+    "sha256": "777ff350525be13dd41895c059f094693a7185108e6328f2c816ff8e0f44c1e3"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/TagQueue.sv": {
+    "bytes": 126219,
+    "sha256": "b408e2b5421626dd9638596f30227e173c273248ee7c5e93b75ff43f26f9592e"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/VectorScalarMultiplier.sv": {
+    "bytes": 32156,
+    "sha256": "ec283ba83ffee3908750e6e560572ace4d92fd9833d19cf8fa563caa5398998d"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopConvExecute.sv": {
+    "bytes": 51217,
+    "sha256": "342f3f4cc764518a9869b870da9f8d23410c69407676f74349f6bef8025ed576"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_2x225.sv": {
+    "bytes": 1702,
+    "sha256": "64d781fadacea3c724baf64ef9380754eb606ea47208a5adfc3b0c51c8ce6be8"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/RRArbiter.sv": {
+    "bytes": 6747,
+    "sha256": "fed6f1ce56b6ee7236ce0d69dd2b259cab73f216fcf574e0cbed7a6fdaf41482"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/TLMonitor_43.sv": {
+    "bytes": 102480,
+    "sha256": "e6886ff760d2936f14a341dafe48f9671c88c336f0ca1218b0614f103c5f81d8"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/OptimizationBarrier_TLBEntryData.sv": {
+    "bytes": 5110,
+    "sha256": "f13bc52d473df367abc77fc403c91c78c42552e6d66a58a07518288dd1257795"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/TransposePreloadUnroller.sv": {
+    "bytes": 14128,
+    "sha256": "202330abedfc0c7abf265c2b31ac84e7303b63d917a40b392620755352880944"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_2x119.sv": {
+    "bytes": 1701,
+    "sha256": "e56e4f471ddc62197be9637d81da08f4adf4989e23f21d24f75c40e0e5f18dcb"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/MulAddRecFNToRaw_postMul_e8_s24.sv": {
+    "bytes": 10663,
+    "sha256": "a6f86e56fd5f2f3435a1be82cbc92fdbc40fd590f29fcd1038200cb90625e791"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue2_TLBundleA_a32d64s5k3z4u.sv": {
+    "bytes": 9500,
+    "sha256": "6b1a177b3546b670d375a772d77382a713c26a8f5db88aa27dd58da98ec6501f"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/MulAddRecFNToRaw_preMul_e8_s24.sv": {
+    "bytes": 10139,
+    "sha256": "6e80025804359d4da10530c9c0de2ea6794d6034c5558c7bd88dfb0b2e38d53a"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Pipeline_6.sv": {
+    "bytes": 17452,
+    "sha256": "5fe620dc244e5c7d787d4b95660e33d6e5b982195facfcd5d323ec683225499b"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_2x274.sv": {
+    "bytes": 1702,
+    "sha256": "ccffe254e249ecd382922768ee054a37d1fca343c3acedc3eb0165301867033b"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Pipeline_4.sv": {
+    "bytes": 14167,
+    "sha256": "3c2a7b2103b33204bfe2fac7dec9ed070005702877370e59c35159a1cdb01446"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue1_TLBundleAWithInfo.sv": {
+    "bytes": 19466,
+    "sha256": "863d48437b6600bc005672ba9174f9fb08bd5ea60627368ca1e7e16dc9a12e69"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/XactTracker.sv": {
+    "bytes": 130361,
+    "sha256": "9a9d7c415e2b7d6b72ca52aaf2a11ad81f26d8aa145ac75055d1921a35aaae80"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Scratchpad.sv": {
+    "bytes": 382444,
+    "sha256": "ab4ed22b5671eb546668c89968b1b115c292e5dd0d64dbd0ca3db8d1bbd8cd57"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue2_GemminiCmd.sv": {
+    "bytes": 25027,
+    "sha256": "a0808aa052546e9c179d16e90c17490a0bdedd75e44a22ff78b54c44ecf0f410"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/DTLB_2.sv": {
+    "bytes": 104096,
+    "sha256": "78e8744a3a430e0b851e15d5b81613e59ea3681739e849e5757cb8ed669fab9d"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue1_AccumulatorReadResp.sv": {
+    "bytes": 9966,
+    "sha256": "8b2f602eacd551e027d939426c0e5b4769e6491aec019d1001482382478159bf"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopConv.sv": {
+    "bytes": 180137,
+    "sha256": "5527ea9869444027953a39b23df104c4e811cc6526ed27f07b2eb4e526ecd20c"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/AccumulatorScale.sv": {
+    "bytes": 3829,
+    "sha256": "5cf587dfa9ea26ef79a1ff622f887e56aba32b7e605268785b3e1283386bf46d"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/TLMonitor_41.sv": {
+    "bytes": 102480,
+    "sha256": "090a81d45d09287230f66fe4a0a6b68bda714e40de341becab8ff5ad6f562549"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue16_TagWithIdAndTotalRows.sv": {
+    "bytes": 7551,
+    "sha256": "f16027cdb6b195c60bc3b2b57d3de8d709766ad585814ed2f21974c7e2eb6ed8"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_2x191.sv": {
+    "bytes": 1701,
+    "sha256": "a606e4ab2e1fa827c7e9c28fddd045938d1bdcebf57ab8ab435a9659f346ef1b"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/weight_row.sv": {
+    "bytes": 663,
+    "sha256": "9ace38017b553a3b02deac2577cd0262484ffd4fab5e81b3c2578fd2f17fd19f"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Pipeline_3.sv": {
+    "bytes": 13011,
+    "sha256": "f1cbfd6204ad835d180771c4aae8bbbb26a6666a38f76ae5ecd14218f2529306"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue2_ScratchpadMemWriteRequest.sv": {
+    "bytes": 26006,
+    "sha256": "efb270f290ccce82ee869667ee7be0015d8f2eee7b87d8e7c10fce218c0ca43d"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/PE.sv": {
+    "bytes": 4577,
+    "sha256": "11c7d4860ba8a6e2952b5aa91d9c9a862d189dfc000db728a6c11e022272dc5f"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_2x120.sv": {
+    "bytes": 1701,
+    "sha256": "cfbf76e6a836d9a2150f074705d5e3c4d3fc569ce49464c01c4e194154ba8d79"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Arbiter3_UInt6.sv": {
+    "bytes": 1603,
+    "sha256": "3aa13193552ed9c970230b24709b3dead9beaf2b2db97a3e11d4f939be01fb28"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_2x131.sv": {
+    "bytes": 1701,
+    "sha256": "f4abaf05464113be1b1ea4332ea2f60a3b5ddeef08b477a5fb87ecc836bd4b37"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue3_ScratchpadMemWriteRequest.sv": {
+    "bytes": 26988,
+    "sha256": "d0258673deca46722ebc6bd3ada1b70fd82ee14b844dbe1fd03a5a8183e1814e"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/MacUnit.sv": {
+    "bytes": 932,
+    "sha256": "721da6014c2297176e127468fc6da923df0a75c7386f4f25a01164479b8d6609"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ZeroWriter.sv": {
+    "bytes": 14611,
+    "sha256": "d41a191165c7379217d8383fde4ed61512dc0103e0e1d82291b083495ee42429"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue2_TLBundleA_a32d64s4k3z4u.sv": {
+    "bytes": 9500,
+    "sha256": "da2012b8f89c6ce5aa20f5b1ba551e5173d969ef49963f01480dbf51b4d06fbf"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/FPIntMac.sv": {
+    "bytes": 11595,
+    "sha256": "66cedde5a799f39bd04e8c9d369c11625cbc69173db3b47686c64d6b8df3c51c"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue1_ScratchpadReadResp_4.sv": {
+    "bytes": 5494,
+    "sha256": "ffda0719eb5311b2405b0a314c148b21abd7ea1021c10c69384f2351572ad185"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Pipeline_5.sv": {
+    "bytes": 14173,
+    "sha256": "b01bee8c29e3cb3983030257c25fdff5a233ce3f1825ec109a5ad37857932a88"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopMatmulLdD.sv": {
+    "bytes": 15576,
+    "sha256": "ed6fee658bdada2810b00f41bfb798af2bcd75105b7081b879e02a1360209f2c"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue1_TLBundleAWithInfo_2.sv": {
+    "bytes": 20022,
+    "sha256": "4f2586ddc648f1df43bf73d6a8c6c6365c580040deabfddd4c1fdfcb7d3005ec"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ScratchpadBank.sv": {
+    "bytes": 16062,
+    "sha256": "4acbf598046c4501574cb44be956d5b53648b0aa574890075df95c566477bfaf"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/RoundRawFNToRecFN_e8_s24.sv": {
+    "bytes": 2106,
+    "sha256": "ec0b1499263fac9e29f773a1a8c2c242999632fe8af42ab296029f3774a18d94"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_8x246.sv": {
+    "bytes": 1704,
+    "sha256": "dbd315306b2f23f7b453a3e9a9c035018958ef27b352bfebdb1f2a74f743140a"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Mesh.sv": {
+    "bytes": 260135,
+    "sha256": "0b0e3f3d260f836e08d1f11ad3d6e9c21fe8ae4848a798ccb81217007569f659"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_3x383.sv": {
+    "bytes": 1699,
+    "sha256": "e74b0aa086ebdab4968e2f8b2da471bdbda2c1ee7a475aa90975d0864f8c404b"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue2_ScratchpadMemReadRequest.sv": {
+    "bytes": 24268,
+    "sha256": "837ffa0242c683828ee54906d2ac157eef6c25bd7235e874dedba25f05a35d7c"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Queue2_im2colRowSignals.sv": {
+    "bytes": 3956,
+    "sha256": "88483556b1c35941877174f2329c9fd6888c4df90a29014ee322da3e482a6118"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/TwoPortSyncMem.sv": {
+    "bytes": 6382,
+    "sha256": "bb093e89a7efe53c1e13332ba9799c1084b700d0f4a7cae02081f50bbe6237d1"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/PixelRepeater_1.sv": {
+    "bytes": 11125,
+    "sha256": "56a06953148c1ba017a07161b175b64d2acbd9d93d3a1abf8036ffdf84d30822"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/chipyard.harness.TestHarness.G44W2ID16RocketConfig.top.mems.v": {
+    "bytes": 144126,
+    "sha256": "446d7b94877233be22558bbe4e44f3c5d95dcb01ec44f3e6a1bb9ef052a0edaf"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/weight_mem.sv": {
+    "bytes": 717,
+    "sha256": "f9feb9e091ac63b5e590ad8c9fee5e908e46e06fce17ac2efc03bf822521e855"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/TLBuffer_a32d64s4k3z4u_1.sv": {
+    "bytes": 10939,
+    "sha256": "27e40ebd2fbaf68d75153ca6247ae71feb2d5e5cd2e8cd6a18025f09163be2ec"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopConvLdWeight.sv": {
+    "bytes": 34228,
+    "sha256": "f1803048c79493352d6d78e2b2c563f8275e5dbb540e647ce3955a33a05bdc4c"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ReservationStation.sv": {
+    "bytes": 1762507,
+    "sha256": "2d0acccc14d22378e6dc4fffedece0ac3d8513cb2cd56290a538a43cacd9a59e"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/timing.xdc": {
+    "bytes": 62,
+    "sha256": "dd2a89bca662362d5f588c114ce332a6462c1c1e7e6fbf925c8932602d888a25"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/TLMonitor_45.sv": {
+    "bytes": 103246,
+    "sha256": "811c644ac94214f0d8b8bb70238988cd4ec25dc2676401068b4a2951d90e9feb"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Pipeline_2.sv": {
+    "bytes": 10098,
+    "sha256": "9ce80b43f38cf9eb8d7d909810c195286cf2217a46eadab0f9b0262a2e395f07"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/mem_0.sv": {
+    "bytes": 762,
+    "sha256": "c0aaa88776c19dce3bd5eda8eeefa453e3c7eba56be6ce9261bea5c7917b327c"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/Arbiter2_ScratchpadReadReq.sv": {
+    "bytes": 1094,
+    "sha256": "9d36ea81b58ba3a55fa5382747bd3d103d95b3613c69d16d69afcc2f2b4e2830"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_16x7.sv": {
+    "bytes": 1590,
+    "sha256": "7111d9fea435199c3d9e9a932d80845e9af1782ef964c5ff7d0834be0837d0e4"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/LoopMatmulLdB.sv": {
+    "bytes": 20688,
+    "sha256": "c7c72f3029404c80065c4555aa7c1e3015936881b09d0b5e0d18d6211f67475d"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ExecuteController.sv": {
+    "bytes": 180600,
+    "sha256": "d504edc2b889d64c9a3e99860a56909fe39b6a3277ba61f66591f061ab28227b"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/AddRecFN.sv": {
+    "bytes": 4839,
+    "sha256": "fac887ac0ead41498e5e568e2e0f0a3c616f0bfb75994adf0e7d17b5cc4150a3"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/ram_2x83.sv": {
+    "bytes": 1688,
+    "sha256": "a8f9c0c680c8da9c8e1d030dffa47457cbfabe28d997ee9f4c91dc33ae1a3c9b"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/plusarg_reader.v": {
+    "bytes": 595,
+    "sha256": "08de6a683d07eb22091e793d97fdcfa74b14ec35cac33ad0e2efce0a8e0337bc"
+  },
+  "raw/hardware/G44_W2_ID16/bundle/DMACommandTracker_1.sv": {
+    "bytes": 23095,
+    "sha256": "8d76e3eab61353f37a636c80ce095113fd420a18ed8073faacc743467cf9b874"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/core_internal_setup.rpt": {
+    "bytes": 240162,
+    "sha256": "19d3b2092b184df386064624f3b20e5148f8f63043a9c28e755e9882839786a8"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/metrics.tsv": {
+    "bytes": 200,
+    "sha256": "675bbafcb2716e611311f94b30980f87a1455a43a0ba7999c0b21ba3319b3117"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/power_vectorless.rpt": {
+    "bytes": 10925,
+    "sha256": "9d310eca625a62557c2a685e0c568b34cc677727b66c0bcbe7fb62cfecf0401e"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/synth.dcp": {
+    "bytes": 21541908,
+    "sha256": "c50d374ab19d28d72f77058a8f7b9a83814a3f47080115f229d969f227c5711f"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/route_utilization.rpt": {
+    "bytes": 99884,
+    "sha256": "0761b9ad6f852047bc41dd44ca175d1fc48866cd44b4f184417078e57954b370"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/drc_post_route.rpt": {
+    "bytes": 242374,
+    "sha256": "6b0d0ae953381ee9b25d9bd0a87b0e2d78e124881cab35d520a4746a610935d9"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/timing.rpt": {
+    "bytes": 54566,
+    "sha256": "08ab93008858f0848b4e4f2477024200191b341d178fb05b6fb020a0e17d15b1"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/utilization_core_post_route.rpt": {
+    "bytes": 18608,
+    "sha256": "a13a983e1f847fc18e49be3e4ffdafe4ca51285906da382d5f0aa7c8f93e8210"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/check_timing.rpt": {
+    "bytes": 31117,
+    "sha256": "5c2b99692488bf703a014decd4b52ba43398b88e1920c411e2a62eb2e0befe4c"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/status.tsv": {
+    "bytes": 47,
+    "sha256": "614167c88aa767a19e7272d18464cda52a459eef0022f1091016333c1aba340b"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/utilization_post_route.rpt": {
+    "bytes": 18543,
+    "sha256": "858a3b28b2df71f8adbd555229bab6a101dfc5c4fd751e0ebf12b703d65e3ec2"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/utilization_hierarchical_post_route.rpt": {
+    "bytes": 99938,
+    "sha256": "c2991f21566f68b786db2cb62121ce7f82d71688e52fc54ab0ca02058e5df03f"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/route_status.rpt": {
+    "bytes": 714,
+    "sha256": "119e42a4d993c0539a45a2047e1216a8d82402053904da7b02a81109560b37ff"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/clock_utilization.rpt": {
+    "bytes": 86442,
+    "sha256": "ca93667e055a9825edbebde70a07c063574fe1901f5140979cc11681b54c4466"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/final_constraints.xdc": {
+    "bytes": 792,
+    "sha256": "0ed0c216d54a56f2b86f74b23073a1ff72d29526b6536dad2955d66591808e3b"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/core_internal_hold.rpt": {
+    "bytes": 42251,
+    "sha256": "51f7a475b03f5ad44b2ca7b9da5703bdaf4efe2d9fd422917299ea60a789ceb2"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/synth_core_utilization.rpt": {
+    "bytes": 12960,
+    "sha256": "20522fb502b29897994b34ebdf7e25b880ca71d66799ce11eac597c63fdf4507"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/phase_runtime.tsv": {
+    "bytes": 54,
+    "sha256": "baa6541a90014fa8f46ef878eca5642a00e4567c5501fe6e0d0fb164a97a83e3"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/power_hierarchy_post_route.rpt": {
+    "bytes": 15861,
+    "sha256": "2481bb55198548b1068ddd40a149bdf1316d337088e2a144ba689c92a6a80c0e"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/power_post_route_vectorless.rpt": {
+    "bytes": 10958,
+    "sha256": "e2937563f3d7c5b440eeaa32f53a3fa30d57e5be0b6232ec8a1cb607d00022ac"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/timing_post_route.rpt": {
+    "bytes": 446229,
+    "sha256": "1a0e1a77ab3e14df8b2a0f82f76daa846d204ab6f83dfba2d5db88a7cae5c573"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/synth_utilization.rpt": {
+    "bytes": 107372,
+    "sha256": "5c35082680d62df2e47a8e33eef695dfd8d9bf491d0ee04bac0cfb48ee30ccb8"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/check_timing_post_route.rpt": {
+    "bytes": 31150,
+    "sha256": "3a7866fccd86a6125e6453597373bf0038d087b58512cbd6a750b2633b16e0e9"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/clocks.rpt": {
+    "bytes": 1629,
+    "sha256": "998abeb506084efc4ce62c716a41bd4eb763e831daf8df1ce13dec9510ca7b84"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/route.dcp": {
+    "bytes": 42029619,
+    "sha256": "a74ef2b82651cb35f9dadf0d6208aab38fce28809040533aa968a61a8ace90a9"
+  },
+  "raw/hardware/G44_W2_ID16/implementation-1796287193336110416/drc.rpt": {
+    "bytes": 242341,
+    "sha256": "f2b84eeb2eb6249db96df53a98f0e5eaeb9758aa6fdfcf177660eff3b9d58aa3"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "configuration": "gemmini_8x8_id16",
+  "compatible": true,
+  "core_compatible": true,
+  "environment_compatible": true,
+  "environment_different": [],
+  "old_modules": 134,
+  "new_modules": 134,
+  "different": [],
+  "scope": "Module-body closure incl SRAM; source diagnostics normalized; not formal equivalence"
+}

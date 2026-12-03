@@ -1,0 +1,551 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2023.2 (lin64) Build 4029153 Fri Oct 13 20:13:54 MDT 2023
+| Date              : Thu Dec  3 12:21:25 2026
+| Host              : cheetara running 64-bit Ubuntu 20.04.6 LTS
+| Command           : report_timing -from [get_cells -quiet -hier -filter {IS_SEQUENTIAL && NAME =~ core/*}] -to [get_cells -quiet -hier -filter {IS_SEQUENTIAL && NAME =~ core/*}] -delay_type min -max_paths 10 -file /var/tmp/lumixed-gemmini-mixed-20261202/raw/hardware/G88_W4_ID8/implementation-1796289541804950150/core_internal_hold.rpt
+| Design            : RegisteredBoundary
+| Device            : xcu250-figd2104
+| Speed File        : -2  PRODUCTION 1.28 03-30-2022
+| Design State      : Routed
+| Temperature Grade : E
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.010ns  (arrival time - required time)
+  Source:                 core/tlb/tlbs_0/tlb/sectored_entries_0_0_valid_0_reg/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            core/tlb/tlbs_0/tlb/r_sectored_hit_valid_reg/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             benchmark_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (benchmark_clk rise@0.000ns - benchmark_clk rise@0.000ns)
+  Data Path Delay:        0.202ns  (logic 0.093ns (46.152%)  route 0.109ns (53.848%))
+  Logic Levels:           1  (LUT5=1)
+  Clock Path Skew:        0.132ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.211ns
+    Source Clock Delay      (SCD):    1.929ns
+    Clock Pessimism Removal (CPR):    0.150ns
+  Clock Net Delay (Source):      1.869ns (routing 0.832ns, distribution 1.037ns)
+  Clock Net Delay (Destination): 2.140ns (routing 0.913ns, distribution 1.227ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.036     0.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       1.869     1.929    core/tlb/tlbs_0/tlb/clock
+    SLR Crossing[1->2]   
+    SLICE_X57Y576        FDRE                                         r  core/tlb/tlbs_0/tlb/sectored_entries_0_0_valid_0_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X57Y576        FDRE (Prop_DFF_SLICEM_C_Q)
+                                                      0.058     1.987 r  core/tlb/tlbs_0/tlb/sectored_entries_0_0_valid_0_reg/Q
+                         net (fo=3, routed)           0.074     2.060    core/tlb/tlbs_0/tlb/_GEN[0]
+    SLICE_X56Y576        LUT5 (Prop_C6LUT_SLICEM_I3_O)
+                                                      0.035     2.095 r  core/tlb/tlbs_0/tlb/r_sectored_hit_valid_i_1/O
+                         net (fo=1, routed)           0.035     2.130    core/tlb/tlbs_0/tlb/r_sectored_hit_valid0
+    SLICE_X56Y576        FDRE                                         r  core/tlb/tlbs_0/tlb/r_sectored_hit_valid_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.140     2.211    core/tlb/tlbs_0/tlb/clock
+    SLR Crossing[1->2]   
+    SLICE_X56Y576        FDRE                                         r  core/tlb/tlbs_0/tlb/r_sectored_hit_valid_reg/C
+                         clock pessimism             -0.150     2.061    
+    SLICE_X56Y576        FDRE (Hold_CFF_SLICEM_C_D)
+                                                      0.060     2.121    core/tlb/tlbs_0/tlb/r_sectored_hit_valid_reg
+  -------------------------------------------------------------------
+                         required time                         -2.121    
+                         arrival time                           2.130    
+  -------------------------------------------------------------------
+                         slack                                  0.010    
+
+Slack (MET) :             0.011ns  (arrival time - required time)
+  Source:                 core/ex_controller/mesh/mesh/pipe_b_22_0_bits_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            core/ex_controller/mesh/mesh/pipe_pipe_b_22_0_bits_reg[2]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             benchmark_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (benchmark_clk rise@0.000ns - benchmark_clk rise@0.000ns)
+  Data Path Delay:        0.164ns  (logic 0.058ns (35.366%)  route 0.106ns (64.634%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.091ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.196ns
+    Source Clock Delay      (SCD):    1.952ns
+    Clock Pessimism Removal (CPR):    0.153ns
+  Clock Net Delay (Source):      1.892ns (routing 0.832ns, distribution 1.060ns)
+  Clock Net Delay (Destination): 2.125ns (routing 0.913ns, distribution 1.212ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.036     0.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       1.892     1.952    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X123Y656       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_b_22_0_bits_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X123Y656       FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.058     2.010 r  core/ex_controller/mesh/mesh/pipe_b_22_0_bits_reg[2]/Q
+                         net (fo=1, routed)           0.106     2.116    core/ex_controller/mesh/mesh/pipe_b_22_0_bits[2]
+    SLICE_X124Y655       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_22_0_bits_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.125     2.196    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X124Y655       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_22_0_bits_reg[2]/C
+                         clock pessimism             -0.153     2.043    
+    SLICE_X124Y655       FDRE (Hold_HFF2_SLICEM_C_D)
+                                                      0.062     2.105    core/ex_controller/mesh/mesh/pipe_pipe_b_22_0_bits_reg[2]
+  -------------------------------------------------------------------
+                         required time                         -2.105    
+                         arrival time                           2.116    
+  -------------------------------------------------------------------
+                         slack                                  0.011    
+
+Slack (MET) :             0.011ns  (arrival time - required time)
+  Source:                 core/ex_controller/mesh/mesh/pipe_b_4_0_bits_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            core/ex_controller/mesh/mesh/pipe_pipe_b_4_0_bits_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             benchmark_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (benchmark_clk rise@0.000ns - benchmark_clk rise@0.000ns)
+  Data Path Delay:        0.134ns  (logic 0.058ns (43.284%)  route 0.076ns (56.716%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.061ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.343ns
+    Source Clock Delay      (SCD):    2.064ns
+    Clock Pessimism Removal (CPR):    0.218ns
+  Clock Net Delay (Source):      2.004ns (routing 0.832ns, distribution 1.172ns)
+  Clock Net Delay (Destination): 2.272ns (routing 0.913ns, distribution 1.359ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.036     0.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.004     2.064    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X48Y713        FDRE                                         r  core/ex_controller/mesh/mesh/pipe_b_4_0_bits_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y713        FDRE (Prop_AFF_SLICEM_C_Q)
+                                                      0.058     2.122 r  core/ex_controller/mesh/mesh/pipe_b_4_0_bits_reg[0]/Q
+                         net (fo=1, routed)           0.076     2.198    core/ex_controller/mesh/mesh/pipe_b_4_0_bits[0]
+    SLICE_X48Y712        FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_4_0_bits_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.272     2.343    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X48Y712        FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_4_0_bits_reg[0]/C
+                         clock pessimism             -0.218     2.125    
+    SLICE_X48Y712        FDRE (Hold_HFF2_SLICEM_C_D)
+                                                      0.062     2.187    core/ex_controller/mesh/mesh/pipe_pipe_b_4_0_bits_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -2.187    
+                         arrival time                           2.198    
+  -------------------------------------------------------------------
+                         slack                                  0.011    
+
+Slack (MET) :             0.011ns  (arrival time - required time)
+  Source:                 core/ex_controller/mesh/mesh/pipe_b_41_0_bits_reg[21]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            core/ex_controller/mesh/mesh/pipe_pipe_b_41_0_bits_reg[21]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             benchmark_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (benchmark_clk rise@0.000ns - benchmark_clk rise@0.000ns)
+  Data Path Delay:        0.126ns  (logic 0.058ns (46.032%)  route 0.068ns (53.968%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.053ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.383ns
+    Source Clock Delay      (SCD):    2.111ns
+    Clock Pessimism Removal (CPR):    0.219ns
+  Clock Net Delay (Source):      2.051ns (routing 0.832ns, distribution 1.219ns)
+  Clock Net Delay (Destination): 2.312ns (routing 0.913ns, distribution 1.399ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.036     0.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.051     2.111    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X165Y642       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_b_41_0_bits_reg[21]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X165Y642       FDRE (Prop_HFF_SLICEL_C_Q)
+                                                      0.058     2.169 r  core/ex_controller/mesh/mesh/pipe_b_41_0_bits_reg[21]/Q
+                         net (fo=1, routed)           0.068     2.237    core/ex_controller/mesh/mesh/pipe_b_41_0_bits[21]
+    SLICE_X165Y641       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_41_0_bits_reg[21]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.312     2.383    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X165Y641       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_41_0_bits_reg[21]/C
+                         clock pessimism             -0.219     2.164    
+    SLICE_X165Y641       FDRE (Hold_HFF2_SLICEL_C_D)
+                                                      0.062     2.226    core/ex_controller/mesh/mesh/pipe_pipe_b_41_0_bits_reg[21]
+  -------------------------------------------------------------------
+                         required time                         -2.226    
+                         arrival time                           2.237    
+  -------------------------------------------------------------------
+                         slack                                  0.011    
+
+Slack (MET) :             0.012ns  (arrival time - required time)
+  Source:                 core/ex_controller/mesh/mesh/pipe_b_49_0_bits_reg[23]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            core/ex_controller/mesh/mesh/pipe_pipe_b_49_0_bits_reg[23]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             benchmark_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (benchmark_clk rise@0.000ns - benchmark_clk rise@0.000ns)
+  Data Path Delay:        0.165ns  (logic 0.059ns (35.758%)  route 0.106ns (64.242%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.091ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.469ns
+    Source Clock Delay      (SCD):    2.201ns
+    Clock Pessimism Removal (CPR):    0.177ns
+  Clock Net Delay (Source):      2.141ns (routing 0.832ns, distribution 1.309ns)
+  Clock Net Delay (Destination): 2.398ns (routing 0.913ns, distribution 1.485ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.036     0.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.141     2.201    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X185Y634       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_b_49_0_bits_reg[23]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X185Y634       FDRE (Prop_DFF_SLICEL_C_Q)
+                                                      0.059     2.260 r  core/ex_controller/mesh/mesh/pipe_b_49_0_bits_reg[23]/Q
+                         net (fo=1, routed)           0.106     2.366    core/ex_controller/mesh/mesh/pipe_b_49_0_bits[23]
+    SLICE_X186Y633       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_49_0_bits_reg[23]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.398     2.469    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X186Y633       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_49_0_bits_reg[23]/C
+                         clock pessimism             -0.177     2.292    
+    SLICE_X186Y633       FDRE (Hold_HFF2_SLICEM_C_D)
+                                                      0.062     2.354    core/ex_controller/mesh/mesh/pipe_pipe_b_49_0_bits_reg[23]
+  -------------------------------------------------------------------
+                         required time                         -2.354    
+                         arrival time                           2.366    
+  -------------------------------------------------------------------
+                         slack                                  0.012    
+
+Slack (MET) :             0.012ns  (arrival time - required time)
+  Source:                 core/ex_controller/mesh/mesh/pipe_b_11_0_bits_reg[6]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            core/ex_controller/mesh/mesh/pipe_pipe_b_11_0_bits_reg[6]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             benchmark_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (benchmark_clk rise@0.000ns - benchmark_clk rise@0.000ns)
+  Data Path Delay:        0.170ns  (logic 0.058ns (34.118%)  route 0.112ns (65.882%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.096ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.084ns
+    Source Clock Delay      (SCD):    1.839ns
+    Clock Pessimism Removal (CPR):    0.149ns
+  Clock Net Delay (Source):      1.779ns (routing 0.832ns, distribution 0.947ns)
+  Clock Net Delay (Destination): 2.013ns (routing 0.913ns, distribution 1.100ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.036     0.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       1.779     1.839    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X98Y711        FDRE                                         r  core/ex_controller/mesh/mesh/pipe_b_11_0_bits_reg[6]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X98Y711        FDRE (Prop_HFF_SLICEL_C_Q)
+                                                      0.058     1.897 r  core/ex_controller/mesh/mesh/pipe_b_11_0_bits_reg[6]/Q
+                         net (fo=1, routed)           0.112     2.009    core/ex_controller/mesh/mesh/pipe_b_11_0_bits[6]
+    SLICE_X96Y712        FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_11_0_bits_reg[6]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.013     2.084    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X96Y712        FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_11_0_bits_reg[6]/C
+                         clock pessimism             -0.149     1.935    
+    SLICE_X96Y712        FDRE (Hold_GFF2_SLICEL_C_D)
+                                                      0.062     1.997    core/ex_controller/mesh/mesh/pipe_pipe_b_11_0_bits_reg[6]
+  -------------------------------------------------------------------
+                         required time                         -1.997    
+                         arrival time                           2.009    
+  -------------------------------------------------------------------
+                         slack                                  0.012    
+
+Slack (MET) :             0.012ns  (arrival time - required time)
+  Source:                 core/ex_controller/mesh/mesh/pipe_b_14_0_bits_reg[19]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            core/ex_controller/mesh/mesh/pipe_pipe_b_14_0_bits_reg[19]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             benchmark_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (benchmark_clk rise@0.000ns - benchmark_clk rise@0.000ns)
+  Data Path Delay:        0.169ns  (logic 0.059ns (34.911%)  route 0.110ns (65.089%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.095ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.215ns
+    Source Clock Delay      (SCD):    1.964ns
+    Clock Pessimism Removal (CPR):    0.156ns
+  Clock Net Delay (Source):      1.904ns (routing 0.832ns, distribution 1.072ns)
+  Clock Net Delay (Destination): 2.144ns (routing 0.913ns, distribution 1.231ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.036     0.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       1.904     1.964    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X73Y694        FDRE                                         r  core/ex_controller/mesh/mesh/pipe_b_14_0_bits_reg[19]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X73Y694        FDRE (Prop_BFF_SLICEL_C_Q)
+                                                      0.059     2.023 r  core/ex_controller/mesh/mesh/pipe_b_14_0_bits_reg[19]/Q
+                         net (fo=1, routed)           0.110     2.133    core/ex_controller/mesh/mesh/pipe_b_14_0_bits[19]
+    SLICE_X74Y693        FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_14_0_bits_reg[19]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.144     2.215    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X74Y693        FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_14_0_bits_reg[19]/C
+                         clock pessimism             -0.156     2.059    
+    SLICE_X74Y693        FDRE (Hold_GFF2_SLICEM_C_D)
+                                                      0.062     2.121    core/ex_controller/mesh/mesh/pipe_pipe_b_14_0_bits_reg[19]
+  -------------------------------------------------------------------
+                         required time                         -2.121    
+                         arrival time                           2.133    
+  -------------------------------------------------------------------
+                         slack                                  0.012    
+
+Slack (MET) :             0.012ns  (arrival time - required time)
+  Source:                 core/spad/reader/core/tlb_q/ram_reg[133]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            core/tlb/tlbArbOpt_io_in_1_bits_REG_tlb_req_vaddr_reg[15]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             benchmark_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (benchmark_clk rise@0.000ns - benchmark_clk rise@0.000ns)
+  Data Path Delay:        0.178ns  (logic 0.059ns (33.144%)  route 0.119ns (66.856%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.106ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.175ns
+    Source Clock Delay      (SCD):    1.922ns
+    Clock Pessimism Removal (CPR):    0.148ns
+  Clock Net Delay (Source):      1.862ns (routing 0.832ns, distribution 1.030ns)
+  Clock Net Delay (Destination): 2.104ns (routing 0.913ns, distribution 1.191ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.036     0.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       1.862     1.922    core/spad/reader/core/tlb_q/clock
+    SLR Crossing[1->2]   
+    SLICE_X66Y578        FDRE                                         r  core/spad/reader/core/tlb_q/ram_reg[133]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X66Y578        FDRE (Prop_BFF_SLICEL_C_Q)
+                                                      0.059     1.981 r  core/spad/reader/core/tlb_q/ram_reg[133]/Q
+                         net (fo=3, routed)           0.119     2.100    core/tlb/io_clients_1_req_bits_tlb_req_vaddr[15]
+    SLICE_X64Y577        FDRE                                         r  core/tlb/tlbArbOpt_io_in_1_bits_REG_tlb_req_vaddr_reg[15]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.104     2.175    core/tlb/clock
+    SLR Crossing[1->2]   
+    SLICE_X64Y577        FDRE                                         r  core/tlb/tlbArbOpt_io_in_1_bits_REG_tlb_req_vaddr_reg[15]/C
+                         clock pessimism             -0.148     2.027    
+    SLICE_X64Y577        FDRE (Hold_EFF_SLICEL_C_D)
+                                                      0.060     2.087    core/tlb/tlbArbOpt_io_in_1_bits_REG_tlb_req_vaddr_reg[15]
+  -------------------------------------------------------------------
+                         required time                         -2.087    
+                         arrival time                           2.100    
+  -------------------------------------------------------------------
+                         slack                                  0.012    
+
+Slack (MET) :             0.013ns  (arrival time - required time)
+  Source:                 core/ex_controller/mesh/mesh/pipe_b_43_0_bits_reg[25]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            core/ex_controller/mesh/mesh/pipe_pipe_b_43_0_bits_reg[25]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             benchmark_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (benchmark_clk rise@0.000ns - benchmark_clk rise@0.000ns)
+  Data Path Delay:        0.131ns  (logic 0.059ns (45.038%)  route 0.072ns (54.962%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.058ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.483ns
+    Source Clock Delay      (SCD):    2.197ns
+    Clock Pessimism Removal (CPR):    0.228ns
+  Clock Net Delay (Source):      2.137ns (routing 0.832ns, distribution 1.305ns)
+  Clock Net Delay (Destination): 2.412ns (routing 0.913ns, distribution 1.499ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.036     0.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.137     2.197    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X183Y602       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_b_43_0_bits_reg[25]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X183Y602       FDRE (Prop_GFF_SLICEL_C_Q)
+                                                      0.059     2.256 r  core/ex_controller/mesh/mesh/pipe_b_43_0_bits_reg[25]/Q
+                         net (fo=1, routed)           0.072     2.328    core/ex_controller/mesh/mesh/pipe_b_43_0_bits[25]
+    SLICE_X183Y601       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_43_0_bits_reg[25]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.412     2.483    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X183Y601       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_43_0_bits_reg[25]/C
+                         clock pessimism             -0.228     2.255    
+    SLICE_X183Y601       FDRE (Hold_GFF_SLICEL_C_D)
+                                                      0.060     2.315    core/ex_controller/mesh/mesh/pipe_pipe_b_43_0_bits_reg[25]
+  -------------------------------------------------------------------
+                         required time                         -2.315    
+                         arrival time                           2.328    
+  -------------------------------------------------------------------
+                         slack                                  0.013    
+
+Slack (MET) :             0.013ns  (arrival time - required time)
+  Source:                 core/ex_controller/mesh/mesh/pipe_b_20_0_bits_reg[12]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            core/ex_controller/mesh/mesh/pipe_pipe_b_20_0_bits_reg[12]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             benchmark_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (benchmark_clk rise@0.000ns - benchmark_clk rise@0.000ns)
+  Data Path Delay:        0.153ns  (logic 0.058ns (37.908%)  route 0.095ns (62.091%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.078ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.182ns
+    Source Clock Delay      (SCD):    1.947ns
+    Clock Pessimism Removal (CPR):    0.157ns
+  Clock Net Delay (Source):      1.887ns (routing 0.832ns, distribution 1.055ns)
+  Clock Net Delay (Destination): 2.111ns (routing 0.913ns, distribution 1.198ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.036     0.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       1.887     1.947    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X120Y716       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_b_20_0_bits_reg[12]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X120Y716       FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.058     2.005 r  core/ex_controller/mesh/mesh/pipe_b_20_0_bits_reg[12]/Q
+                         net (fo=1, routed)           0.095     2.100    core/ex_controller/mesh/mesh/pipe_b_20_0_bits[12]
+    SLICE_X119Y715       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_20_0_bits_reg[12]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y9 (CLOCK_ROOT)    net (fo=52650, routed)       2.111     2.182    core/ex_controller/mesh/mesh/clock
+    SLR Crossing[1->2]   
+    SLICE_X119Y715       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_20_0_bits_reg[12]/C
+                         clock pessimism             -0.157     2.025    
+    SLICE_X119Y715       FDRE (Hold_HFF2_SLICEL_C_D)
+                                                      0.062     2.087    core/ex_controller/mesh/mesh/pipe_pipe_b_20_0_bits_reg[12]
+  -------------------------------------------------------------------
+                         required time                         -2.087    
+                         arrival time                           2.100    
+  -------------------------------------------------------------------
+                         slack                                  0.013    
+
+
+
+

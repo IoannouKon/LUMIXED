@@ -1,0 +1,735 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2023.2 (lin64) Build 4029153 Fri Oct 13 20:13:54 MDT 2023
+| Date              : Thu Dec  3 15:26:43 2026
+| Host              : cheetara running 64-bit Ubuntu 20.04.6 LTS
+| Command           : report_timing_summary -report_unconstrained -file /var/tmp/lumixed-gemmini-mixed-20261202/raw/hardware/G88_W2_ID16/implementation-1796301153761360798/timing.rpt
+| Design            : RegisteredBoundary
+| Device            : xcu250-figd2104
+| Speed File        : -2  PRODUCTION 1.28 03-30-2022
+| Design State      : Routed
+| Temperature Grade : E
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (876)
+6. checking no_output_delay (224)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (876)
+--------------------------------
+ There are 876 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (224)
+---------------------------------
+ There are 224 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      2.631        0.000                      0               141265        0.011        0.000                      0               141265        9.468        0.000                       0                 51417  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock          Waveform(ns)       Period(ns)      Frequency(MHz)
+-----          ------------       ----------      --------------
+benchmark_clk  {0.000 10.000}     20.000          50.000          
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock              WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----              -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+benchmark_clk        2.631        0.000                      0               141265        0.011        0.000                      0               141265        9.468        0.000                       0                 51417  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group     From Clock     To Clock     
+----------     ----------     --------     
+(none)         benchmark_clk                 
+(none)                        benchmark_clk  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  benchmark_clk
+  To Clock:  benchmark_clk
+
+Setup :            0  Failing Endpoints,  Worst Slack        2.631ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.011ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        9.468ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             2.631ns  (required time - arrival time)
+  Source:                 core/ex_controller/mesh/mesh/r_80_0_bits_reg[11]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            core/ex_controller/mesh/mesh/pipe_b_20_0_bits_reg[12]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             benchmark_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (benchmark_clk rise@20.000ns - benchmark_clk rise@0.000ns)
+  Data Path Delay:        17.327ns  (logic 5.653ns (32.625%)  route 11.674ns (67.375%))
+  Logic Levels:           47  (CARRY8=10 LUT1=1 LUT2=3 LUT3=6 LUT4=3 LUT5=5 LUT6=19)
+  Clock Path Skew:        -0.032ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.204ns = ( 22.204 - 20.000 ) 
+    Source Clock Delay      (SCD):    2.349ns
+    Clock Pessimism Removal (CPR):    0.114ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      2.278ns (routing 1.048ns, distribution 1.230ns)
+  Clock Net Delay (Destination): 2.144ns (routing 0.953ns, distribution 1.191ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y5 (CLOCK_ROOT)    net (fo=51968, routed)       2.278     2.349    core/ex_controller/mesh/mesh/clock
+    SLICE_X77Y389        FDRE                                         r  core/ex_controller/mesh/mesh/r_80_0_bits_reg[11]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X77Y389        FDRE (Prop_DFF2_SLICEM_C_Q)
+                                                      0.080     2.429 f  core/ex_controller/mesh/mesh/r_80_0_bits_reg[11]/Q
+                         net (fo=6, routed)           2.547     4.976    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/io_activation[11]
+    SLICE_X158Y434       LUT4 (Prop_D6LUT_SLICEL_I1_O)
+                                                      0.146     5.122 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_314/O
+                         net (fo=7, routed)           0.153     5.275    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_314_n_0
+    SLICE_X159Y435       LUT6 (Prop_C6LUT_SLICEL_I2_O)
+                                                      0.146     5.421 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_201/O
+                         net (fo=6, routed)           0.095     5.517    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_201_n_0
+    SLICE_X158Y435       LUT6 (Prop_C6LUT_SLICEL_I0_O)
+                                                      0.035     5.552 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_285/O
+                         net (fo=5, routed)           0.089     5.641    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_285_n_0
+    SLICE_X157Y435       LUT5 (Prop_C5LUT_SLICEM_I4_O)
+                                                      0.111     5.752 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_464/O
+                         net (fo=13, routed)          0.253     6.004    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_464_n_0
+    SLICE_X160Y437       LUT4 (Prop_D5LUT_SLICEL_I1_O)
+                                                      0.133     6.137 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_436/O
+                         net (fo=4, routed)           0.135     6.273    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_436_n_0
+    SLICE_X161Y437       LUT6 (Prop_F6LUT_SLICEM_I1_O)
+                                                      0.148     6.421 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_389/O
+                         net (fo=2, routed)           0.174     6.595    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_389_n_0
+    SLICE_X159Y439       LUT5 (Prop_A6LUT_SLICEL_I4_O)
+                                                      0.149     6.744 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_331/O
+                         net (fo=1, routed)           0.009     6.753    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_331_n_0
+    SLICE_X159Y439       CARRY8 (Prop_CARRY8_SLICEL_S[0]_CO[7])
+                                                      0.190     6.943 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_204/CO[7]
+                         net (fo=1, routed)           0.026     6.969    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_204_n_0
+    SLICE_X159Y440       CARRY8 (Prop_CARRY8_SLICEL_CI_CO[0])
+                                                      0.052     7.021 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_205/CO[0]
+                         net (fo=25, routed)          0.370     7.391    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_205_n_7
+    SLICE_X155Y435       LUT3 (Prop_A6LUT_SLICEL_I2_O)
+                                                      0.124     7.515 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_295/O
+                         net (fo=1, routed)           0.009     7.524    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_295_n_0
+    SLICE_X155Y435       CARRY8 (Prop_CARRY8_SLICEL_S[0]_O[2])
+                                                      0.132     7.656 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_167/O[2]
+                         net (fo=3, routed)           0.201     7.857    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_167_n_13
+    SLICE_X156Y435       LUT2 (Prop_B6LUT_SLICEM_I1_O)
+                                                      0.149     8.006 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_338/O
+                         net (fo=1, routed)           0.016     8.022    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_338_n_0
+    SLICE_X156Y435       CARRY8 (Prop_CARRY8_SLICEM_S[1]_CO[5])
+                                                      0.199     8.221 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_206/CO[5]
+                         net (fo=25, routed)          0.327     8.548    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/encoded4
+    SLICE_X158Y439       LUT6 (Prop_H6LUT_SLICEL_I1_O)
+                                                      0.150     8.698 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_187/O
+                         net (fo=3, routed)           0.270     8.968    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_187_n_0
+    SLICE_X156Y437       LUT3 (Prop_C5LUT_SLICEM_I1_O)
+                                                      0.099     9.067 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_84/O
+                         net (fo=7, routed)           0.265     9.332    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_84_n_0
+    SLICE_X157Y440       LUT6 (Prop_F6LUT_SLICEM_I4_O)
+                                                      0.123     9.455 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_181/O
+                         net (fo=1, routed)           0.062     9.517    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_181_n_0
+    SLICE_X157Y440       LUT6 (Prop_B6LUT_SLICEM_I5_O)
+                                                      0.149     9.666 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_80/O
+                         net (fo=28, routed)          0.283     9.949    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_80_n_0
+    SLICE_X155Y438       LUT6 (Prop_C6LUT_SLICEL_I4_O)
+                                                      0.050     9.999 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_69/O
+                         net (fo=4, routed)           0.093    10.092    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_69_n_0
+    SLICE_X155Y438       LUT2 (Prop_D5LUT_SLICEL_I0_O)
+                                                      0.096    10.188 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add_i_5/O
+                         net (fo=5, routed)           0.479    10.667    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_a_sExp[5]
+    SLICE_X153Y448       LUT2 (Prop_F6LUT_SLICEL_I0_O)
+                                                      0.148    10.815 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[5]_INST_0_i_6/O
+                         net (fo=1, routed)           0.011    10.826    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[5]_INST_0_i_6_n_0
+    SLICE_X153Y448       CARRY8 (Prop_CARRY8_SLICEL_S[5]_CO[7])
+                                                      0.155    10.981 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[5]_INST_0_i_2/CO[7]
+                         net (fo=1, routed)           0.026    11.007    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[5]_INST_0_i_2_n_0
+    SLICE_X153Y449       CARRY8 (Prop_CARRY8_SLICEL_CI_CO[1])
+                                                      0.042    11.049 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[5]_INST_0_i_1/CO[1]
+                         net (fo=177, routed)         0.359    11.408    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[5]_INST_0_i_1_n_6
+    SLICE_X154Y443       LUT6 (Prop_C6LUT_SLICEM_I1_O)
+                                                      0.051    11.459 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sig[6]_INST_0_i_8/O
+                         net (fo=2, routed)           0.341    11.800    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sig[6]_INST_0_i_8_n_0
+    SLICE_X156Y443       LUT3 (Prop_E6LUT_SLICEM_I0_O)
+                                                      0.124    11.924 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sig[6]_INST_0_i_15/O
+                         net (fo=1, routed)           0.014    11.938    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sig[6]_INST_0_i_15_n_0
+    SLICE_X156Y443       CARRY8 (Prop_CARRY8_SLICEM_S[4]_CO[7])
+                                                      0.156    12.094 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sig[6]_INST_0_i_3/CO[7]
+                         net (fo=1, routed)           0.026    12.120    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sig[6]_INST_0_i_3_n_0
+    SLICE_X156Y444       CARRY8 (Prop_CARRY8_SLICEM_CI_O[1])
+                                                      0.076    12.196 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[4]_INST_0_i_9/O[1]
+                         net (fo=5, routed)           0.241    12.437    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[4]_INST_0_i_9_n_14
+    SLICE_X158Y445       LUT1 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.124    12.561 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[4]_INST_0_i_37/O
+                         net (fo=1, routed)           0.009    12.570    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[4]_INST_0_i_37_n_0
+    SLICE_X158Y445       CARRY8 (Prop_CARRY8_SLICEL_S[1]_CO[7])
+                                                      0.186    12.756 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[4]_INST_0_i_10/CO[7]
+                         net (fo=1, routed)           0.026    12.782    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[4]_INST_0_i_10_n_0
+    SLICE_X158Y446       CARRY8 (Prop_CARRY8_SLICEL_CI_O[6])
+                                                      0.103    12.885 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[4]_INST_0_i_11/O[6]
+                         net (fo=2, routed)           0.286    13.170    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/_close_sigSum_T_40[23]
+    SLICE_X157Y445       LUT5 (Prop_C5LUT_SLICEM_I4_O)
+                                                      0.159    13.329 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[2]_INST_0_i_6/O
+                         net (fo=3, routed)           0.246    13.575    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/close_normDistReduced22
+    SLICE_X158Y442       LUT3 (Prop_D5LUT_SLICEL_I0_O)
+                                                      0.096    13.671 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sig[24]_INST_0_i_10/O
+                         net (fo=1, routed)           0.164    13.835    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sig[24]_INST_0_i_10_n_0
+    SLICE_X158Y443       LUT6 (Prop_F6LUT_SLICEL_I4_O)
+                                                      0.089    13.924 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sig[24]_INST_0_i_2/O
+                         net (fo=30, routed)          0.419    14.343    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/close_normDistReduced2[0]
+    SLICE_X156Y452       LUT6 (Prop_H6LUT_SLICEM_I5_O)
+                                                      0.125    14.468 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[3]_INST_0_i_1/O
+                         net (fo=4, routed)           0.375    14.843    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[3]_INST_0_i_1_n_0
+    SLICE_X154Y449       LUT6 (Prop_G6LUT_SLICEM_I2_O)
+                                                      0.037    14.880 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[9]_INST_0_i_2/O
+                         net (fo=3, routed)           0.156    15.036    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[9]_INST_0_i_2_n_0
+    SLICE_X154Y450       LUT6 (Prop_G6LUT_SLICEM_I2_O)
+                                                      0.123    15.159 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/addRawFN/io_rawOut_sExp[7]_INST_0/O
+                         net (fo=38, routed)          0.493    15.652    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_in_sExp[7]
+    SLICE_X160Y450       LUT5 (Prop_D5LUT_SLICEL_I4_O)
+                                                      0.157    15.809 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[24]_INST_0_i_17/O
+                         net (fo=11, routed)          0.236    16.045    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[24]_INST_0_i_17_n_0
+    SLICE_X160Y453       LUT6 (Prop_F6LUT_SLICEL_I5_O)
+                                                      0.035    16.080 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[24]_INST_0_i_4/O
+                         net (fo=5, routed)           0.244    16.324    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[24]_INST_0_i_4_n_0
+    SLICE_X159Y452       LUT6 (Prop_C6LUT_SLICEL_I0_O)
+                                                      0.123    16.447 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[24]_INST_0_i_18/O
+                         net (fo=1, routed)           0.087    16.534    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[24]_INST_0_i_18_n_0
+    SLICE_X160Y452       LUT6 (Prop_C6LUT_SLICEL_I0_O)
+                                                      0.096    16.630 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[24]_INST_0_i_5/O
+                         net (fo=27, routed)          0.208    16.838    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[24]_INST_0_i_5_n_0
+    SLICE_X159Y453       LUT6 (Prop_F6LUT_SLICEL_I2_O)
+                                                      0.148    16.986 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[24]_INST_0_i_1/O
+                         net (fo=6, routed)           0.210    17.196    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[24]_INST_0_i_1_n_0
+    SLICE_X157Y454       LUT4 (Prop_D5LUT_SLICEM_I1_O)
+                                                      0.158    17.354 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[28]_INST_0_i_1/O
+                         net (fo=11, routed)          0.145    17.499    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[28]_INST_0_i_1_n_0
+    SLICE_X159Y454       LUT6 (Prop_C6LUT_SLICEL_I3_O)
+                                                      0.096    17.595 f  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[30]_INST_0_i_3/O
+                         net (fo=24, routed)          0.256    17.851    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[30]_INST_0_i_3_n_0
+    SLICE_X156Y453       LUT5 (Prop_E6LUT_SLICEM_I3_O)
+                                                      0.124    17.975 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/add/roundRawFNToRecFN/roundAnyRawFNToRecFN/io_out[30]_INST_0/O
+                         net (fo=12, routed)          0.410    18.386    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/_add_io_out[30]
+    SLICE_X154Y454       LUT3 (Prop_H5LUT_SLICEM_I1_O)
+                                                      0.161    18.547 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/io_result[22]_INST_0_i_2/O
+                         net (fo=5, routed)           0.185    18.732    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/io_result[22]_INST_0_i_2_n_0
+    SLICE_X154Y455       LUT6 (Prop_H6LUT_SLICEM_I4_O)
+                                                      0.101    18.833 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/io_result[14]_INST_0_i_2/O
+                         net (fo=2, routed)           0.283    19.116    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/io_result[14]_INST_0_i_2_n_0
+    SLICE_X155Y457       LUT3 (Prop_D5LUT_SLICEL_I0_O)
+                                                      0.110    19.226 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/io_result[12]_INST_0_i_1/O
+                         net (fo=2, routed)           0.302    19.528    core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/io_result[12]_INST_0_i_1_n_0
+    SLICE_X154Y456       LUT6 (Prop_B6LUT_SLICEM_I0_O)
+                                                      0.089    19.617 r  core/ex_controller/mesh/mesh/mesh_3_2/tile_0_0/mac_unit/mixed/io_result[12]_INST_0/O
+                         net (fo=1, routed)           0.059    19.676    core/ex_controller/mesh/mesh/_mesh_3_2_io_out_b_0_bits[12]
+    SLICE_X154Y456       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_b_20_0_bits_reg[12]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                     20.000    20.000 r  
+                                                      0.000    20.000 r  clock (IN)
+                         net (fo=0)                   0.036    20.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024    20.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y5 (CLOCK_ROOT)    net (fo=51968, routed)       2.144    22.204    core/ex_controller/mesh/mesh/clock
+    SLICE_X154Y456       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_b_20_0_bits_reg[12]/C
+                         clock pessimism              0.114    22.318    
+                         clock uncertainty           -0.035    22.282    
+    SLICE_X154Y456       FDRE (Setup_BFF_SLICEM_C_D)
+                                                      0.025    22.307    core/ex_controller/mesh/mesh/pipe_b_20_0_bits_reg[12]
+  -------------------------------------------------------------------
+                         required time                         22.307    
+                         arrival time                         -19.676    
+  -------------------------------------------------------------------
+                         slack                                  2.631    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.011ns  (arrival time - required time)
+  Source:                 core/ex_controller/mesh/mesh/pipe_b_36_0_bits_reg[5]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            core/ex_controller/mesh/mesh/pipe_pipe_b_36_0_bits_reg[5]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             benchmark_clk
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (benchmark_clk rise@0.000ns - benchmark_clk rise@0.000ns)
+  Data Path Delay:        0.288ns  (logic 0.059ns (20.486%)  route 0.229ns (79.514%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.217ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.679ns
+    Source Clock Delay      (SCD):    2.348ns
+    Clock Pessimism Removal (CPR):    0.114ns
+  Clock Net Delay (Source):      2.288ns (routing 0.953ns, distribution 1.335ns)
+  Clock Net Delay (Destination): 2.608ns (routing 1.048ns, distribution 1.560ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.036     0.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y5 (CLOCK_ROOT)    net (fo=51968, routed)       2.288     2.348    core/ex_controller/mesh/mesh/clock
+    SLICE_X190Y419       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_b_36_0_bits_reg[5]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X190Y419       FDRE (Prop_BFF_SLICEL_C_Q)
+                                                      0.059     2.407 r  core/ex_controller/mesh/mesh/pipe_b_36_0_bits_reg[5]/Q
+                         net (fo=1, routed)           0.229     2.636    core/ex_controller/mesh/mesh/pipe_b_36_0_bits[5]
+    SLICE_X190Y420       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_36_0_bits_reg[5]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y5 (CLOCK_ROOT)    net (fo=51968, routed)       2.608     2.679    core/ex_controller/mesh/mesh/clock
+    SLICE_X190Y420       FDRE                                         r  core/ex_controller/mesh/mesh/pipe_pipe_b_36_0_bits_reg[5]/C
+                         clock pessimism             -0.114     2.565    
+    SLICE_X190Y420       FDRE (Hold_EFF_SLICEL_C_D)
+                                                      0.060     2.625    core/ex_controller/mesh/mesh/pipe_pipe_b_36_0_bits_reg[5]
+  -------------------------------------------------------------------
+                         required time                         -2.625    
+                         arrival time                           2.636    
+  -------------------------------------------------------------------
+                         slack                                  0.011    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         benchmark_clk
+Waveform(ns):       { 0.000 10.000 }
+Period(ns):         20.000
+Sources:            { clock }
+
+Check Type        Corner  Lib Pin     Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location        Pin
+Min Period        n/a     BUFGCE/I    n/a            1.290         20.000      18.710     BUFGCE_X0Y183   PPA_GLOBAL_CLOCK_BUFFER/I
+Low Pulse Width   Slow    SRL16E/CLK  n/a            0.532         10.000      9.468      SLICE_X111Y404  core/ex_controller/mesh/RegShifted_r_102_0_bits_reg[0]_srl11/CLK
+High Pulse Width  Slow    SRL16E/CLK  n/a            0.532         10.000      9.468      SLICE_X111Y404  core/ex_controller/mesh/RegShifted_r_102_0_bits_reg[0]_srl11/CLK
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  benchmark_clk
+  To Clock:  
+
+Max Delay           224 Endpoints
+Min Delay           224 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 auto_spad_id_out_a_bits_data_reg[29]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            auto_spad_id_out_a_bits_data[29]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        0.080ns  (logic 0.080ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      2.323ns (routing 1.048ns, distribution 1.275ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.043     0.043    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.028     0.071 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y5 (CLOCK_ROOT)    net (fo=51968, routed)       2.323     2.394    clock
+    SLICE_X61Y362        FDRE                                         r  auto_spad_id_out_a_bits_data_reg[29]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X61Y362        FDRE (Prop_AFF2_SLICEM_C_Q)
+                                                      0.080     2.474 r  auto_spad_id_out_a_bits_data_reg[29]/Q
+                         net (fo=0)                   0.000     2.474    auto_spad_id_out_a_bits_data[29]
+                                                                      r  auto_spad_id_out_a_bits_data[29] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 io_ptw_0_req_bits_bits_addr_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            io_ptw_0_req_bits_bits_addr[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.039ns  (logic 0.039ns (100.000%)  route 0.000ns (0.000%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      1.131ns (routing 0.577ns, distribution 0.554ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.025     0.025    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.017     0.042 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y5 (CLOCK_ROOT)    net (fo=51968, routed)       1.131     1.173    clock
+    SLICE_X99Y333        FDRE                                         r  io_ptw_0_req_bits_bits_addr_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X99Y333        FDRE (Prop_HFF2_SLICEM_C_Q)
+                                                      0.039     1.212 r  io_ptw_0_req_bits_bits_addr_reg[0]/Q
+                         net (fo=0)                   0.000     1.212    io_ptw_0_req_bits_bits_addr[0]
+                                                                      r  io_ptw_0_req_bits_bits_addr[0] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  benchmark_clk
+
+Max Delay          1098 Endpoints
+Min Delay          1098 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 core/mod/ld_input/p_0_in/DSP_A_B_DATA_INST/A2_DATA[26]
+                            (internal pin)
+  Destination:            core/mod/ld_input/command_p/stages_0_dram_addr_reg[35]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        6.995ns  (logic 4.539ns (64.886%)  route 2.456ns (35.114%))
+  Logic Levels:           22  (CARRY8=4 DSP_A_B_DATA=1 DSP_ALU=3 DSP_C_DATA=1 DSP_M_DATA=2 DSP_MULTIPLIER=2 DSP_OUTPUT=3 DSP_PREADD_DATA=2 LUT2=2 LUT4=1 LUT5=1)
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Destination): 2.011ns (routing 0.953ns, distribution 1.058ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    DSP48E2_X9Y98        DSP_A_B_DATA                 0.000     0.000 r  core/mod/ld_input/p_0_in/DSP_A_B_DATA_INST/A2_DATA[26]
+                         net (fo=1, routed)           0.000     0.000    core/mod/ld_input/p_0_in/DSP_A_B_DATA.A2_DATA<26>
+    DSP48E2_X9Y98        DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_A2_DATA[26]_A2A1[26])
+                                                      0.076     0.076 r  core/mod/ld_input/p_0_in/DSP_PREADD_DATA_INST/A2A1[26]
+                         net (fo=1, routed)           0.000     0.076    core/mod/ld_input/p_0_in/DSP_PREADD_DATA.A2A1<26>
+    DSP48E2_X9Y98        DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_A2A1[26]_V[26])
+                                                      0.507     0.583 f  core/mod/ld_input/p_0_in/DSP_MULTIPLIER_INST/V[26]
+                         net (fo=1, routed)           0.000     0.583    core/mod/ld_input/p_0_in/DSP_MULTIPLIER.V<26>
+    DSP48E2_X9Y98        DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_V[26]_V_DATA[26])
+                                                      0.046     0.629 r  core/mod/ld_input/p_0_in/DSP_M_DATA_INST/V_DATA[26]
+                         net (fo=1, routed)           0.000     0.629    core/mod/ld_input/p_0_in/DSP_M_DATA.V_DATA<26>
+    DSP48E2_X9Y98        DSP_ALU (Prop_DSP_ALU_DSP48E2_V_DATA[26]_ALU_OUT[26])
+                                                      0.571     1.200 f  core/mod/ld_input/p_0_in/DSP_ALU_INST/ALU_OUT[26]
+                         net (fo=1, routed)           0.000     1.200    core/mod/ld_input/p_0_in/DSP_ALU.ALU_OUT<26>
+    DSP48E2_X9Y98        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[26]_P[26])
+                                                      0.109     1.309 r  core/mod/ld_input/p_0_in/DSP_OUTPUT_INST/P[26]
+                         net (fo=1, routed)           0.224     1.533    core/mod/ld_input/p_0_in__0/C[0]
+    DSP48E2_X9Y99        DSP_C_DATA (Prop_DSP_C_DATA_DSP48E2_C[0]_C_DATA[0])
+                                                      0.105     1.638 r  core/mod/ld_input/p_0_in__0/DSP_C_DATA_INST/C_DATA[0]
+                         net (fo=2, routed)           0.000     1.638    core/mod/ld_input/p_0_in__0/DSP_C_DATA.C_DATA<0>
+    DSP48E2_X9Y99        DSP_ALU (Prop_DSP_ALU_DSP48E2_C_DATA[0]_ALU_OUT[0])
+                                                      0.585     2.223 f  core/mod/ld_input/p_0_in__0/DSP_ALU_INST/ALU_OUT[0]
+                         net (fo=1, routed)           0.000     2.223    core/mod/ld_input/p_0_in__0/DSP_ALU.ALU_OUT<0>
+    DSP48E2_X9Y99        DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[0]_P[0])
+                                                      0.109     2.332 r  core/mod/ld_input/p_0_in__0/DSP_OUTPUT_INST/P[0]
+                         net (fo=4, routed)           0.361     2.693    core/mod/ld_input/p_0_in__0_n_105
+    SLICE_X71Y248        LUT4 (Prop_C5LUT_SLICEM_I3_O)
+                                                      0.111     2.804 r  core/mod/ld_input/p_2_in_i_6/O
+                         net (fo=2, routed)           0.422     3.226    core/mod/ld_input/p_2_in_i_6_n_0
+    SLICE_X71Y248        CARRY8 (Prop_CARRY8_SLICEM_DI[3]_O[5])
+                                                      0.182     3.408 f  core/mod/ld_input/p_2_in_i_1/O[5]
+                         net (fo=1, routed)           0.424     3.832    core/mod/ld_input/p_2_in__0/B[3]
+    DSP48E2_X10Y99       DSP_A_B_DATA (Prop_DSP_A_B_DATA_DSP48E2_B[3]_B2_DATA[3])
+                                                      0.151     3.983 r  core/mod/ld_input/p_2_in__0/DSP_A_B_DATA_INST/B2_DATA[3]
+                         net (fo=1, routed)           0.000     3.983    core/mod/ld_input/p_2_in__0/DSP_A_B_DATA.B2_DATA<3>
+    DSP48E2_X10Y99       DSP_PREADD_DATA (Prop_DSP_PREADD_DATA_DSP48E2_B2_DATA[3]_B2B1[3])
+                                                      0.073     4.056 r  core/mod/ld_input/p_2_in__0/DSP_PREADD_DATA_INST/B2B1[3]
+                         net (fo=1, routed)           0.000     4.056    core/mod/ld_input/p_2_in__0/DSP_PREADD_DATA.B2B1<3>
+    DSP48E2_X10Y99       DSP_MULTIPLIER (Prop_DSP_MULTIPLIER_DSP48E2_B2B1[3]_U[2])
+                                                      0.574     4.630 f  core/mod/ld_input/p_2_in__0/DSP_MULTIPLIER_INST/U[2]
+                         net (fo=1, routed)           0.000     4.630    core/mod/ld_input/p_2_in__0/DSP_MULTIPLIER.U<2>
+    DSP48E2_X10Y99       DSP_M_DATA (Prop_DSP_M_DATA_DSP48E2_U[2]_U_DATA[2])
+                                                      0.047     4.677 r  core/mod/ld_input/p_2_in__0/DSP_M_DATA_INST/U_DATA[2]
+                         net (fo=1, routed)           0.000     4.677    core/mod/ld_input/p_2_in__0/DSP_M_DATA.U_DATA<2>
+    DSP48E2_X10Y99       DSP_ALU (Prop_DSP_ALU_DSP48E2_U_DATA[2]_ALU_OUT[2])
+                                                      0.585     5.262 f  core/mod/ld_input/p_2_in__0/DSP_ALU_INST/ALU_OUT[2]
+                         net (fo=1, routed)           0.000     5.262    core/mod/ld_input/p_2_in__0/DSP_ALU.ALU_OUT<2>
+    DSP48E2_X10Y99       DSP_OUTPUT (Prop_DSP_OUTPUT_DSP48E2_ALU_OUT[2]_P[2])
+                                                      0.109     5.371 r  core/mod/ld_input/p_2_in__0/DSP_OUTPUT_INST/P[2]
+                         net (fo=1, routed)           0.339     5.710    core/mod/ld_input/p_2_in__1[28]
+    SLICE_X76Y249        LUT2 (Prop_E6LUT_SLICEM_I1_O)
+                                                      0.148     5.858 r  core/mod/ld_input/command_p_i_307/O
+                         net (fo=1, routed)           0.014     5.872    core/mod/ld_input/command_p_i_307_n_0
+    SLICE_X76Y249        CARRY8 (Prop_CARRY8_SLICEM_S[4]_O[5])
+                                                      0.095     5.967 r  core/mod/ld_input/command_p_i_163/O[5]
+                         net (fo=2, routed)           0.261     6.227    core/mod/ld_input/A[31]
+    SLICE_X75Y250        LUT2 (Prop_G6LUT_SLICEL_I0_O)
+                                                      0.123     6.350 r  core/mod/ld_input/command_p_i_165/O
+                         net (fo=1, routed)           0.008     6.358    core/mod/ld_input/command_p_i_165_n_0
+    SLICE_X75Y250        CARRY8 (Prop_CARRY8_SLICEL_S[6]_CO[7])
+                                                      0.115     6.473 r  core/mod/ld_input/command_p_i_94/CO[7]
+                         net (fo=1, routed)           0.026     6.499    core/mod/ld_input/command_p_i_94_n_0
+    SLICE_X75Y251        CARRY8 (Prop_CARRY8_SLICEL_CI_O[2])
+                                                      0.067     6.566 r  core/mod/ld_input/command_p_i_93/O[2]
+                         net (fo=1, routed)           0.306     6.872    core/mod/ld_input/command_p_i_93_n_13
+    SLICE_X72Y251        LUT5 (Prop_D6LUT_SLICEM_I4_O)
+                                                      0.051     6.923 r  core/mod/ld_input/command_p_i_36/O
+                         net (fo=1, routed)           0.072     6.995    core/mod/ld_input/command_p/io_in_bits_dram_addr[35]
+    SLICE_X72Y251        FDRE                                         r  core/mod/ld_input/command_p/stages_0_dram_addr_reg[35]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.036     0.036    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.024     0.060 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y5 (CLOCK_ROOT)    net (fo=51968, routed)       2.011     2.071    core/mod/ld_input/command_p/clock
+    SLICE_X72Y251        FDRE                                         r  core/mod/ld_input/command_p/stages_0_dram_addr_reg[35]/C
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 auto_spad_id_out_d_bits_data[19]
+                            (input port)
+  Destination:            core_auto_spad_id_out_d_bits_data_reg[19]/D
+                            (rising edge-triggered cell FDRE clocked by benchmark_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.007ns  (logic 0.000ns (0.000%)  route 0.007ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        1.355ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.355ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+  Clock Net Delay (Destination): 1.306ns (routing 0.645ns, distribution 0.661ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  auto_spad_id_out_d_bits_data[19] (IN)
+                         net (fo=0)                   0.007     0.007    auto_spad_id_out_d_bits_data[19]
+    SLICE_X113Y378       FDRE                                         r  core_auto_spad_id_out_d_bits_data_reg[19]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock benchmark_clk rise edge)
+                                                      0.000     0.000 r  
+                                                      0.000     0.000 r  clock (IN)
+                         net (fo=0)                   0.030     0.030    PPA_GLOBAL_CLOCK_INPUT
+    BUFGCE_X0Y183        BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.019     0.049 r  PPA_GLOBAL_CLOCK_BUFFER/O
+    X3Y5 (CLOCK_ROOT)    net (fo=51968, routed)       1.306     1.355    clock
+    SLICE_X113Y378       FDRE                                         r  core_auto_spad_id_out_d_bits_data_reg[19]/C
+
+
+
+
+
