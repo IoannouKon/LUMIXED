@@ -1,6 +1,6 @@
 # LUMIXED Python cycle model v8.1
 
-`Model.py` is self-contained: the original INT16/FP16 event simulator, the latest validated FP32 predictor, its calibration coefficients, and calibration/cross-validation routines are in this one Python file. No sibling module or calibration JSON is required for ordinary predictions. Python 3.10+ and the standard library suffice.
+`Model.py` retains the v8.1 estimator: the original INT16/FP16 event simulator, the archived FP32 predictor, its calibration coefficients, and calibration/cross-validation routines are in this one Python file. No sibling module or calibration JSON is required for ordinary predictions. Python 3.10+ and the standard library suffice. Calibration and cross-validation use the byte-identical historical CSVs retained in [data/](data/README.md); repository organization does not change model semantics or promote the later research estimator.
 
 FP32 is an **empirical stage-calibrated predictor**, not a cycle-exact TileLink/cache simulation. The accuracy below is prediction error (MAPE), not numerical-output error or an accelerator speedup.
 
@@ -137,12 +137,12 @@ python3 generators/LUMIXED/Performance_Model/Model.py --validate \
   --include-cv-rows
 ```
 
-This reruns all three holdouts and writes accuracy JSON, held-out per-stage prediction CSVs and an optional external calibration file. It does not rewrite the embedded coefficients or any RTL/Verilator/Vivado data. Fit output is not used as a target when scoring held-out rows. Baseline v8 comparison figures and nested-selection evidence were generated during the external audit; only this model and README are committed.
+This reruns all three holdouts and writes accuracy JSON, held-out per-stage prediction CSVs and an optional external calibration file. It does not rewrite the embedded coefficients or any RTL/Verilator/Vivado data. Fit output is not used as a target when scoring held-out rows. Baseline v8 comparison figures and nested-selection evidence were generated during the external audit. The compact input CSVs are retained here with their provenance; the complete original evidence remains in the pinned research archive.
 
 Calibration sources:
 
-- [Group-scaled stage counters](../verification/QWEN_RESULTS_GROUP_SCALED/matmul_stage_cycles.csv), SHA256 `177bce7018f7612c8bdbc48c8ebc8a7d16cdbb8e4c502838b2f230baffb6ee77`.
-- [Unscaled stage counters](../verification/QWEN_RESULTS_UNSCALED/matmul_stage_cycles.csv), SHA256 `dbe355784e6157d1933923c7f4e1b0cd1f384021a6e457632054753d715f7423`.
+- [Group-scaled stage counters](data/QWEN_RESULTS_GROUP_SCALED/matmul_stage_cycles.csv), SHA256 `177bce7018f7612c8bdbc48c8ebc8a7d16cdbb8e4c502838b2f230baffb6ee77`.
+- [Unscaled stage counters](data/QWEN_RESULTS_UNSCALED/matmul_stage_cycles.csv), SHA256 `dbe355784e6157d1933923c7f4e1b0cd1f384021a6e457632054753d715f7423`.
 - Benchmark source revision: Chipyard `6bffd7742b6e5e12ab08503215801ce5a31da324`.
 - Original event model: IoannouKon/LUMAX `7b6e6c8c9f8484693180fe4b5806f4a58ba6984d`, `Performance Modeling/Model.py` (v7).
 - FP32 extension/calibration: supplied `LUMIXED_Cycle_Model_FP32_v8.zip`, validated and extended to v8.1.
@@ -184,4 +184,4 @@ Uniform arrivals and an unbounded abstract backlog approximate overlap. The esti
 
 The original INT16/FP16 event-model API remains unchanged and does not gain group-scaling support from this update. The sharing option applies to the FP32 predictor.
 
-Run `python3 generators/LUMIXED/Performance_Model/test_group_scale_ys.py` for parameter/CLI checks, analytical overlap cases, stage accounting, two legacy-model examples and exact compatibility of all 240 archived full-parallel predictions against revision 39dbffeb. No additional RTL simulation or synthesis was run for this model update.
+The historical `test_group_scale_ys.py` integration test was not included in this repository snapshot. Use the supported prediction examples and the calibration/cross-validation command above; they do not depend on that external test. No additional RTL simulation or synthesis was run for this model update.

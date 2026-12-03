@@ -2874,7 +2874,7 @@ def load_rows(repo):
     repo=Path(repo).resolve()
     out=[]; sources={}
     for mode,dirname in ((True,'QWEN_RESULTS_GROUP_SCALED'),(False,'QWEN_RESULTS_UNSCALED')):
-        path=repo/'generators/LUMIXED/verification'/dirname/'matmul_stage_cycles.csv'
+        path=repo/'generators/LUMIXED/Performance_Model/data'/dirname/'matmul_stage_cycles.csv'
         if not path.is_file(): raise FileNotFoundError(path)
         sources[dirname]={'relative_path':str(path.relative_to(repo)),'sha256':digest(path)}
         with path.open(newline='') as stream:
