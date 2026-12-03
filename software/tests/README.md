@@ -1,87 +1,162 @@
 # LUMIXED bare-metal tests
 
-The runner reads hardware geometry and arithmetic mode from Config.scala.
-Source the Chipyard workspace environment before running it. Changing
-build-time parameters requires rebuilding the simulator.
+Run a synthetic matrix multiplication through Rocket, the RoCC interface, and
+LUMIXED RTL in Verilator. The runner builds the C program, prepares its inputs,
+runs the simulator, and checks every output. Begin with the
+[Chipyard setup guide](../../docs/setup.md); this script expects the repository
+at `<chipyard>/generators/LUMIXED` and the Chipyard toolchain environment loaded.
 
-## Activation precision
+## Quick start
 
-    FP_ACTIVATIONS = true,
-    FP_BITS        = 32, // 16 or 32
-    INT_BITS       = 16, // Integer lane width; ignored in floating-point mode.
+The checked-in [Config.scala](../../src/main/scala/Config.scala) selects FP32
+activations, exact accumulation (`ROUNDED_ACCUMULATION=false`), and deferred
+FP16 group scaling. From the Chipyard workspace:
 
-XBitWidth is derived from FP_BITS in floating-point mode. Weights remain signed
-W8/W4/W2 integers; output words contain raw FP32 bits. With FP_ACTIVATIONS=false,
-integer activation lanes use INT_BITS (8 or 16).
+```bash
+cd generators/LUMIXED/software/tests/src
+GROUP_SIZE=128 FAST_VECTORS=1 REBUILD=1 bash ./run_param_test.sh 2 256 4 32 8
+GROUP_SIZE=128 FAST_VECTORS=1 REBUILD=0 bash ./run_param_test.sh 2 256 4 32 4
+GROUP_SIZE=128 FAST_VECTORS=1 REBUILD=0 bash ./run_param_test.sh 2 256 4 32 2
+```
 
-The LUT computes integer significand products. Exact accumulators use 24
-fractional bits for FP16 activations or 149 for FP32. Output conversion rounds
-once to FP32, nearest/ties-to-even, with gradual underflow and overflow to
-infinity. Exact cancellation returns +0; unscaled NaNs are canonicalized.
+Each command computes `X[2,256] * W[256,4]`, using two K groups of 128 terms.
+The first command rebuilds the simulator; the next two reuse it with different
+runtime weight precisions. The C harness is recompiled for each precision;
+changing `W_BITS` does not require an RTL rebuild. These are synthetic smoke
+tests, not model inference.
+If you change the hardware configuration, rebuild before using `REBUILD=0`.
 
-## Per-group scaling
+The runner updates dimension, precision, and geometry macros in
+`src/lumixed_matmul_test.c` and creates local vectors, firmware, and logs.
+Use separate working copies for concurrent runs.
 
-Select at most one of GROUP_SCALE_ALIGNED and GROUP_SCALE_DEFERRED.
-Both implement the same exact mathematical result:
+## Arguments and settings
 
-    O[r,n] = FP32_RNE(sum_g scale[g,n] * sum_(k in group g) X[r,k] * W[k,n])
+```text
+bash ./run_param_test.sh RIN CIN COUT [IN_BITS=16] [W_BITS=8] [debug]
+```
 
-Scales remain finite **FP16**, including when activations are FP32. Store them
-group-major as [ceil(K/G)][N], pad only the final DMA beat, and align the scale
-array to 8 bytes. GROUP_SIZE=32, 64, or 128 selects G at runtime.
+| Argument | Meaning |
+|---|---|
+| `RIN CIN COUT` | Positive matrix dimensions `R K N`; they must fit the hardware's `Rin Cin Cout` capacities |
+| `IN_BITS` | `8`, `16`, or `32`; in floating-point mode it must equal the build's `FP_BITS` |
+| `W_BITS` | Signed weight precision: `2`, `4`, or `8` |
+| `debug` | Optional sixth argument; selects a debug simulator and records a VCD trace |
 
-Group-scaled activation inputs must be finite. Scaled accumulators use 48
-fractional bits for FP16 activations or 173 for FP32. The legacy integer SCALE
-option is separate and must remain disabled in floating-point mode.
-Group modes currently require fixed banks and the other optional
-scheduling experiments disabled, as enforced by RTL requirements.
+Always pass `32` explicitly for FP32: the script's omitted-argument default is
+`16`. The runner reads the hardware format and geometry from `Config.scala`;
+its matrix arguments do not enlarge the RTL's capacities.
 
-## Run
+| Environment variable | Purpose and default |
+|---|---|
+| `REBUILD` | `auto` checks source timestamps; `1` forces a build; `0` reuses an existing matching simulator |
+| `BUILD_JOBS` | Parallel simulator build jobs; default `1` |
+| `CONFIG` | Chipyard configuration; default `LUMIXEDRocketConfig` |
+| `FAST_VECTORS` | `1` generates vectors and expected outputs in Python; required for FP32 and group scaling |
+| `GROUP_SIZE` | Runtime K-group size, `32`, `64`, or `128`; default `64`; used when scaling is enabled |
+| `TEST_SEED` | Deterministic input seed; default `1` |
+| `TEST_PATTERN` | `0` uses the default pattern, `1` uses minimum-valued activations, `2` randomizes signed weights |
+| `LUMIXED_LOG_DIR` | Log destination; default `software/tests/src/Log/`, grouped by geometry |
+| `ROUNDED_ATOL`, `ROUNDED_RTOL` | Explicit absolute/relative error limits for rounded-mode numerical acceptance; both default to `0` |
 
-From software/tests/src, for FP32 activations and FP16 group scales:
+The simulator uses its default memory service unless `DRAMSIM=1` is requested.
+Neither setting measures physical DDR. Logs record the selected settings and
+hashes of the simulator, configuration, harness, and generated vectors.
 
-    GROUP_SIZE=128 FAST_VECTORS=1 bash ./run_param_test.sh 2 256 4 32 8
-    GROUP_SIZE=128 FAST_VECTORS=1 bash ./run_param_test.sh 2 256 4 32 4
-    GROUP_SIZE=128 FAST_VECTORS=1 bash ./run_param_test.sh 2 256 4 32 2
+## Buffers and API
 
-These commands require Cin >= 256 and Cout >= 4. They exercise two scale groups
-using synthetic data, not model inference. For FP16, set FP_BITS=16, rebuild,
-and pass 16 as the fourth argument.
+The interface computes `X[R,K] * W[K,N] -> O[R,N]` using the following layouts:
 
-REBUILD=auto rebuilds when RTL/configuration timestamps change. REBUILD=1
-forces a build; use REBUILD=0 only with a simulator matching the source.
-FAST_VECTORS=1 generates inputs, packed weights, scales and independent Python
-expected outputs. FP32 and group-scaled tests require this mode; the C reference
-supports integer and unscaled FP16 tests only.
+| Buffer | Layout and representation |
+|---|---|
+| `X` | Row-major. Signed integer activations, or raw IEEE binary16/binary32 bits matching the hardware build |
+| `W` | Column-major logical order (`n*K + k`), packed continuously into bytes; low bits first, with no padding between columns |
+| `O` | Row-major, 32-bit words: signed integer results or raw IEEE binary32 bits |
+| Group scales | Raw finite FP16 values in `[ceil(K/G)][N]` group-major order; 8-byte aligned, with the final DMA beat padded to 8 bytes |
 
-The Rocket CPU sends RoCC commands; LUMIXED RTL computes the hardware output.
-The C harness requires every output to match Python bit for bit and the
-simulator to exit successfully. Python uses arbitrary-precision integer sums,
-so its reference does not lose FP32 exponent range through an int64 sum.
+W8 uses one signed value per byte; W4 uses two; W2 uses four. Values use
+two's-complement encoding, so signed W2 includes `-2` as well as `-1`, `0`, and
+`1`. The [Python vector generator](src/prepare_test_vectors.py) implements the
+packing and provides a concrete example for partial final bytes.
 
-TEST_SEED chooses the deterministic seed. TEST_PATTERN=0 uses the legacy weight
-sequence, 1 uses minimum activations, and 2 randomizes signed weights. Logs
-include simulator exit status and exact match counts.
+[lumixed_matmul_test.c](src/lumixed_matmul_test.c) is the complete integration
+example. [lumixed_api.h](src/lumixed_api.h) is a header implementation for one
+test translation unit: the caller defines `input_t`, `weight_t`, `output_t`,
+`IN_BITS`, `W_BITS`, geometry/limit macros, and shared timing state as the example
+does. Within that context, configure each operation before executing it:
 
-The medium Rocket configuration has no FPU. Both compile and link must use the
-soft-float LP64 ABI and its matching HTIF runtime. The verification artifacts
-contain the compiler wrapper and stock Chipyard atexit workaround used here.
+```c
+int base_slots = active_banks_per_row * table_capacity_factor;
+int rows = active_parallel_rows;
 
-## Scope
+/* In a group-scaled build, first set the scale buffer and G. */
+if (LUMIXED_GROUP_SCALE_MODE && lumixed_set_group_scales(scales, G) != 0)
+    return 1;
 
-The calculation is symmetric signed quantization. GGUF Q4_K/Q2_K affine
-offsets, packing conversions, and a llama.cpp backend are separate work.
-Matching this exact reference does not imply bit-identical llama.cpp results.
+lumixed_configure_matmul(K, R, N, base_slots, rows, X, W, O);
+lumixed_execute_matmul(K, R, N, base_slots, rows, X, W, O);
+```
 
-## Verified FP32 configuration
+Here `X`, `W`, `O`, `scales`, and `G` are caller-provided buffers/settings. In an
+unscaled example, omit the scale setup. `lumixed_configure_matmul()` installs
+addresses, dimensions, and execution settings. `lumixed_execute_matmul()` starts
+the operation and waits until output DMA completes; its retained arguments do
+not replace the preceding configuration call.
 
-The FP32 activation / FP16 deferred-group-scale configuration passed native
-Verilator: W8, W4, W2 on X[2,256] * W[256,4] with G=128 (24/24 exact outputs).
-Four directed W8 cases covered subnormals, normal rounding ties, exact
-cancellation after oversized partial sums, and FP16-scale underflow (32/32).
-An odd-dimension W4 case X[3,33] * W[33,3], G=32 passed 9/9.
-All eight simulator processes exited 0. This run did not rebuild FP16 RTL.
+[lumixed_rocc.h](src/lumixed_rocc.h) defines **RoCC ABI v2**, using custom-0
+instructions. It also exposes `lumixed_read_counter()` and the optional
+`lumixed_select_bank_grouping()` helper. Runtime bank regrouping requires a
+compatible experimental hardware build; the default fixed-bank build uses its
+configured `parallel_rows`. Older command encodings are incompatible with ABI v2.
 
-### Output storage
+## What the checks prove
 
-LUMIXED output accumulation always uses synchronous SRAM and the existing four-entry DMA prefetch queue. The BRAM_OUTPUTS switch and the hardware num_filters parameter have been removed; omit those fields from generated hardware configurations. Output packing, RoCC commands and the C API are unchanged.
+**Exact accumulation.** With `FAST_VECTORS=1`, Python computes an independent
+mathematical reference using arbitrary-precision sums. Floating-point results
+receive one final FP32 rounding to nearest, ties to even. The C harness requires
+bit-for-bit agreement for every output, and the runner also requires a successful
+simulator exit. `FAST_VECTORS=0` instead uses the C reference and is restricted
+to integer or unscaled FP16 tests.
+
+**Rounded accumulation.** This is an FP32-only hardware build option. The runner
+collects every output and checks numerical error against the exact baseline:
+`abs(actual - expected) <= ROUNDED_ATOL + ROUNDED_RTOL * abs(expected)` for finite
+values. It also checks output completeness and nonfinite-result agreement.
+Passing this test establishes the requested numerical tolerance; it does not
+verify the accelerator's precise rounded retirement order. The archived
+[V1 release validation](../../verification/V1_RELEASE_VALIDATION/README.md)
+contains independent retirement-order replay for its recorded rounded cases.
+
+Group-scaled tests require finite activations and finite FP16 scales. Choose
+either `GROUP_SCALE_ALIGNED` or `GROUP_SCALE_DEFERRED`; setting both to false
+disables scaling. These are build options. `GROUP_SIZE` changes the runtime group
+size, not whether scaling hardware exists. Current scaled builds require fixed
+banks, 8-byte DMA beats, and the optional zero-skip, burst, and early-release
+features disabled, as enforced by the RTL.
+
+## Timing and tested scope
+
+The printed **Hardware run** uses the CPU cycle counter and includes setup and
+waiting. `lumixed_execute_matmul_timed()` separately measures the start/wait
+interval. Neither is the accelerator's controller-active cycle count.
+For controller-active cycles, use:
+
+```text
+LOAD_X + GENERATE + LOAD_W_AND_SELECT + STORE_O
+```
+
+`LOAD_X` includes initial scale preload in scaled builds. Weight prefetch can
+overlap generation and selection. `LOAD_W` and `SELECT` are activity counters;
+do not add them together or add them to the exclusive stage total.
+
+The runner exposes integer A8/A16 and FP16/FP32 test paths, subject to the selected
+hardware parameters. This does not establish coverage for every parameter
+combination. The V1 release validation records FP32, W8/W4/W2, exact/rounded
+accumulation, and scaling off/deferred at B8/RF4/YS4/ID8; the small checked-in
+smoke configuration is separate from that recorded configuration.
+
+Use the [setup guide](../../docs/setup.md) for the Rocket soft-float ABI and
+matching runtime requirements. GGUF affine offsets, model-format conversion,
+and a complete llama.cpp backend are outside this test harness. Exact agreement
+with this reference does not establish agreement with a model's original
+floating-point accumulation order or end-to-end inference quality.
