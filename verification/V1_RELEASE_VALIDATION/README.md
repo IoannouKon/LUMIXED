@@ -46,14 +46,14 @@ OnRounded: archived setup slack 3.74 ns, hold slack 0.014 ns at 50 MHz; setup-de
 
 ## Reproduction
 
-Run from this isolated checkout:
+The original validation executed `run.sh`. The finalization repair runs only `finalize.py`; see `FINALIZATION.md` and `finalization_verification.json`. Run from the desired checkout:
 
 ```bash
 bash verification/V1_RELEASE_VALIDATION/run.sh
-python verification/V1_RELEASE_VALIDATION/finalize.py
+LUMIXED_RELEASE_ROOT=/var/tmp/lumixed-v1-release-20261203 /home/kioannou/chipyard_1.13.0/.conda-env/bin/python -B verification/V1_RELEASE_VALIDATION/finalize.py
 ```
 
-The scripts default to `/var/tmp/lumixed-v1-release-20261203`; set `LUMIXED_RELEASE_ROOT` for a relocated prepared workspace. Use the recorded conda Python and classpath/tool hashes. `run.sh` uses that Python automatically. The documented command was executed on this host. The private Chipyard source copy is read-only during generation; all output is under the private cache. Compact original logs, replay summaries, vectors, traces, commands and hashes are included; compiled simulators/jars and larger generated RTL remain local.
+The prepared artifact root defaults to `/var/tmp/lumixed-v1-release-20261203`; set `LUMIXED_RELEASE_ROOT` to select it explicitly. Source and report paths derive from the checkout containing these scripts, independently of that artifact root. Finalization compares committed production RTL against the frozen base and requires a clean production tree; it does not require an uncommitted patch. See FINALIZATION.md for all required paths/dependencies and clean-checkout commands. Finalization audits/repackages prior measurements without running Verilator or Vivado. Use the recorded conda Python and classpath/tool hashes. `run.sh` uses that Python automatically. The documented command was executed on this host. The private Chipyard source copy is read-only during generation; all output is under the private cache. Compact original logs, replay summaries, vectors, traces, commands and hashes are included; compiled simulators/jars and larger generated RTL remain local.
 
 `software/QWEN_VERIFY/run_qwen_verify.py` still references obsolete `Linear-sw.c` (for example lines 285/536). It and old staged Chipyard/pre-refactor QWEN runners remain historical evidence. They are not the release-validation command. Existing research branches and archives are unchanged. The production arithmetic contract and its published retirement-order/overflow/rounding limitations are preserved.
 

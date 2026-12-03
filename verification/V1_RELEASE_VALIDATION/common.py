@@ -1,6 +1,6 @@
 import os,sys,json,hashlib,pathlib,subprocess,shutil,time,zipfile,signal
 sys.dont_write_bytecode=True
-R=pathlib.Path(os.environ.get('LUMIXED_RELEASE_ROOT','/var/tmp/lumixed-v1-release-20261203'));L=R/'lumixed';E=L/'verification/V1_RELEASE_VALIDATION';C=R/'cache';CY=R/'chipyard';T=pathlib.Path('/home/kioannou/chipyard_1.13.0/.conda-env');FROZEN='13c701bce0dc2e45fd0dba9877b65ab35b2beae8'
+R=pathlib.Path(os.environ.get('LUMIXED_RELEASE_ROOT','/var/tmp/lumixed-v1-release-20261203'));E=pathlib.Path(__file__).resolve().parent;L=E.parents[1];C=R/'cache';CY=R/'chipyard';T=pathlib.Path('/home/kioannou/chipyard_1.13.0/.conda-env');FROZEN='13c701bce0dc2e45fd0dba9877b65ab35b2beae8'
 def sha(p):
  h=hashlib.sha256()
  with pathlib.Path(p).open('rb') as f:
