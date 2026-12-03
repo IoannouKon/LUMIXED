@@ -1,0 +1,363 @@
+{
+  "source": "lumixed-v1-diagrams.drawio",
+  "source_sha256": "fefc8c2d380b95430dd29f108188827b4cc50fee0c866c4840b626529e4be3d1",
+  "source_page": "01 System Architecture",
+  "source_preserved": true,
+  "cell_geometry_preserved": true,
+  "drawio_version": "32.8.0",
+  "png_scale": 2,
+  "border": 16,
+  "theme": "light",
+  "panels": [
+    {
+      "name": "lumixed-system",
+      "title": "System integration",
+      "cell_prefix": "PWSs71U0GS-WbuL_WBLc-",
+      "cell_number_range": [
+        1,
+        37
+      ],
+      "cells": 37,
+      "export_only_adjustments": [],
+      "exports": {
+        "png": {
+          "file": "lumixed-system.png",
+          "sha256": "e5e059b6a4398abd48c4a51cb14786551466bde6f996fdc0cae686aabdd70b5a"
+        },
+        "svg": {
+          "file": "lumixed-system.svg",
+          "sha256": "3d76bd4bf324b5cfa82cb34f040be078ee2a07ea921929127e6bcdd1c6b8a2d0"
+        }
+      }
+    },
+    {
+      "name": "lumixed-banked-architecture",
+      "title": "Banked accelerator",
+      "cell_prefix": "PWSs71U0GS-WbuL_WBLc-",
+      "cell_number_range": [
+        38,
+        251
+      ],
+      "cells": 214,
+      "export_only_adjustments": [],
+      "exports": {
+        "png": {
+          "file": "lumixed-banked-architecture.png",
+          "sha256": "2aef37cb6e7749e1f11b3980c95000f715c62d43aa55b2a2ad2df8de4bd651f2"
+        },
+        "svg": {
+          "file": "lumixed-banked-architecture.svg",
+          "sha256": "89f14afe291ce873c617cc6a1ffd789fe82452aa61fe6fdd8947ac7dd9e61016"
+        }
+      }
+    },
+    {
+      "name": "lumixed-unscaled-datapath",
+      "title": "Unscaled datapath",
+      "cell_prefix": "wR644PyF2-gbz0dEFRQH-",
+      "cell_number_range": [
+        0,
+        9999
+      ],
+      "cells": 304,
+      "export_only_adjustments": [],
+      "exports": {
+        "png": {
+          "file": "lumixed-unscaled-datapath.png",
+          "sha256": "89266a39cee18b068c1a41ca931775b83e44b81a5d9e3fd6b557154a64931fbc"
+        },
+        "svg": {
+          "file": "lumixed-unscaled-datapath.svg",
+          "sha256": "6e0d70a519dd2036b4b7ded57895ab7ce6145852618243babc3d08a08e83a052"
+        }
+      }
+    },
+    {
+      "name": "lumixed-product-reconstruction",
+      "title": "Scheduling and finite-FP reconstruction",
+      "cell_prefix": "kDWsCnuHLbKybweRqJiG-",
+      "cell_number_range": [
+        1,
+        251
+      ],
+      "cells": 250,
+      "export_only_adjustments": [
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-22",
+          "label": "<font style=\"font-size: 28px;\">$$x_{y,(B-1)G}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 16,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 16
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-38",
+          "label": "<font style=\"font-size: 28px;\">$$x_{y,G+1}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 22,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 22
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-39",
+          "label": "<font style=\"font-size: 28px;\">$$x_{y,2G+1}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 20,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 20
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-43",
+          "label": "<font style=\"font-size: 23px;\">$$x_{y,(B-1)G+1}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 23,
+          "to": 13,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 23,
+            "to": 13
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-59",
+          "label": "<font style=\"font-size: 28px;\">$$x_{y,G-1}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 22,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 22
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-60",
+          "label": "<font style=\"font-size: 28px;\">$$x_{y,2G-1}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 20,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 20
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-61",
+          "label": "<font style=\"font-size: 28px;\">$$x_{y,3G-1}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 20,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 20
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-65",
+          "label": "<font style=\"font-size: 28px;\">$$x_{y,BG-1}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 20,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 20
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-69",
+          "label": "<font style=\"font-size: 28px;\">$$w_{2G,j}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 24,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 24
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-73",
+          "label": "<font style=\"font-size: 28px;\">$$w_{(B-1)G,j}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 16,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 16
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-76",
+          "label": "<font style=\"font-size: 28px;\">$$w_{G+1,j}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 22,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 22
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-77",
+          "label": "<font style=\"font-size: 28px;\">$$w_{2G+1,j}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 20,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 20
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-81",
+          "label": "<font style=\"font-size: 23px;\">$$w_{(B-1)G+1,j}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 23,
+          "to": 13,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 23,
+            "to": 13
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-84",
+          "label": "<font style=\"font-size: 28px;\">$$w_{G-1,j}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 22,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 22
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-85",
+          "label": "<font style=\"font-size: 28px;\">$$w_{2G-1,j}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 20,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 20
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-86",
+          "label": "<font style=\"font-size: 28px;\">$$w_{3G-1,j}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 20,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 20
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-90",
+          "label": "<font style=\"font-size: 28px;\">$$w_{BG-1,j}$$</font>",
+          "attribute": "style.fontSize",
+          "from": 28,
+          "to": 20,
+          "reason": "Fit native mathematical label inside its unchanged box",
+          "inline_html_font_size": {
+            "from": 28,
+            "to": 20
+          }
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-133",
+          "label": "$$WD_{1}$$",
+          "attribute": "style.fontSize",
+          "from": 21,
+          "to": 16,
+          "reason": "Fit native mathematical label inside its unchanged box"
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-148",
+          "label": "$$WD_{2}$$",
+          "attribute": "style.fontSize",
+          "from": 21,
+          "to": 16,
+          "reason": "Fit native mathematical label inside its unchanged box"
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-158",
+          "label": "$$WD_{3}$$",
+          "attribute": "style.fontSize",
+          "from": 21,
+          "to": 16,
+          "reason": "Fit native mathematical label inside its unchanged box"
+        },
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-168",
+          "label": "$$WD_{B}$$",
+          "attribute": "style.fontSize",
+          "from": 21,
+          "to": 16,
+          "reason": "Fit native mathematical label inside its unchanged box"
+        }
+      ],
+      "exports": {
+        "png": {
+          "file": "lumixed-product-reconstruction.png",
+          "sha256": "88472f6276cc724f32af7e30116ec29cb58b8fa7d8288d995d5b134786afb857"
+        },
+        "svg": {
+          "file": "lumixed-product-reconstruction.svg",
+          "sha256": "176a347378fa0529467b5dbe4d5f431304bd286b5eda0da63c831d5fd2c67dfc"
+        }
+      }
+    },
+    {
+      "name": "lumixed-window-reuse",
+      "title": "Window and weight-buffer reuse",
+      "cell_prefix": "kDWsCnuHLbKybweRqJiG-",
+      "cell_number_range": [
+        252,
+        937
+      ],
+      "cells": 686,
+      "export_only_adjustments": [
+        {
+          "cell_id": "kDWsCnuHLbKybweRqJiG-397",
+          "attribute": "value",
+          "from": "No products yet",
+          "to": "No partial sums yet",
+          "reason": "Label describes output SRAM before accumulation, not product LUTs"
+        }
+      ],
+      "exports": {
+        "png": {
+          "file": "lumixed-window-reuse.png",
+          "sha256": "821cb4279459657b8f15ca82b93c20b9539a8819c722d20edc8276feea273fff"
+        },
+        "svg": {
+          "file": "lumixed-window-reuse.svg",
+          "sha256": "4b6e1eb476f2926716ba88e6fb2f62440449805a1a163fba6f48bd22ac9ae297"
+        }
+      }
+    }
+  ]
+}
