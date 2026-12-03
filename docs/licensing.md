@@ -26,9 +26,10 @@ attribution. The copyright notice uses the owner's project identity
 
 ## Compiler header
 
-The notice-free `compiler.h` appears in the
-[earliest LUMAX source import](https://github.com/IoannouKon/LUMAX/blob/97b142ad6197301e98257962e9c25ff2dcf11309/Mat_Mul_Reuse_Data/software/tests/src/compiler.h)
-and entered LUMIXED in [the initial import](https://github.com/IoannouKon/LUMIXED/commit/5371f5b0ba1c20435fdfa7d0a881e3153f503889).
+In the local LUMAX history, the notice-free `compiler.h` first appears in
+commit `97b142ad6197301e98257962e9c25ff2dcf11309`, under
+`Mat_Mul_Reuse_Data/software/tests/src/`. The identical blob entered LUMIXED
+in [the initial import](https://github.com/IoannouKon/LUMIXED/blob/5371f5b0ba1c20435fdfa7d0a881e3153f503889/software/tests/src/compiler.h).
 The copies in the relevant tracked source trees and LUMAX snapshots examined
 share the same blob. The Chipyard libgloss header with the same filename has
 different contents. Identifier and source searches did not establish the
