@@ -1,8 +1,8 @@
 {
   "result": "PASS",
-  "tested_committed_revision": "31483ebff8894a2fd46889b7f26515412a4b7c2a",
+  "tested_committed_revision": "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7",
   "clean_checkout_before": true,
-  "checkout": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout",
+  "checkout": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited",
   "prepared_artifact_root": "/var/tmp/lumixed-v1-release-20261203",
   "source_checkout_resolution_verified": true,
   "command": [
@@ -10,7 +10,7 @@
     "-B",
     "verification/V1_RELEASE_VALIDATION/finalize.py"
   ],
-  "execution": "runpy invocation of the documented finalize.py entry point under an audit hook that rejects all non-Git subprocesses",
+  "execution": "runpy invocation of finalize.py entry point under an audit hook rejecting non-Git subprocesses; separate exact documented CLI invocation also executed from a clean clone",
   "exit_code": 0,
   "subprocess_allowlist": [
     "git"
@@ -22,7 +22,7 @@
         "rev-parse",
         "HEAD"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -30,11 +30,11 @@
         "diff",
         "--name-only",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a",
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7",
         "--",
         "src/main/scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -45,7 +45,7 @@
         "--",
         "src/main/scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -53,123 +53,123 @@
         "ls-tree",
         "-r",
         "--name-only",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a",
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7",
         "--",
         "src/main/scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/ActivationAddressCounter.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/ActivationAddressCounter.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/ChunkInfoModules.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/ChunkInfoModules.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/Config.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/Config.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/DMA.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/DMA.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/ExactScaleMultiplier.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/ExactScaleMultiplier.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/FP16.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/FP16.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/GroupScaleEngine.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/GroupScaleEngine.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/LUMIXEDTopHelpers.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/LUMIXEDTopHelpers.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/LUMIXED_Top.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/LUMIXED_Top.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/OutputAccumulator.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/OutputAccumulator.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/Product_Generator.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/Product_Generator.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/SignExtractor.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/SignExtractor.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "show",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala/ZeroWeightSelector.scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala/ZeroWeightSelector.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
         "git",
         "rev-parse",
-        "31483ebff8894a2fd46889b7f26515412a4b7c2a:src/main/scala"
+        "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7:src/main/scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -177,7 +177,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/ActivationAddressCounter.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -185,7 +185,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/ChunkInfoModules.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -193,7 +193,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/Config.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -201,7 +201,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/DMA.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -209,7 +209,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/ExactScaleMultiplier.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -217,7 +217,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/FP16.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -225,7 +225,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/GroupScaleEngine.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -233,7 +233,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/LUMIXEDTopHelpers.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -241,7 +241,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/LUMIXED_Top.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -249,7 +249,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/OutputAccumulator.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -257,7 +257,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/Product_Generator.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -265,7 +265,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/SignExtractor.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -273,7 +273,7 @@
         "show",
         "13c701bce0dc2e45fd0dba9877b65ab35b2beae8:src/main/scala/ZeroWeightSelector.scala"
       ],
-      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-clean-checkout"
+      "cwd": "/var/tmp/lumixed-v1-release-20261203/finalization-final-audited"
     },
     {
       "argv": [
@@ -394,12 +394,12 @@
   "new_verilator_runs": 0,
   "new_vivado_runs": 0,
   "production_tree": "924717eb0a5c1231b4c659c873bdc5b3b45f5e8d",
-  "log_sha256": "02db1c350efce98d424f34b835fda5b9718316ddbdd83093196a6c364e2308c4",
+  "log_sha256": "270f37dfd3fa65a5a605f8b45a021ca3e89b9c4d1c07d11ac71aa1d36be718aa",
   "exact_documented_cli": {
     "result": "PASS",
-    "tested_committed_revision": "31483ebff8894a2fd46889b7f26515412a4b7c2a",
+    "tested_committed_revision": "8b33fe5d5b0c1e94b2022c95675ce2492d701ed7",
     "clean_checkout_before": true,
-    "checkout": "/var/tmp/lumixed-v1-release-20261203/finalization-cli-clean-checkout",
+    "checkout": "/var/tmp/lumixed-v1-release-20261203/finalization-final-cli",
     "environment_overrides": {
       "LUMIXED_RELEASE_ROOT": "/var/tmp/lumixed-v1-release-20261203"
     },
@@ -409,9 +409,8 @@
       "verification/V1_RELEASE_VALIDATION/finalize.py"
     ],
     "exit_code": 0,
-    "log_sha256": "02db1c350efce98d424f34b835fda5b9718316ddbdd83093196a6c364e2308c4",
+    "log_sha256": "270f37dfd3fa65a5a605f8b45a021ca3e89b9c4d1c07d11ac71aa1d36be718aa",
     "protected_RTL_and_measurement_files_unchanged": 53,
-    "prepared_raw_files_unchanged": 176,
-    "original_checkout_reports_not_written": true
+    "prepared_raw_files_unchanged": 176
   }
 }
