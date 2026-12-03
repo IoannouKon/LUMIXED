@@ -1,0 +1,25 @@
+{
+  "purpose": "Byte-identical retained inputs after repository organization; no new measurements.",
+  "files": [
+    {
+      "path": "QWEN_RESULTS_GROUP_SCALED/matmul_stage_cycles.csv",
+      "source_repository": "https://github.com/IoannouKon/LUMIXED",
+      "source_commit": "a25e23bb76bc3401ea988ce49b943d720829cb90",
+      "source_path": "verification/QWEN_RESULTS_GROUP_SCALED/matmul_stage_cycles.csv",
+      "source_url": "https://github.com/IoannouKon/LUMIXED/blob/a25e23bb76bc3401ea988ce49b943d720829cb90/verification/QWEN_RESULTS_GROUP_SCALED/matmul_stage_cycles.csv",
+      "bytes": 45397,
+      "sha256": "177bce7018f7612c8bdbc48c8ebc8a7d16cdbb8e4c502838b2f230baffb6ee77",
+      "git_blob_sha1": "02b4af9119d09ca23c4f100d865b5e59d83f3900"
+    },
+    {
+      "path": "QWEN_RESULTS_UNSCALED/matmul_stage_cycles.csv",
+      "source_repository": "https://github.com/IoannouKon/LUMIXED",
+      "source_commit": "a25e23bb76bc3401ea988ce49b943d720829cb90",
+      "source_path": "verification/QWEN_RESULTS_UNSCALED/matmul_stage_cycles.csv",
+      "source_url": "https://github.com/IoannouKon/LUMIXED/blob/a25e23bb76bc3401ea988ce49b943d720829cb90/verification/QWEN_RESULTS_UNSCALED/matmul_stage_cycles.csv",
+      "bytes": 45185,
+      "sha256": "dbe355784e6157d1933923c7f4e1b0cd1f384021a6e457632054753d715f7423",
+      "git_blob_sha1": "a860f977a4bb6052f9251dbb51432312fae22518"
+    }
+  ]
+}
