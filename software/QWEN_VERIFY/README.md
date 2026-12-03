@@ -1,5 +1,11 @@
 # QWEN_VERIFY
 
+> **Historical runner:** this script references the obsolete `Linear-sw.c`
+> layout and requires an external capture dataset and prepared Chipyard workspace.
+> It is retained for provenance, not as the V1 validation entry point. Use the
+> [software guide](../README.md) and [release validation](../../verification/V1_RELEASE_VALIDATION/README.md)
+> for the current entry points. The instructions below describe the original run.
+
 Replay the saved real Qwen3-0.6B llama.cpp matmuls in LUMIXED Verilator.
 Only this folder is written. Existing Config.scala, build.sbt, Linear-sw.c,
 build.sh, and the original simulator are not edited.
@@ -192,5 +198,7 @@ Estimated 196-projection cycles: W8 503,132,028; W4 137,299,624;
 W2 114,862,776. Excludes the vocabulary head and other inference operations.
 Uses representative layer-0 costs across 28 layers.
 
-[Detailed results](runs/20261118-202449_B8_RF4_YS2_ID16_R4/summary.md).
-Earlier baseline evidence: VALIDATION_BASELINE_B4_RF4_YS1.json.
+The original detailed summary was written to
+`runs/20261118-202449_B8_RF4_YS2_ID16_R4/summary.md` and is not bundled here.
+The committed records are [VALIDATION.json](VALIDATION.json) and the
+[earlier baseline](VALIDATION_BASELINE_B4_RF4_YS1.json).
