@@ -5,6 +5,16 @@ These figures come from the supplied project draw.io document. The original
 including its single page, `01 System Architecture`. Its five separate figure
 regions are exported individually so readers can see them at a useful size.
 
+## Ownership and license
+
+The LUMIXED author, IoannouKon, created the editable draw.io document and
+confirmed that the diagrams contain no externally sourced graphics requiring
+additional attribution. Copyright (c) 2026 IoannouKon. The editable source and
+its five PNG and five SVG exports are available under the
+[Apache License 2.0](../../LICENSE), including the identical files in
+`v1.0.0`. See [licensing and attribution](../licensing.md) for the scope of the
+grant. The existing source and exports are preserved byte for byte.
+
 ## Figure inventory
 
 | Figure | Exports | Used in |

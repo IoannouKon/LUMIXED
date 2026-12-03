@@ -6,7 +6,6 @@
 #include <time.h>
 #include <string.h>
 #include <math.h>
-#include "compiler.h"
 
 // ============================================================================
 // 1. TEST PARAMETERS: element precision and matrix dimensions

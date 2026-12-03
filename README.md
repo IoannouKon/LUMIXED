@@ -178,8 +178,9 @@ records their exact locations.
 ## Licensing
 
 Copyright (c) 2026 IoannouKon for the original LUMIXED accelerator RTL in
-`src/main/scala/`. Those files are licensed under the [Apache License 2.0](LICENSE).
-The grant includes their byte-identical copies in the frozen `v1.0.0` tag
-(`7b4c868c6567bc67ab4b83c76dde5b180e172bfb`), whose Git tree predates this
-license notice. See [licensing and attribution](docs/licensing.md) for the
-scope, third-party notices, and items whose provenance is still open.
+`src/main/scala/` and the owner-created draw.io diagrams and their PNG and SVG
+exports. These works are covered by the [Apache License 2.0](LICENSE),
+including the byte-identical copies at the frozen `v1.0.0` tag
+(`7b4c868c6567bc67ab4b83c76dde5b180e172bfb`). The tag's Git tree predates the
+license notice. See [licensing and attribution](docs/licensing.md) for the exact
+scope, third-party notices, and remaining distribution questions.
