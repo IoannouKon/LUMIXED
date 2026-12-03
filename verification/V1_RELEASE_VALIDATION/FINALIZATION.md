@@ -70,6 +70,12 @@ Existing fixed provenance/archive dependencies:
 
 The checked-out repository supplies production/reference sources, existing
 measurement summaries, dependency/version metadata and archived PPA CSVs.
+On `v1-process`, the two CSV inputs have moved to
+`reused_ppa/source_metrics/` within this evidence directory; `ppa_audit.py`
+reads those byte-identical copies. See that directory's provenance manifest
+and [PACKAGING.md](PACKAGING.md). Historical execution manifests keep their
+original paths and commit identities. This relocation was checked without
+rerunning the prepared-host finalization command.
 Missing primary prepared paths produce an explicit preflight error. Relocating
 only `$LUMIXED_RELEASE_ROOT` does not relocate the additional fixed archives or
 snapshot target; those must also remain accessible. This is a prepared-host

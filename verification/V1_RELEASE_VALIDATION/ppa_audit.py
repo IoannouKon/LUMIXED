@@ -17,7 +17,7 @@ def audit():
   row=dict(mode=mode,compatible_core=result['result']=='PASS',comparison=result,archived_rtl_manifest=str(meta),archived_manifest_sha256=sha(meta),release_top_sha256=sha(new/'LUMIXEDExample.sv'),new_vivado_runs=0)
   if mode.endswith('Rounded'):
    folder='Rounded_Scaled_ID8_Sweep' if mode.startswith('On') else 'Rounded_Pipelined_ID8_Sweep'
-   p=L/'Hardware_Estimation'/folder/'results.csv';record=next(r for r in csv.DictReader(p.open()) if r['B']=='8' and r['RF']=='4' and r['YS']=='4' and r['DMA_ID']=='8')
+   p=E/'reused_ppa/source_metrics'/folder/'results.csv';record=next(r for r in csv.DictReader(p.open()) if r['B']=='8' and r['RF']=='4' and r['YS']=='4' and r['DMA_ID']=='8')
    impl=(on if mode.startswith('On') else off)/'implementation'
    raw=(impl/'status.tsv').read_text().replace('\\t','\t');status=dict(line.split('\t',1) for line in raw.splitlines() if '\t'in line)
    assert status['status']=='ROUTED_TIMING_PASS' and status['part']=='xcu250-figd2104-2-e' and status['period_ns']=='20' and status['blackbox_count']=='0'
