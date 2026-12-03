@@ -5,6 +5,7 @@ the work you want to do.
 
 | Task | Guide or source |
 |---|---|
+| Follow the datapath, residency, arithmetic and DMA | [Architecture walkthrough](architecture.md) |
 | Set up the Chipyard integration and run an exact-mode smoke test | [Setup and test entry points](setup.md) |
 | Configure capacities, formats and optional features | [Config.scala](../src/main/scala/Config.scala) |
 | Read the accelerator implementation | [RTL sources](../src/main/scala/) |
@@ -14,7 +15,7 @@ the work you want to do.
 | Read the small V1 release validation | [Validation results](../verification/V1_RELEASE_VALIDATION/README.md) |
 | Finalize existing evidence on the prepared host | [Finalization guide](../verification/V1_RELEASE_VALIDATION/FINALIZATION.md) |
 | Understand this repository's evidence-path organization | [Packaging notes](../verification/V1_RELEASE_VALIDATION/PACKAGING.md) |
-| Add future documentation figures | [Asset conventions](assets/README.md) |
+| View, edit or reproduce the supplied draw.io figures | [Diagram source and exports](assets/README.md) |
 
 ## Arithmetic and test scope
 
