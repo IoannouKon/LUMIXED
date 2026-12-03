@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased — diagrams and README guides
+
+- Use the supplied draw.io diagrams in the main README and a new architecture
+  walkthrough; preserve the original editable source and provide PNG/SVG exports.
+- Record figure selections, export settings, presentation adjustments, and hashes
+  so the documentation figures can be regenerated with the official draw.io CLI.
+- Explain product reuse, precision-dependent residency, accumulation contracts,
+  scaling, and the distinction between physical lanes and measured throughput.
+- Improve software and performance-model READMEs with current commands, buffer
+  layouts, counter definitions, calibration scope, and pinned evidence links.
+- Leave RTL, software behavior, model coefficients, and experimental evidence
+  unchanged. No new Verilator or Vivado runs are part of this documentation step.
+
 ## Unreleased — V1 repository organization
 
 - Organize `v1-process` from validated release candidate
