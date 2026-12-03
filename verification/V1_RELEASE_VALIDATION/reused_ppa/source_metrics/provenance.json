@@ -1,0 +1,25 @@
+{
+  "purpose": "Byte-identical retained inputs after repository organization; no new measurements.",
+  "files": [
+    {
+      "path": "Rounded_Pipelined_ID8_Sweep/results.csv",
+      "source_repository": "https://github.com/IoannouKon/LUMIXED",
+      "source_commit": "a25e23bb76bc3401ea988ce49b943d720829cb90",
+      "source_path": "Hardware_Estimation/Rounded_Pipelined_ID8_Sweep/results.csv",
+      "source_url": "https://github.com/IoannouKon/LUMIXED/blob/a25e23bb76bc3401ea988ce49b943d720829cb90/Hardware_Estimation/Rounded_Pipelined_ID8_Sweep/results.csv",
+      "bytes": 1247,
+      "sha256": "6f83c03d1ba3d3391f1bf1a6665e2368f8b6b0607584bd73d8d5ee08cb69a84f",
+      "git_blob_sha1": "d3e4b9a925d45234c9a35d681a90c45215c229c2"
+    },
+    {
+      "path": "Rounded_Scaled_ID8_Sweep/results.csv",
+      "source_repository": "https://github.com/IoannouKon/LUMIXED",
+      "source_commit": "a25e23bb76bc3401ea988ce49b943d720829cb90",
+      "source_path": "Hardware_Estimation/Rounded_Scaled_ID8_Sweep/results.csv",
+      "source_url": "https://github.com/IoannouKon/LUMIXED/blob/a25e23bb76bc3401ea988ce49b943d720829cb90/Hardware_Estimation/Rounded_Scaled_ID8_Sweep/results.csv",
+      "bytes": 1661,
+      "sha256": "edcb06cc275ce57cd88462b54e43333939b8f2de0697b28640d30bb169498a44",
+      "git_blob_sha1": "88e31ee1ae945648ee82ddbd17220f018992ac76"
+    }
+  ]
+}
