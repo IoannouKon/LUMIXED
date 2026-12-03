@@ -1,0 +1,9 @@
+{
+  "command": [
+    "bash",
+    "verification/V1_RELEASE_VALIDATION/run.sh"
+  ],
+  "cwd": "/var/tmp/lumixed-v1-release-20261203/lumixed",
+  "exit_code": 0,
+  "log_sha256": "57b331a9268f81c7fa1345cfba00ecab7f2b6790b7944196143dbdfbb4d8733b"
+}

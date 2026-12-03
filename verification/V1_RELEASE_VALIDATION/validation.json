@@ -1,0 +1,26 @@
+{
+  "result": "PASS",
+  "base": "13c701bce0dc2e45fd0dba9877b65ab35b2beae8",
+  "expected_gemms": 12,
+  "passed_gemms": 12,
+  "verified_output_elements": 180,
+  "bit_mismatches": 0,
+  "original_sign_issue_reproduced": true,
+  "unsupported_configuration_explicitly_rejected": true,
+  "supported_RTL_unchanged": true,
+  "source_files_changed": [
+    "src/main/scala/SignExtractor.scala"
+  ],
+  "original_dirty_checkout_preserved": true,
+  "new_vivado_runs": 0,
+  "ppa_archive_compatible": 4,
+  "matched_routed_ppa_points": 2,
+  "matched_synthesis_only_points": 2,
+  "numerical_contract": "Exact RNE final reference; rounded observed-order RNE replay with independently reconstructed incoming subtotals/scales",
+  "limitations": [
+    "Small accelerator-only validation, not a new Rocket/publication benchmark campaign",
+    "Rounded outputs need not equal exact real-sum outputs; observed retirement association remains part of the numeric contract",
+    "Finite scales only; no new packed INT2/INT4 activation support",
+    "PPA scope and original archived setup/hold limitations are retained; synthesis-only evidence is not routed timing evidence"
+  ]
+}

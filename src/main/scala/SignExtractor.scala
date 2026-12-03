@@ -10,6 +10,9 @@ class ChunkSignExtender(val XBitWidth: Int, val minInputBits: Int) extends Modul
   require(Set(8, 16, 32).contains(XBitWidth), "XBitWidth must be 8, 16 or 32")
   require(Set(2, 4, 8, 16).contains(minInputBits), "minInputBits must be 2, 4, 8, or 16")
 
+  require(!(XBitWidth == 16 && minInputBits == 2),
+    "Unsupported activation configuration: XBitWidth=16 with MIN_INT_BITS=2; packed INT2 activations are not supported. Signed W2 weights remain supported.")
+
   val io = IO(new Bundle {
     val data       = Input(UInt(XBitWidth.W))
     val input_bits = Input(UInt(6.W)) // Runtime chunk width.

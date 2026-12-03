@@ -1,0 +1,12 @@
+OffExact 8 PASS
+OffExact 4 PASS
+OffExact 2 PASS
+OffRounded 8 PASS
+OffRounded 4 PASS
+OffRounded 2 PASS
+OnExact 8 PASS
+OnExact 4 PASS
+OnExact 2 PASS
+OnRounded 8 PASS
+OnRounded 4 PASS
+OnRounded 2 PASS

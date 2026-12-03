@@ -1,0 +1,114 @@
+[
+  {
+    "mode": "OffExact",
+    "B": 8,
+    "RF": 4,
+    "YS": 4,
+    "ID": 8,
+    "FP_BITS": 32,
+    "MIN_INT_BITS": 8,
+    "minWeightBits": 2,
+    "capacities": [
+      4,
+      3072,
+      3072
+    ],
+    "ROUNDED_ACCUMULATION": false,
+    "GROUP_SCALE_DEFERRED": false,
+    "GROUP_SCALE_ALIGNED": false,
+    "GROUP_SCALE_YS": 4,
+    "precisions": [
+      8,
+      4,
+      2
+    ],
+    "DMA_Bytes": 8,
+    "W_BUFFS": 2,
+    "DEBUG": true,
+    "other_optional_flags": false
+  },
+  {
+    "mode": "OffRounded",
+    "B": 8,
+    "RF": 4,
+    "YS": 4,
+    "ID": 8,
+    "FP_BITS": 32,
+    "MIN_INT_BITS": 8,
+    "minWeightBits": 2,
+    "capacities": [
+      4,
+      3072,
+      3072
+    ],
+    "ROUNDED_ACCUMULATION": true,
+    "GROUP_SCALE_DEFERRED": false,
+    "GROUP_SCALE_ALIGNED": false,
+    "GROUP_SCALE_YS": 4,
+    "precisions": [
+      8,
+      4,
+      2
+    ],
+    "DMA_Bytes": 8,
+    "W_BUFFS": 2,
+    "DEBUG": true,
+    "other_optional_flags": false
+  },
+  {
+    "mode": "OnExact",
+    "B": 8,
+    "RF": 4,
+    "YS": 4,
+    "ID": 8,
+    "FP_BITS": 32,
+    "MIN_INT_BITS": 8,
+    "minWeightBits": 2,
+    "capacities": [
+      4,
+      3072,
+      3072
+    ],
+    "ROUNDED_ACCUMULATION": false,
+    "GROUP_SCALE_DEFERRED": true,
+    "GROUP_SCALE_ALIGNED": false,
+    "GROUP_SCALE_YS": 4,
+    "precisions": [
+      8,
+      4,
+      2
+    ],
+    "DMA_Bytes": 8,
+    "W_BUFFS": 2,
+    "DEBUG": true,
+    "other_optional_flags": false
+  },
+  {
+    "mode": "OnRounded",
+    "B": 8,
+    "RF": 4,
+    "YS": 4,
+    "ID": 8,
+    "FP_BITS": 32,
+    "MIN_INT_BITS": 8,
+    "minWeightBits": 2,
+    "capacities": [
+      4,
+      3072,
+      3072
+    ],
+    "ROUNDED_ACCUMULATION": true,
+    "GROUP_SCALE_DEFERRED": true,
+    "GROUP_SCALE_ALIGNED": false,
+    "GROUP_SCALE_YS": 4,
+    "precisions": [
+      8,
+      4,
+      2
+    ],
+    "DMA_Bytes": 8,
+    "W_BUFFS": 2,
+    "DEBUG": true,
+    "other_optional_flags": false
+  }
+]

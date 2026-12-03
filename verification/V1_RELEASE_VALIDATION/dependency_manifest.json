@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    "scala-reflect-2.13.16.jar": "fb49ccd9cac7464486ab993cda20a3c1569d8ef26f052e897577ad2a4970fb1d",
+    "scala-library-2.13.16.jar": "1ebb2b6f9e4eb4022497c19b1e1e825019c08514f962aaac197145f88ed730f1",
+    "tapeout.jar": "97267ac5652e9a12c85dfc92136147df366958196046f1d7cad3f5cb87bab9d5",
+    "chisel-plugin_2.13.16-6.7.0.jar": "3260acf1b41b399974d21ba7ef970124ff35df6e5b0a164e65d5038e3b803bfb",
+    "publication-generator.jar": "e2e2927367d53e977b3635d83e23d21f7c51e75155ab7edee0e4fc02ccd2e031",
+    "scala-compiler-2.13.16.jar": "f59982714591e321ba9c087af2c8666e2f5fb92b11a0cef72c2c5e9b342152d3",
+    "exact_reference": "56f11879f690d448357f80ccb50251aeb29d1c87002a54e9840d19d864544de5",
+    "rounded_replay": "4242318ffdb6c80d68be9b4372f52f8e2f1eb49b0514d9078116d61aeaf64b1a",
+    "probe_firtool_162": "7f52d2a3782d09736895f66e7eb0e5cc4b3b1b18aa1ad0d04fca4cd6e42cd2ee",
+    "verilator": "8f524b25347f8cf62eccf30adbc58d056f9d8a4497dea4e6640381a6e13e8c07",
+    "firtool_175": "cd4a5be2461207f2d1261f8cfba7ddb8c74648ddc3f2bf64a4a1a23abe11726a"
+  },
+  "compiler": "Scala2.13.16/Chisel6.7.0/Java20.0.2",
+  "verilator": "Verilator 5.022 2024-02-24 rev conda-forge build 1",
+  "full_core_firtool": "1.75.0; generated through Chipyard make verilog",
+  "probe_firtool": "Chisel-resolved1.62.1; expected undriven error and explicit require both executed",
+  "runtime": "native accelerator RTL incl DMA, deterministic ordered 64-bit TL responder with A/response backpressure; no Rocket CPU, no performance comparison implied",
+  "dependency_source": "Read-only copied verified classpath from completed Gemmini campaign; all instantiated LUMIXED classes compiled from frozen audited production source"
+}

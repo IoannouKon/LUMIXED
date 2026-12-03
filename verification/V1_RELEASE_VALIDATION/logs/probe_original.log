@@ -1,0 +1,13 @@
+Picked up JAVA_TOOL_OPTIONS: -Xmx4G -Xss8M -XX:ActiveProcessorCount=2 -Djava.io.tmpdir=/var/tmp/lumixed-v1-release-20261203/cache/tmp -Duser.home=/var/tmp/lumixed-v1-release-20261203/cache/home
+Exception in thread "main" circt.stage.phases.Exceptions$FirtoolNonZeroExitCode: /var/tmp/lumixed-v1-release-20261203/cache/xdg/llvm-firtool/1.62.1/bin/firtool returned a non-zero exit code. Note that this version of Chisel (6.7.0) was published against firtool version 1.62.1.
+------------------------------------------------------------------------------
+ExitCode:
+1
+STDOUT:
+
+STDERR:
+cache/original/SignExtractor.scala:9:7: error: sink "io_out" not fully initialized in "ChunkSignExtender"
+class ChunkSignExtender(val XBitWidth: Int, val minInputBits: Int) extends Module {
+      ^
+
+------------------------------------------------------------------------------

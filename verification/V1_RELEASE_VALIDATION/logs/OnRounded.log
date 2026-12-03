@@ -1,0 +1,3 @@
+W8 G32 COMPLETE cycles=27481 guards=PASS reset_count=1
+W4 G64 COMPLETE cycles=8387 guards=PASS reset_count=1
+W2 G128 COMPLETE cycles=7331 guards=PASS reset_count=1

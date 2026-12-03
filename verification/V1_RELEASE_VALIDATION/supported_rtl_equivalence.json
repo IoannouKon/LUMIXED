@@ -1,0 +1,30 @@
+{
+  "OffExact": {
+    "result": "PASS",
+    "original_modules": 113,
+    "release_modules": 113,
+    "different_modules": [],
+    "method": "full reachable module bodies including SRAM; comments/diagnostic source locations/whitespace only normalized"
+  },
+  "OffRounded": {
+    "result": "PASS",
+    "original_modules": 118,
+    "release_modules": 118,
+    "different_modules": [],
+    "method": "full reachable module bodies including SRAM; comments/diagnostic source locations/whitespace only normalized"
+  },
+  "OnExact": {
+    "result": "PASS",
+    "original_modules": 121,
+    "release_modules": 121,
+    "different_modules": [],
+    "method": "full reachable module bodies including SRAM; comments/diagnostic source locations/whitespace only normalized"
+  },
+  "OnRounded": {
+    "result": "PASS",
+    "original_modules": 128,
+    "release_modules": 128,
+    "different_modules": [],
+    "method": "full reachable module bodies including SRAM; comments/diagnostic source locations/whitespace only normalized"
+  }
+}

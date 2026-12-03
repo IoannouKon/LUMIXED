@@ -1,0 +1,18 @@
+Picked up JAVA_TOOL_OPTIONS: -Xmx4G -Xss8M -XX:ActiveProcessorCount=2 -Djava.io.tmpdir=/var/tmp/lumixed-v1-release-20261203/cache/tmp -Duser.home=/var/tmp/lumixed-v1-release-20261203/cache/home
+Exception in thread "main" java.lang.IllegalArgumentException: requirement failed: Unsupported activation configuration: XBitWidth=16 with MIN_INT_BITS=2; packed INT2 activations are not supported. Signed W2 weights remain supported.
+	at ... ()
+	at LUMIXED_PACKAGE.ChunkSignExtender.<init>(SignExtractor.scala:14)
+	at releasevalidation.EmitSignExtractor$.$anonfun$new$1(ReleaseConfigs.scala:17)
+	at chisel3.Module$.evaluate(Module.scala:88)
+	at chisel3.Module$.do_apply(Module.scala:35)
+	at chisel3.stage.phases.Elaborate.$anonfun$transform$2(Elaborate.scala:53)
+	at chisel3.internal.Builder$.$anonfun$buildImpl$1(Builder.scala:1044)
+	at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+	at chisel3.internal.Builder$.buildImpl(Builder.scala:1034)
+	at chisel3.internal.Builder$.$anonfun$build$1(Builder.scala:1025)
+	at logger.Logger$.$anonfun$makeScope$4(Logger.scala:148)
+	at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+	at logger.Logger$.makeScope(Logger.scala:146)
+	at logger.Logger$.makeScope(Logger.scala:133)
+	at ... ()
+	at ... (Stack trace trimmed to user code only. Rerun with --full-stacktrace to see the full stack trace)

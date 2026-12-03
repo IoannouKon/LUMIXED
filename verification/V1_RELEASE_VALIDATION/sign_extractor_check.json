@@ -1,0 +1,26 @@
+[
+  {
+    "result": "PASS",
+    "purpose": "reproduce original undriven output",
+    "returncode": 1,
+    "log_sha256": "364bbb23ad82fa79873501419e8c3fd010617bfefb79efca72d4c83876c8716d"
+  },
+  {
+    "result": "PASS",
+    "purpose": "explicit unsupported activation rejection",
+    "returncode": 1,
+    "log_sha256": "1bc037d642da3ad7ecb370cbd853af73decf4461a8a90f4dcb422a839c029095"
+  },
+  {
+    "result": "PASS",
+    "purpose": "supported XBitWidth=16, MIN_INT_BITS=8 unchanged",
+    "returncode": 0,
+    "normalized_rtl_identical": true
+  },
+  {
+    "result": "PASS",
+    "purpose": "supported XBitWidth=32, MIN_INT_BITS=8 unchanged",
+    "returncode": 0,
+    "normalized_rtl_identical": true
+  }
+]
